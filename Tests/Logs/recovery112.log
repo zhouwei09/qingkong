@@ -1,0 +1,1 @@
+{"mode":"normal","w":2732,"stress":false,"jitter":true,"losses":24,"fps":59.9,"drops":0,"lat":[17,34,34,34,33,33,33,33,33,33,33,33],"videoMS":33,"av":[72,32,26,31,28,32,29,22,23,24,23,24],"audioMinusVideoMS":28,"cpu":9,"rssMB":53.515625,"encode95MS":11.536417005117983,"start":553,"resume":357,"loss":0}

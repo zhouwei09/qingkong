@@ -1,0 +1,1437 @@
+{
+  "seed": 11335689,
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(r.transform.includes('scale(1.4)'))\n\n    at /Volumes/2T/远程/Tests/touch.cjs:127:10",
+  "trace": [
+    {
+      "name": "desktop and detail styles",
+      "input": [
+        "index.html",
+        "style.css"
+      ],
+      "result": [
+        "fixed",
+        "contain",
+        "none",
+        "fixed",
+        "none"
+      ]
+    },
+    {
+      "name": "Chrome touchscreen tap",
+      "input": [
+        500,
+        400
+      ],
+      "result": [
+        {
+          "t": "tap",
+          "x": 0.5,
+          "y": 0.5
+        }
+      ]
+    },
+    {
+      "name": "centre",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "letterbox",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          100
+        ],
+        [
+          "up",
+          1,
+          500,
+          100
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": ""
+      }
+    },
+    {
+      "name": "long-press",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        530,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.5,
+            "y": 0.5,
+            "right": true
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "cancel-drag",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "move",
+          1,
+          630,
+          500
+        ],
+        [
+          "cancel",
+          1,
+          500,
+          500
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "t": "move",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          },
+          {
+            "t": "up",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "blur-drag",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "move",
+          1,
+          630,
+          500
+        ],
+        [
+          "blur"
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "t": "move",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          },
+          {
+            "t": "up",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "reset-hold",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "reset"
+        ],
+        540,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": ""
+      }
+    },
+    {
+      "name": "mouse",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400,
+          "mouse",
+          2
+        ],
+        [
+          "up",
+          1,
+          500,
+          400,
+          "mouse",
+          2
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5,
+            "right": true
+          },
+          {
+            "t": "up",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "wheel",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "move",
+          1,
+          500,
+          375
+        ],
+        [
+          "move",
+          2,
+          700,
+          375
+        ],
+        [
+          "up",
+          2,
+          700,
+          375
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.6,
+            "y": 0.5,
+            "dx": 0,
+            "dy": -50
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "vertical-finger-scroll",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          500,
+          600
+        ],
+        [
+          "move",
+          1,
+          500,
+          370
+        ],
+        [
+          "move",
+          2,
+          500,
+          570
+        ],
+        [
+          "up",
+          2,
+          500,
+          570
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.5,
+            "y": 0.6777777777777778,
+            "dx": 0,
+            "dy": -60
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "ignore-three-tap",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "down",
+          3,
+          300,
+          400
+        ],
+        [
+          "up",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          3,
+          300,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": ""
+      }
+    },
+    {
+      "name": "pinch",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          300,
+          400
+        ],
+        [
+          "move",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(0px, 0px) scale(2)"
+      }
+    },
+    {
+      "name": "zoom-tap",
+      "input": [
+        [
+          "down",
+          1,
+          250,
+          400
+        ],
+        [
+          "up",
+          1,
+          250,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.375,
+            "y": 0.5
+          }
+        ],
+        "transform": "translate(0px, 0px) scale(2)"
+      }
+    },
+    {
+      "name": "direct-pan-while-zoomed",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          440
+        ],
+        [
+          "move",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(0px, 40px) scale(2)"
+      }
+    },
+    {
+      "name": "small-diagonal-pan",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          403,
+          397
+        ],
+        [
+          "move",
+          2,
+          603,
+          397
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(3px, 37px) scale(2)"
+      }
+    },
+    {
+      "name": "pan-before-lift",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          425,
+          440
+        ],
+        [
+          "move",
+          2,
+          625,
+          440
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(28px, 77px) scale(2)"
+      }
+    },
+    {
+      "name": "pan-reverse",
+      "input": [
+        [
+          "move",
+          1,
+          375,
+          360
+        ],
+        [
+          "move",
+          2,
+          575,
+          360
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(-22px, -3px) scale(2)"
+      }
+    },
+    {
+      "name": "ignore-three-swipe",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "down",
+          3,
+          800,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          440
+        ],
+        [
+          "move",
+          2,
+          600,
+          440
+        ],
+        [
+          "move",
+          3,
+          800,
+          440
+        ],
+        [
+          "up",
+          3,
+          800,
+          440
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(-22px, -3px) scale(2)"
+      }
+    },
+    {
+      "name": "locked-scroll-while-zoomed",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          350
+        ],
+        [
+          "move",
+          2,
+          600,
+          350
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.511,
+            "y": 0.5026666666666667,
+            "dx": 0,
+            "dy": -100
+          }
+        ],
+        "transform": "translate(-22px, -3px) scale(2)"
+      }
+    },
+    {
+      "name": "pinch-to-pan",
+      "input": [
+        [
+          "reset"
+        ],
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          300,
+          400
+        ],
+        [
+          "move",
+          2,
+          700,
+          400
+        ],
+        48,
+        [
+          "move",
+          1,
+          312,
+          440
+        ],
+        [
+          "move",
+          2,
+          712,
+          440
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(12px, 40px) scale(2)"
+      }
+    },
+    {
+      "name": "third-finger-cancels-pan",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          430
+        ],
+        [
+          "move",
+          2,
+          600,
+          430
+        ],
+        [
+          "down",
+          3,
+          800,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          480
+        ],
+        [
+          "up",
+          3,
+          800,
+          400
+        ],
+        [
+          "move",
+          2,
+          600,
+          480
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(12px, 40px) scale(2)"
+      }
+    },
+    {
+      "name": "cancel-pending-pan",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          435,
+          400
+        ],
+        [
+          "cancel",
+          2,
+          600,
+          400
+        ],
+        90,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(12px, 40px) scale(2)"
+      }
+    },
+    {
+      "name": "pan-edge-no-scroll",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          690
+        ],
+        [
+          "move",
+          2,
+          600,
+          690
+        ],
+        48,
+        [
+          "move",
+          1,
+          400,
+          680
+        ],
+        [
+          "move",
+          2,
+          600,
+          680
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(12px, 152.5px) scale(2)"
+      }
+    },
+    {
+      "name": "pan-to-pinch",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          420,
+          400
+        ],
+        [
+          "move",
+          2,
+          620,
+          400
+        ],
+        48,
+        [
+          "move",
+          1,
+          370,
+          400
+        ],
+        [
+          "move",
+          2,
+          670,
+          400
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(38px, 228.75px) scale(3)"
+      }
+    },
+    {
+      "name": "pinch-to-fit",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          470,
+          400
+        ],
+        [
+          "move",
+          2,
+          530,
+          400
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": ""
+      }
+    },
+    {
+      "name": "scroll-after-fit",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          350
+        ],
+        [
+          "move",
+          2,
+          600,
+          350
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.5,
+            "y": 0.5,
+            "dx": 0,
+            "dy": -100
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "hold-unzoomed-scroll",
+      "input": [
+        [
+          "reset"
+        ],
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        380,
+        [
+          "move",
+          1,
+          400,
+          440
+        ],
+        [
+          "move",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.5,
+            "y": 0.5,
+            "dx": 0,
+            "dy": 80
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "scroll-lock-with-spread",
+      "input": [
+        [
+          "reset"
+        ],
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "move",
+          1,
+          500,
+          380
+        ],
+        [
+          "move",
+          2,
+          700,
+          380
+        ],
+        48,
+        [
+          "move",
+          1,
+          480,
+          340
+        ],
+        [
+          "move",
+          2,
+          720,
+          346
+        ],
+        [
+          "up",
+          2,
+          720,
+          346
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.6,
+            "y": 0.5,
+            "dx": 0,
+            "dy": -40
+          },
+          {
+            "t": "wheel",
+            "x": 0.6,
+            "y": 0.5,
+            "dx": 0,
+            "dy": -74
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "vertical-stagger",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          500,
+          600
+        ],
+        [
+          "move",
+          1,
+          500,
+          365
+        ],
+        35,
+        [
+          "move",
+          2,
+          500,
+          565
+        ],
+        [
+          "up",
+          2,
+          500,
+          565
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.5,
+            "y": 0.6777777777777778,
+            "dx": 0,
+            "dy": -70
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "pinch-lock-after-drift",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "move",
+          1,
+          470,
+          390
+        ],
+        [
+          "move",
+          2,
+          730,
+          390
+        ],
+        48,
+        [
+          "move",
+          1,
+          460,
+          345
+        ],
+        [
+          "move",
+          2,
+          740,
+          345
+        ],
+        [
+          "up",
+          2,
+          740,
+          345
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(-40px, 0px) scale(1.4)"
+      }
+    },
+    {
+      "name": "uneven-horizontal-pan",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          460,
+          400
+        ],
+        [
+          "move",
+          2,
+          674,
+          400
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(24.2px, 0px) scale(1.498)"
+      }
+    }
+  ]
+}

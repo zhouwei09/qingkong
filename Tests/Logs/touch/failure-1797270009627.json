@@ -1,0 +1,20 @@
+{
+  "seed": 11335689,
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'static',\n-   'fixed',\n    'contain',\n+   'auto',\n+   'static',\n+   'auto'\n-   'none',\n-   'fixed',\n-   'none'\n  ]\n\n    at /Volumes/2T/远程/Tests/touch.cjs:33:10",
+  "trace": [
+    {
+      "name": "desktop and pan hint styles",
+      "input": [
+        "index.html",
+        "style.css"
+      ],
+      "result": [
+        "static",
+        "contain",
+        "auto",
+        "static",
+        "auto"
+      ]
+    }
+  ]
+}

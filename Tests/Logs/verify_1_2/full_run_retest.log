@@ -1,0 +1,634 @@
+======================================================================
+「轻控 1.2.0」全链路验收矩阵 (tests/verify_all_1_2.sh)
+工作区: /Volumes/2T/远程 | --run-bench=1
+======================================================================
+
+----------------------------------------------------------------------
+[RUN][01_step0_docs] Step 0: 架构文档与 4K120 报告静态核验
+Command: 
+test -f docs/ARCHITECTURE.md
+test -f benchmarks/RESULTS_M4_4K120.md
+test -f benchmarks/vt_4k120_bench.swift
+test -x benchmarks/run_vt_bench.sh
+python3 - << "PY"
+from pathlib import Path
+arch = Path("docs/ARCHITECTURE.md").read_text(encoding="utf-8")
+for kw in [
+    "目录结构", "QKTP", "0x41", "ReliableAck", "ChaCha20-Poly1305",
+    "Ed25519", "X25519", "HKDF-SHA256", "TOFU", "2048",
+    "VideoFecParity", "VideoNack", "qk_opus_", "ASRC",
+    "AudioServerPlugIn", "QingKongAudio.driver", "CGVirtualDisplay", "headlessPrimary"
+]:
+    assert kw in arch, f"docs/ARCHITECTURE.md missing required section/keyword: {kw}"
+
+res = Path("benchmarks/RESULTS_M4_4K120.md").read_text(encoding="utf-8")
+for kw in ["3840×2160", "2752×2064", "P50", "P95", "Mbps", "-12900", "HEVC"]:
+    assert kw in res, f"benchmarks/RESULTS_M4_4K120.md missing required metric/keyword: {kw}"
+print("PASS: docs/ARCHITECTURE.md and benchmarks/RESULTS_M4_4K120.md verified.")
+PY
+
+----------------------------------------------------------------------
+PASS: docs/ARCHITECTURE.md and benchmarks/RESULTS_M4_4K120.md verified.
+[PASS             ] (  0.05s, rc=0) Step 0: 架构文档与 4K120 报告静态核验 — log=Tests/Logs/verify_1_2/01_step0_docs.log
+
+----------------------------------------------------------------------
+[RUN][02_vt_4k120_bench] Step 0: VideoToolbox 4K120 零 CPU 填充微基准实测
+Command: 
+bash benchmarks/run_vt_bench.sh
+python3 - << "PY"
+from pathlib import Path
+log = Path("build/vt_4k120_latest.log").read_text(encoding="utf-8")
+assert "3840x2160" in log, "Missing 3840x2160 benchmark cases"
+assert "2752x2064" in log, "Missing 2752x2064 benchmark cases"
+assert "=== Benchmark Complete ===" in log, "Benchmark did not reach === Benchmark Complete ==="
+assert "iPad120_HEVC_IF6_65M" in log and "DropVT=0" in log, "Missing 2752x2064 120Hz DropVT=0 case"
+print("PASS: vt_4k120_bench completed and recorded 3840x2160 & 2752x2064 metrics.")
+PY
+
+----------------------------------------------------------------------
+[VT-Bench] Compiling benchmarks/vt_4k120_bench.swift...
+[VT-Bench] Running Apple M4 VideoToolbox 4K120 microbenchmark...
+=== QingKong 1.2.0 VideoToolbox 4K120 Zero-CPU-Fill Microbenchmark ===
+GPU: Apple M4, CPU Cores: 10
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+--- Ring Init: 3840x2160_420v_FullChurn (3840x2160 420v, Metal=false, RealisticDesktop=false) ---
+4K60_HEVC_420v_base                | HEVC      | 420v | 3840x2160 |  60 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=4 |  45M(1.9) | paced | FPS=  60.2 | Out=159.03M | P50=10.35 P95=17.50 P99=19.58 Max=22.67 | DropVT=0 SkipIF=0 | CPU=  2.7% RSS=123.7MB | ALL_OK
+4K120_HEVC_420v_unpaced_ceil       | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS= 109.1 | Out=151.48M | P50=54.83 P95=55.20 P99=55.30 Max=55.37 | DropVT=0 SkipIF=0 | CPU=  2.4% RSS=123.8MB | ALL_OK
+4K120_HEVC_420v_LLRC_on_unpac      | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=1 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS=  53.6 | Out= 30.64M | P50=18.60 P95=19.04 P99=19.18 Max=19.22 | DropVT=0 SkipIF=0 | CPU=  2.6% RSS=125.6MB | PrioritizeEncodingSpeedOverQuality=-12900
+4K120_HEVC_420v_RT_off_unpac       | HEVC      | 420v | 3840x2160 | 120 | RT=0 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS= 109.2 | Out=151.61M | P50=54.78 P95=55.16 P99=55.24 Max=55.27 | DropVT=0 SkipIF=0 | CPU=  2.4% RSS=125.6MB | ALL_OK
+4K120_H264High_420v_unpac          | H264_High | 420v | 3840x2160 | 120 | RT=1 LLRC=1 Spd=1 Dly= 2 IF=6 |  65M(1.8) | unpac | FPS=   0.0 | Out=  0.00M | P50= 0.10 P95= 0.12 P99= 0.16 Max= 0.22 | DropVT=150 SkipIF=0 | CPU= 31.2% RSS=125.6MB | PrioritizeEncodingSpeedOverQuality=-12900,MaxFrameDelayCount=-12900
+4K120_H264Base_420v_unpac          | H264_Base | 420v | 3840x2160 | 120 | RT=1 LLRC=1 Spd=1 Dly= 2 IF=6 |  65M(1.8) | unpac | FPS=  56.0 | Out= 58.09M | P50=16.33 P95=17.55 P99=17.66 Max=17.69 | DropVT=74 SkipIF=0 | CPU=  4.1% RSS=125.7MB | PrioritizeEncodingSpeedOverQuality=-12900,MaxFrameDelayCount=-12900
+4K120_HEVC_dly0_IF6                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly= 0 IF=6 |  65M(1.8) | paced | FPS= 108.4 | Out=157.50M | P50=49.26 P95=54.43 P99=55.01 Max=55.09 | DropVT=0 SkipIF=10 | CPU=  3.9% RSS=125.8MB | MaxFrameDelayCount=-12900
+4K120_HEVC_dly1_IF6                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly= 1 IF=6 |  65M(1.8) | paced | FPS= 108.3 | Out=156.96M | P50=48.71 P95=53.91 P99=54.80 Max=55.06 | DropVT=0 SkipIF=10 | CPU=  3.2% RSS=125.8MB | MaxFrameDelayCount=-12900
+4K120_HEVC_dly2_IF6                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly= 2 IF=6 |  65M(1.8) | paced | FPS= 108.3 | Out=156.53M | P50=48.94 P95=53.98 P99=54.99 Max=55.09 | DropVT=0 SkipIF=10 | CPU=  4.4% RSS=125.8MB | MaxFrameDelayCount=-12900
+4K120_HEVC_dly4_IF6                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly= 4 IF=6 |  65M(1.8) | paced | FPS= 109.0 | Out=157.39M | P50=48.63 P95=54.23 P99=54.81 Max=54.87 | DropVT=0 SkipIF=9 | CPU=  1.5% RSS=125.8MB | MaxFrameDelayCount=-12900
+4K120_HEVC_spd0_dlyunset           | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=0 Dly=-1 IF=6 |  65M(1.8) | paced | FPS=  59.0 | Out=130.55M | P50=97.08 P95=101.15 P99=101.78 Max=101.89 | DropVT=0 SkipIF=71 | CPU=  0.9% RSS=125.8MB | ALL_OK
+4K120_HEVC_LLRC1_paced             | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=1 Spd=1 Dly= 1 IF=6 |  65M(1.8) | paced | FPS=  56.9 | Out= 32.57M | P50=17.44 P95=18.09 P99=18.54 Max=18.73 | DropVT=0 SkipIF=0 | CPU=  0.9% RSS=125.8MB | PrioritizeEncodingSpeedOverQuality=-12900,MaxFrameDelayCount=-12900
+4K120_HEVC_RT0_paced               | HEVC      | 420v | 3840x2160 | 120 | RT=0 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 108.9 | Out=157.28M | P50=48.59 P95=54.17 P99=54.86 Max=55.00 | DropVT=0 SkipIF=9 | CPU=  1.5% RSS=125.8MB | ALL_OK
+4K120_HEVC_IF4_65M                 | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=4 |  65M(1.8) | paced | FPS= 108.4 | Out=158.79M | P50=31.94 P95=36.04 P99=36.66 Max=36.76 | DropVT=0 SkipIF=12 | CPU=  3.0% RSS=125.8MB | ALL_OK
+4K120_HEVC_IF6_65M                 | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 108.4 | Out=156.59M | P50=49.01 P95=54.50 P99=55.17 Max=55.24 | DropVT=0 SkipIF=10 | CPU=  3.5% RSS=125.8MB | ALL_OK
+4K120_HEVC_IF8_65M                 | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=8 |  65M(1.8) | paced | FPS= 108.5 | Out=150.59M | P50=64.06 P95=64.44 P99=64.50 Max=64.60 | DropVT=0 SkipIF=0 | CPU=  2.8% RSS=125.8MB | ALL_OK
+4K120_HEVC_25M_b1.8                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  25M(1.8) | paced | FPS= 108.8 | Out= 58.70M | P50=48.25 P95=53.73 P99=54.64 Max=54.67 | DropVT=0 SkipIF=9 | CPU=  3.4% RSS=125.8MB | ALL_OK
+4K120_HEVC_45M_b1.8                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  45M(1.8) | paced | FPS= 108.5 | Out=107.47M | P50=48.76 P95=54.61 P99=55.04 Max=55.20 | DropVT=0 SkipIF=10 | CPU=  3.6% RSS=125.9MB | ALL_OK
+4K120_HEVC_65M_b1.8                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 108.6 | Out=155.77M | P50=48.64 P95=54.59 P99=55.14 Max=55.19 | DropVT=0 SkipIF=9 | CPU=  4.3% RSS=125.9MB | ALL_OK
+4K120_HEVC_90M_b2.0                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  90M(2.0) | paced | FPS= 108.3 | Out=229.29M | P50=48.41 P95=54.27 P99=55.04 Max=55.07 | DropVT=0 SkipIF=10 | CPU=  4.3% RSS=125.9MB | ALL_OK
+4K120_HEVC_120M_b2.0               | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 | 120M(2.0) | paced | FPS= 108.4 | Out=306.77M | P50=49.01 P95=54.46 P99=54.87 Max=54.95 | DropVT=0 SkipIF=10 | CPU=  4.3% RSS=125.8MB | ALL_OK
+4K120_HEVC_65M_b1.5                | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.5) | paced | FPS= 108.3 | Out=155.25M | P50=48.64 P95=53.95 P99=54.79 Max=54.82 | DropVT=0 SkipIF=10 | CPU=  3.9% RSS=125.9MB | ALL_OK
+4K120_H264High_65M_paced           | H264_High | 420v | 3840x2160 | 120 | RT=1 LLRC=1 Spd=1 Dly= 2 IF=6 |  65M(1.8) | paced | FPS=   0.0 | Out=  0.00M | P50= 0.74 P95= 1.04 P99= 1.14 Max= 1.33 | DropVT=150 SkipIF=0 | CPU=  3.6% RSS=125.9MB | PrioritizeEncodingSpeedOverQuality=-12900,MaxFrameDelayCount=-12900
+4K120_H264Base_65M_paced           | H264_Base | 420v | 3840x2160 | 120 | RT=1 LLRC=1 Spd=1 Dly= 2 IF=6 |  65M(1.8) | paced | FPS=  56.0 | Out= 58.07M | P50=16.69 P95=17.42 P99=17.55 Max=17.70 | DropVT=74 SkipIF=0 | CPU=  4.0% RSS=125.9MB | PrioritizeEncodingSpeedOverQuality=-12900,MaxFrameDelayCount=-12900
+4K120_H264High_LLRC0_unpac         | H264_High | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS=  60.8 | Out= 89.52M | P50=98.54 P95=98.73 P99=98.79 Max=98.82 | DropVT=0 SkipIF=0 | CPU=  2.1% RSS=125.9MB | ALL_OK
+4K120_H264Base_LLRC0_unpac         | H264_Base | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS=  60.9 | Out=133.57M | P50=98.46 P95=98.69 P99=98.76 Max=98.77 | DropVT=0 SkipIF=0 | CPU=  2.1% RSS=125.9MB | ALL_OK
+4K120_HEVC_65M_noLimit             | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(0.0) | paced | FPS= 105.7 | Out=124.40M | P50=51.29 P95=56.09 P99=56.33 Max=56.69 | DropVT=0 SkipIF=13 | CPU=  4.0% RSS=125.8MB | ALL_OK
+
+--- Ring Init: 3840x2160_420v_Desktop (3840x2160 420v, Metal=false, RealisticDesktop=true) ---
+4K120_Desk_HEVC_unpaced            | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS= 108.2 | Out=119.90M | P50=55.27 P95=55.94 P99=56.40 Max=56.48 | DropVT=0 SkipIF=0 | CPU=  2.4% RSS=125.9MB | ALL_OK
+4K120_Desk_HEVC_IF6_65M            | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 107.4 | Out=122.29M | P50=49.89 P95=55.22 P99=55.63 Max=55.81 | DropVT=0 SkipIF=11 | CPU=  3.7% RSS=125.9MB | ALL_OK
+4K120_Desk_HEVC_IF8_65M            | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=8 |  65M(1.8) | paced | FPS= 107.8 | Out=119.50M | P50=64.46 P95=64.86 P99=64.96 Max=64.99 | DropVT=0 SkipIF=0 | CPU=  2.5% RSS=125.9MB | ALL_OK
+4K120_Desk_HEVC_90M_b2.0           | HEVC      | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=8 |  90M(2.0) | paced | FPS= 107.8 | Out=148.59M | P50=64.44 P95=65.24 P99=65.33 Max=65.39 | DropVT=0 SkipIF=0 | CPU=  1.8% RSS=125.9MB | ALL_OK
+4K120_Desk_H264High_LLRC0          | H264_High | 420v | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS=  60.6 | Out= 51.61M | P50=94.11 P95=97.90 P99=98.12 Max=98.51 | DropVT=0 SkipIF=69 | CPU=  2.5% RSS=125.9MB | ALL_OK
+
+--- Ring Init: 3840x2160_BGRA (3840x2160 BGRA, Metal=true, RealisticDesktop=false) ---
+4K120_HEVC_BGRA_65M_paced          | HEVC      | BGRA | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 107.2 | Out=144.73M | P50=49.32 P95=54.54 P99=55.35 Max=55.76 | DropVT=0 SkipIF=11 | CPU=  9.1% RSS=287.1MB | ALL_OK
+4K120_HEVC_BGRA_unpaced            | HEVC      | BGRA | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS= 108.0 | Out=139.61M | P50=55.22 P95=55.61 P99=55.67 Max=55.77 | DropVT=0 SkipIF=0 | CPU=  4.2% RSS=287.1MB | ALL_OK
+4K120_HEVC_BGRA_MetalStamp         | HEVC      | BGRA | 3840x2160 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 108.1 | Out=143.73M | P50=48.24 P95=53.54 P99=54.68 Max=55.19 | DropVT=0 SkipIF=10 | CPU=  5.2% RSS=287.7MB | ALL_OK
+
+--- Ring Init: 2752x2064_420v (2752x2064 420v, Metal=false, RealisticDesktop=true) ---
+iPad60_HEVC_420v_base              | HEVC      | 420v | 2752x2064 |  60 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=4 |  45M(1.9) | paced | FPS=  60.2 | Out= 75.72M | P50= 6.90 P95= 7.02 P99= 7.03 Max= 7.03 | DropVT=0 SkipIF=0 | CPU=  0.9% RSS=99.5MB | ALL_OK
+iPad120_HEVC_420v_unpaced          | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS= 153.8 | Out=177.79M | P50=38.92 P95=39.01 P99=39.06 Max=39.08 | DropVT=0 SkipIF=0 | CPU=  3.2% RSS=98.3MB | ALL_OK
+iPad120_HEVC_LLRC1_unpac           | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=1 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS=  80.6 | Out= 41.40M | P50=12.32 P95=12.47 P99=12.78 Max=12.83 | DropVT=0 SkipIF=0 | CPU=  1.6% RSS=97.4MB | PrioritizeEncodingSpeedOverQuality=-12900
+iPad120_H264High_LLRC0_unpac       | H264_High | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | unpac | FPS=  87.0 | Out= 77.01M | P50=68.72 P95=68.84 P99=68.87 Max=72.01 | DropVT=0 SkipIF=0 | CPU=  2.3% RSS=97.5MB | ALL_OK
+iPad120_HEVC_dly0_IF6              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly= 0 IF=6 |  65M(1.8) | paced | FPS= 119.7 | Out=138.29M | P50= 7.54 P95= 8.35 P99=10.43 Max=11.82 | DropVT=0 SkipIF=0 | CPU=  4.7% RSS=97.5MB | MaxFrameDelayCount=-12900
+iPad120_HEVC_dly1_IF6              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly= 1 IF=6 |  65M(1.8) | paced | FPS= 119.9 | Out=138.54M | P50= 7.58 P95= 8.87 P99=14.82 Max=15.55 | DropVT=0 SkipIF=0 | CPU=  5.4% RSS=97.5MB | MaxFrameDelayCount=-12900
+iPad120_HEVC_dly2_IF6              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly= 2 IF=6 |  65M(1.8) | paced | FPS= 120.0 | Out=138.67M | P50= 7.58 P95= 8.61 P99=12.57 Max=15.51 | DropVT=0 SkipIF=0 | CPU=  5.4% RSS=97.5MB | MaxFrameDelayCount=-12900
+iPad120_HEVC_dly4_IF6              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly= 4 IF=6 |  65M(1.8) | paced | FPS= 119.9 | Out=138.62M | P50= 7.69 P95= 8.76 P99=11.82 Max=14.52 | DropVT=0 SkipIF=0 | CPU=  5.6% RSS=97.4MB | MaxFrameDelayCount=-12900
+iPad120_HEVC_IF4_65M               | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=4 |  65M(1.8) | paced | FPS= 119.8 | Out=138.50M | P50= 7.63 P95= 8.60 P99=10.43 Max=12.65 | DropVT=0 SkipIF=0 | CPU=  5.5% RSS=97.4MB | ALL_OK
+iPad120_HEVC_IF6_65M               | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 119.9 | Out=138.53M | P50= 7.57 P95= 8.50 P99=12.43 Max=15.46 | DropVT=0 SkipIF=0 | CPU=  5.4% RSS=97.4MB | ALL_OK
+iPad120_HEVC_IF8_65M               | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=8 |  65M(1.8) | paced | FPS= 119.8 | Out=138.49M | P50= 7.55 P95= 8.53 P99=11.93 Max=12.87 | DropVT=0 SkipIF=0 | CPU=  5.2% RSS=97.4MB | ALL_OK
+iPad120_HEVC_25M_b1.8              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  25M(1.8) | paced | FPS= 119.8 | Out= 66.17M | P50= 7.66 P95= 8.61 P99= 8.92 Max= 8.94 | DropVT=0 SkipIF=0 | CPU=  5.8% RSS=97.4MB | ALL_OK
+iPad120_HEVC_45M_b1.8              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  45M(1.8) | paced | FPS= 119.8 | Out=107.56M | P50= 7.63 P95= 8.54 P99=13.47 Max=14.97 | DropVT=0 SkipIF=0 | CPU=  5.9% RSS=97.4MB | ALL_OK
+iPad120_HEVC_65M_b1.8              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 120.0 | Out=138.65M | P50= 7.62 P95= 8.83 P99=12.16 Max=15.13 | DropVT=0 SkipIF=0 | CPU=  5.7% RSS=97.4MB | ALL_OK
+iPad120_HEVC_90M_b2.0              | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  90M(2.0) | paced | FPS= 119.8 | Out=169.08M | P50= 7.55 P95= 8.14 P99= 8.97 Max= 9.12 | DropVT=0 SkipIF=0 | CPU=  4.9% RSS=97.4MB | ALL_OK
+iPad120_HEVC_120M_b2.0             | HEVC      | 420v | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 | 120M(2.0) | paced | FPS= 120.0 | Out=188.18M | P50= 7.59 P95= 8.50 P99=13.67 Max=15.27 | DropVT=0 SkipIF=0 | CPU=  5.6% RSS=97.4MB | ALL_OK
+
+--- Ring Init: 2752x2064_BGRA (2752x2064 BGRA, Metal=true, RealisticDesktop=true) ---
+iPad120_HEVC_BGRA_65M_paced        | HEVC      | BGRA | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 119.6 | Out=165.68M | P50=10.13 P95=11.14 P99=12.92 Max=13.28 | DropVT=0 SkipIF=0 | CPU=  9.3% RSS=206.1MB | ALL_OK
+iPad120_HEVC_BGRA_MetalStamp       | HEVC      | BGRA | 2752x2064 | 120 | RT=1 LLRC=0 Spd=1 Dly=-1 IF=6 |  65M(1.8) | paced | FPS= 119.5 | Out=163.76M | P50=10.15 P95=11.66 P99=16.65 Max=18.13 | DropVT=0 SkipIF=0 | CPU= 11.4% RSS=206.4MB | ALL_OK
+
+=== Benchmark Complete ===
+PASS: vt_4k120_bench completed and recorded 3840x2160 & 2752x2064 metrics.
+[PASS             ] ( 82.52s, rc=0) Step 0: VideoToolbox 4K120 零 CPU 填充微基准实测 — log=Tests/Logs/verify_1_2/02_vt_4k120_bench.log
+
+----------------------------------------------------------------------
+[RUN][03_hal_audio] Step 1: CoreAudio HAL 驱动编译与进程内环回测试
+Command: 
+bash hal-audio/build_hal.sh
+codesign --verify --deep --strict --verbose=2 build/QingKongAudio.driver
+./build/hal_host_test
+
+----------------------------------------------------------------------
+[HAL] Building QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver/Contents/Info.plist: OK
+[HAL] Signing QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver: replacing existing signature
+/Volumes/2T/远程/build/QingKongAudio.driver: valid on disk
+/Volumes/2T/远程/build/QingKongAudio.driver: satisfies its Designated Requirement
+[HAL] Building hal_host_test...
+[HAL] Build complete:
+  Driver: /Volumes/2T/远程/build/QingKongAudio.driver
+  Test:   /Volumes/2T/远程/build/hal_host_test
+build/QingKongAudio.driver: valid on disk
+build/QingKongAudio.driver: satisfies its Designated Requirement
+[TEST] Loading HAL driver binary: build/QingKongAudio.driver/Contents/MacOS/QingKongAudio
+[PASS] Initialize & QueryInterface
+  Device 10: name='QingKong Virtual Speaker' uid='local.zhou.qingkong.audio.speaker' hidden=0
+  Device 20: name='QingKong Speaker Tap' uid='local.zhou.qingkong.audio.speaker.tap' hidden=1
+  Device 30: name='QingKong Virtual Mic' uid='local.zhou.qingkong.audio.mic' hidden=0
+  Device 40: name='QingKong Mic Feed' uid='local.zhou.qingkong.audio.mic.feed' hidden=1
+[PASS] Device enumeration & hidden/default flags
+[PASS] Custom properties ('qkSt', 'qkAc') attached to PlugIn & Device objects
+[PASS] Speaker -> Tap loopback PCM fidelity (maxErr=0)
+[PASS] Speaker >20ms stale timeout & StopIO silence gate
+[PASS] Mic Feed -> Virtual Mic 2ch & 1ch downmix (2ch L=0.425 R=0.142, 1ch=0.354)
+  Drift +300 PPM => measured asrcPpm=329, underflows=0, overflows=0
+  Drift -300 PPM => measured asrcPpm=-330, underflows=0, overflows=0
+[PASS] ASRC PI convergence at +300 PPM and -300 PPM with 0 underflow/overflow
+  AEC 80ms window: baselineRms=0.2121, attenuatedRms=0.0267, drop=18.0 dB, statusAtten=18.0 dB, farRms=0.385
+[PASS] Delayed far-end AEC attenuation across 80 ms window
+[PASS] All HAL driver host tests passed!
+[PASS             ] (  0.97s, rc=0) Step 1: CoreAudio HAL 驱动编译与进程内环回测试 — log=Tests/Logs/verify_1_2/03_hal_audio.log
+
+----------------------------------------------------------------------
+[RUN][04_rust_core] Step 2: Rust qingkong-core 离线编译测试与 qk_opus_* 符号隔离
+Command: 
+source env.sh
+(cd rust/qingkong-core && cargo test --offline --all-targets)
+(cd rust/qingkong-core && cargo build --release --offline)
+LIB="rust/qingkong-core/target/release/libqingkong_core.a"
+test -f "$LIB"
+python3 - "$LIB" << "PY"
+import re, subprocess, sys
+lib = sys.argv[1]
+p = subprocess.run(["nm", "-g", lib], capture_output=True, text=True)
+assert "_qk_opus_encoder_create" in p.stdout, "Missing _qk_opus_encoder_create in libqingkong_core.a"
+bad = [l for l in p.stdout.splitlines() if re.search(r"\s+[TS]\s+_opus_", l)]
+assert not bad, f"Found unprefixed global _opus_* symbols: {bad}"
+print("PASS: libqingkong_core.a exposes _qk_opus_* and zero bare _opus_* symbols.")
+PY
+
+----------------------------------------------------------------------
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running unittests src/lib.rs (target/debug/build/qingkong-core/edf8c7fbdb95e4b5/out/qingkong_core-edf8c7fbdb95e4b5)
+
+running 12 tests
+test crypto::tests::replay_window_2048_bits ... ok
+test protocol::tests::qktp_header_roundtrip ... ok
+test protocol::tests::qktp_header_rejects_bad_magic_and_short ... ok
+test crypto::tests::session_aead_seal_open_aad_and_replay ... ok
+test pairing::tests::pairing_hmac_and_uri_roundtrip ... ok
+test pairing::tests::tofu_pinning_and_mitm_conflict_detection ... ok
+test fec::tests::nack_retransmission_recovers_when_fec_disabled ... ok
+test protocol::tests::reliable_arq_reorders_and_retransmits ... ok
+test fec::tests::fec_xor_fast_path_m1 ... ok
+test audio::tests::opus_48k_arbitrary_frame_fifo_and_roundtrip ... ok
+test fec::tests::fec_4k_multi_block_recovers_losses_across_blocks_including_short_tail ... ok
+test audio::tests::pi_asrc_converges_under_300_ppm_clock_drift ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/challenger_regression_tests.rs (target/debug/build/qingkong-core/e565e59dcd687df9/out/challenger_regression_tests-e565e59dcd687df9)
+
+running 1 test
+test fec_parity_arriving_before_first_slice_recovers_missing_slice ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration_tests.rs (target/debug/build/qingkong-core/b43edb65201ca0da/out/integration_tests-b43edb65201ca0da)
+
+running 2 tests
+test pairing_security_rejects_bad_secret_and_mitm_fingerprint_and_supports_tofu ... ok
+test ffi_udp_loopback_video_audio_reliable_and_reentrant_callbacks ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+    Finished `release` profile [optimized] target(s) in 0.04s
+PASS: libqingkong_core.a exposes _qk_opus_* and zero bare _opus_* symbols.
+[PASS             ] (  0.44s, rc=0) Step 2: Rust qingkong-core 离线编译测试与 qk_opus_* 符号隔离 — log=Tests/Logs/verify_1_2/04_rust_core.log
+
+----------------------------------------------------------------------
+[RUN][05_mac_host] Step 1+3: Mac 宿主构建、固定签名身份验证与 verify_step1_mac
+Command: 
+source env.sh
+bash build.sh
+
+# 验证固定证书指纹、Bundle ID 与 codesign 严格校验
+codesign --verify --deep --strict --verbose=2 "轻控.app"
+EXPECTED_LEAF="$(tr "[:upper:]" "[:lower:]" < Signing/leaf.sha1)"
+DESIGNATED="$(codesign -d -r- "轻控.app" 2>&1 | sed -n "s/^designated => //p")"
+[[ "$DESIGNATED" == *"certificate leaf = H\"$EXPECTED_LEAF\""* ]]
+BUNDLE_ID="$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "轻控.app/Contents/Info.plist")"
+[[ "$BUNDLE_ID" == "local.zhou.qingkong" ]]
+
+# 用临时重签的不同 CDHash 副本真实执行 Tests/identity.sh（Tests/identity.sh 要求前后 CDHash 不同且共用同一 leaf.sha1）
+ID_STAGE="$(mktemp -d "$PWD/build/tmp/id_check.XXXXXX")"
+trap "rm -rf \"$ID_STAGE\"" EXIT
+/usr/bin/rsync -a "轻控.app/" "$ID_STAGE/轻控.app/"
+/usr/libexec/PlistBuddy -c "Set :CFBundleVersion 1.2.0-idcheck" "$ID_STAGE/轻控.app/Contents/Info.plist"
+bash Signing/sign.sh "$ID_STAGE/轻控.app"
+bash Tests/identity.sh "$ID_STAGE/轻控.app"
+rm -rf "$ID_STAGE"
+
+bash tests/verify_step1_mac.sh
+
+----------------------------------------------------------------------
+[1/5] Building Rust shared kernel (rust/qingkong-core)...
+    Finished `release` profile [optimized] target(s) in 0.03s
+[2/5] Building Go/WebRTC compatibility archive (link.a)...
+[3/5] Building CoreAudio HAL driver (hal-audio)...
+[HAL] Building QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver/Contents/Info.plist: OK
+[HAL] Signing QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver: replacing existing signature
+/Volumes/2T/远程/build/QingKongAudio.driver: valid on disk
+/Volumes/2T/远程/build/QingKongAudio.driver: satisfies its Designated Requirement
+[HAL] Building hal_host_test...
+[HAL] Build complete:
+  Driver: /Volumes/2T/远程/build/QingKongAudio.driver
+  Test:   /Volumes/2T/远程/build/hal_host_test
+[4/5] Compiling 轻控.app...
+[5/5] Signing and verifying 轻控.app...
+Verified local signing identity: 81276E4F3EC7F5673FBE83AAA4858F9E25382721
+/Volumes/2T/远程/build/release.Uyw4np/轻控.app: valid on disk
+/Volumes/2T/远程/build/release.Uyw4np/轻控.app: satisfies its Designated Requirement
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+PASS old code: 05a4ef03fd92b7c049eb64e3e9cc681a219f5622
+PASS new code: 58e856075b2fe97451fb69f1a3780e2a017af111
+MATCH identifier "local.zhou.qingkong" and certificate leaf = H"81276e4f3ec7f5673fbe83aaa4858f9e25382721"
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+Verified local signing identity: 81276E4F3EC7F5673FBE83AAA4858F9E25382721
+PASS old code: dd54845936bb808c777fcedadd8e9a9f4e9152af
+PASS new code: 58e856075b2fe97451fb69f1a3780e2a017af111
+MATCH identifier "local.zhou.qingkong" and certificate leaf = H"81276e4f3ec7f5673fbe83aaa4858f9e25382721"
+============================================================
+「轻控 1.2.0」Mac 宿主端 Step 1+2+3 自动化验证 (verify_step1_mac.sh)
+============================================================
+[1/5] Building Rust shared kernel (rust/qingkong-core)...
+    Finished `release` profile [optimized] target(s) in 0.09s
+[2/5] Building Go/WebRTC compatibility archive (link.a)...
+[3/5] Building CoreAudio HAL driver (hal-audio)...
+[HAL] Building QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver/Contents/Info.plist: OK
+[HAL] Signing QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver: replacing existing signature
+/Volumes/2T/远程/build/QingKongAudio.driver: valid on disk
+/Volumes/2T/远程/build/QingKongAudio.driver: satisfies its Designated Requirement
+[HAL] Building hal_host_test...
+[HAL] Build complete:
+  Driver: /Volumes/2T/远程/build/QingKongAudio.driver
+  Test:   /Volumes/2T/远程/build/hal_host_test
+[4/5] Compiling 轻控.app...
+[5/5] Signing and verifying 轻控.app...
+Verified local signing identity: 81276E4F3EC7F5673FBE83AAA4858F9E25382721
+/Volumes/2T/远程/build/release.NK6nHP/轻控.app: valid on disk
+/Volumes/2T/远程/build/release.NK6nHP/轻控.app: satisfies its Designated Requirement
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+PASS old code: 58e856075b2fe97451fb69f1a3780e2a017af111
+PASS new code: 1329e75291599c89a175483074aae8287ad363e6
+MATCH identifier "local.zhou.qingkong" and certificate leaf = H"81276e4f3ec7f5673fbe83aaa4858f9e25382721"
+[VERIFY] Checking 轻控.app signature and fixed identity...
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+[PASS] Fixed signing identity intact: leaf=81276e4f3ec7f5673fbe83aaa4858f9e25382721 bundle_id=local.zhou.qingkong
+[PASS] Signing identity & designated requirement verified
+[TEST] DisplayTopology: 3 modes + <3% skip bypass + origin save/restore + Control cache invalidation...
+  [INFO] Live VirtualDisplay extended active: id=71 bounds=(1920.0, 0.0, 1440.0, 1080.0)
+  [INFO] Live VirtualDisplay headlessPrimary active: id=71 bounds=(0.0, 0.0, 1440.0, 1080.0)
+  [INFO] Live VirtualDisplay mirror active: id=71 bounds=(0.0, 0.0, 1440.0, 1080.0)
+[PASS] DisplayTopology verified (live modes exercised: 3/3, origins restored)
+[TEST] AudioBridge: saved-UID crash recovery + missing-device fallback + SCK fallback...
+[PASS] AudioBridge crash-recovery & SCK fallback verified (system mode=ScreenCaptureKit 音频回退)
+[TEST] Control.handleBinaryInput: Cmd+- (0xBD), Insert (0x2D), and all 11 OEM punctuation VKs...
+[PASS] Control.handleBinaryInput verified (Cmd+- + Insert + 11 OEM punctuation keys)
+[TEST] VideoEncoder: Step 0 M4 4K120 pixel-budget cap + HEVC 120Mbps + -12900 safety...
+[PASS] VideoEncoder Step 0 M4 configuration verified (H.265 (HEVC))
+[TEST] NativeSession: Rust QKTP loopback (pair URI, handshake, video, audio, 0x30 binary input, 0x40 JSON)...
+  [STEP] client connected sid=1, waiting host onConnected...
+  [STEP] host connected sid=1, testing video...
+  [STEP] video loopback ok, testing audio...
+  [STEP] audio loopback ok (960 frames), testing 0x30 binary input...
+  [STEP] 0x30 binary input ok, testing 0x40 ControlJson...
+  [STEP] 0x40 ControlJson ok
+[PASS] NativeSession loopback verified (tx=5581B rx=930B)
+[PASS] All Step 1+2+3 Mac host checks passed!
+[TEST] Running in-process HAL host verification...
+[TEST] Loading HAL driver binary: build/QingKongAudio.driver/Contents/MacOS/QingKongAudio
+[PASS] Initialize & QueryInterface
+  Device 10: name='QingKong Virtual Speaker' uid='local.zhou.qingkong.audio.speaker' hidden=0
+  Device 20: name='QingKong Speaker Tap' uid='local.zhou.qingkong.audio.speaker.tap' hidden=1
+  Device 30: name='QingKong Virtual Mic' uid='local.zhou.qingkong.audio.mic' hidden=0
+  Device 40: name='QingKong Mic Feed' uid='local.zhou.qingkong.audio.mic.feed' hidden=1
+[PASS] Device enumeration & hidden/default flags
+[PASS] Custom properties ('qkSt', 'qkAc') attached to PlugIn & Device objects
+[PASS] Speaker -> Tap loopback PCM fidelity (maxErr=0)
+[PASS] Speaker >20ms stale timeout & StopIO silence gate
+[PASS] Mic Feed -> Virtual Mic 2ch & 1ch downmix (2ch L=0.425 R=0.142, 1ch=0.354)
+  Drift +300 PPM => measured asrcPpm=329, underflows=0, overflows=0
+  Drift -300 PPM => measured asrcPpm=-330, underflows=0, overflows=0
+[PASS] ASRC PI convergence at +300 PPM and -300 PPM with 0 underflow/overflow
+  AEC 80ms window: baselineRms=0.2121, attenuatedRms=0.0267, drop=18.0 dB, statusAtten=18.0 dB, farRms=0.385
+[PASS] Delayed far-end AEC attenuation across 80 ms window
+[PASS] All HAL driver host tests passed!
+[PASS] in-process HAL (QingKongAudio.driver + hal_host_test)
+[SKIPPED-NEEDS-SUDO] system coreaudiod enumeration (/Library/Audio/Plug-Ins/HAL/QingKongAudio.driver not installed; run: sudo bash scripts/install_audio_driver.sh)
+============================================================
+PASS: verify_step1_mac.sh completed successfully
+============================================================
+[PASS             ] ( 43.91s, rc=0) Step 1+3: Mac 宿主构建、固定签名身份验证与 verify_step1_mac — log=Tests/Logs/verify_1_2/05_mac_host.log
+
+----------------------------------------------------------------------
+[RUN][06_ipados] Step 3: iPadOS 客户端 Catalyst 构建测试与 Darwin FFI 实测
+Command: 
+bash clients/ipados/build_catalyst_test.sh
+
+----------------------------------------------------------------------
+=== [1/2] Mac Catalyst (arm64-apple-ios18.0-macabi) Full Build + @main Unit Tests ===
+Running Catalyst test binary...
+Running QingKong iPadOS Client Unit & Catalyst Tests...
+[PASS] testPairingUriParsing
+[PASS] testInputEventRoundtrip
+[PASS] testVideoToolboxDecoder
+[PASS] testAudioRingBuffer
+[PASS] testCoordinateNormalization
+[PASS] testCoreSessionFfiSmoke
+ALL IPADOS CATALYST TESTS PASSED
+
+=== [2/2] arm64-apple-darwin Real libqingkong_core.a FFI Loopback Integration Test ===
+Running Darwin real libqingkong_core.a FFI loopback test...
+Running Darwin Real libqingkong_core.a Live UDP Loopback FFI Test...
+DARWIN REAL LIBQINGKONG_CORE.A FFI LOOPBACK TEST PASSED (rxBytes=6430, txBytes=144)
+
+PASS: Milestone 2B (iPadOS Catalyst Build+Tests + Darwin Real libqingkong_core.a FFI) ALL GREEN.
+[PASS             ] (  6.12s, rc=0) Step 3: iPadOS 客户端 Catalyst 构建测试与 Darwin FFI 实测 — log=Tests/Logs/verify_1_2/06_ipados.log
+
+----------------------------------------------------------------------
+[RUN][07_windows] Step 3: Windows C++20 用户态工程语法与契约检查
+Command: 
+bash clients/windows/tests/check_syntax.sh
+
+----------------------------------------------------------------------
+[check_syntax] Verifying Windows project structure...
+[check_syntax] Running clang++ -std=c++20 -Wall -Wextra -Werror -fsyntax-only...
+  -> Checking core_client.cpp
+  -> Checking d3d_renderer.cpp
+  -> Checking dxgi_capture.cpp
+  -> Checking input_injector.cpp
+  -> Checking main.cpp
+  -> Checking nvenc_encoder.cpp
+  -> Checking virtual_devices.cpp
+[check_syntax] PASS: All Windows C++20 sources and CMake/WDK contracts verified.
+[PASS             ] (  2.26s, rc=0) Step 3: Windows C++20 用户态工程语法与契约检查 — log=Tests/Logs/verify_1_2/07_windows.log
+
+----------------------------------------------------------------------
+[RUN][08_android] Step 3: Android NDK 23.2 (AAudio+JNI) 离线编译与结构校验
+Command: 
+bash clients/android/check_android.sh
+
+----------------------------------------------------------------------
+=== Layer 1: Offline NDK 23.2 CMake + C++17 (AAudio & JNI) Verification ===
+[1/3] Running CMake 3.22.1 configure check for arm64-v8a (android-29)...
+-- The CXX compiler identification is Clang 12.0.9
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /Volumes/2T/dev/android/sdk/ndk/23.2.8568313/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/qk_android_check.CpCazy/cmake-build
+[2/3] Compiling aaudio_engine.cpp & qingkong_jni.cpp with aarch64-linux-android29-clang++...
+  -> Compiling aaudio_engine.cpp
+  -> Compiling qingkong_jni.cpp
+[3/3] Note: /Volumes/2T/远程/rust/qingkong-core/target/aarch64-linux-android/release/libqingkong_core.a not built yet; verifying aaudio_engine + qingkong_jni objects cleanly.
+=== Layer 2: Gradle 8.2.1, Manifest & Kotlin Structural Verification ===
+Using Gradle binary: /Volumes/2T/dev/android/gradle-home/wrapper/dists/gradle-8.2.1-all/d8pvvlun5bx6sdtwqhf8y9z4b/gradle-8.2.1/bin/gradle
+
+------------------------------------------------------------
+Gradle 8.2.1
+------------------------------------------------------------
+
+Build time:   2023-07-10 12:12:35 UTC
+Revision:     a38ec64d3c4612da9083cc506a1ccb212afeecaa
+
+Kotlin:       1.8.20
+Groovy:       3.0.17
+Ant:          Apache Ant(TM) version 1.10.13 compiled on January 4 2023
+JVM:          17.0.21.1 (Eclipse Adoptium 17.0.21.1+2)
+OS:           Mac OS X 26.7 aarch64
+
+Gradle project configuration check: PASS
+[check_android] PASS: NDK CMake/clang++ (AAudio + JNI) 0 errors & Android Kotlin/Gradle structure verified.
+[PASS             ] (  5.26s, rc=0) Step 3: Android NDK 23.2 (AAudio+JNI) 离线编译与结构校验 — log=Tests/Logs/verify_1_2/08_android.log
+
+----------------------------------------------------------------------
+[RUN][09_legacy_regression] 既有回归: unit.sh + bench.sh + cadence + Icon.swift + preview.sh
+Command: 
+bash Tests/unit.sh
+bash Tests/bench.sh
+build/bench cadence | tee Tests/Logs/cadence.log
+swift Sources/Icon.swift
+bash Tests/preview.sh
+
+----------------------------------------------------------------------
+=== RUN   TestInbox
+--- PASS: TestInbox (0.00s)
+=== RUN   TestCancelDownloadSeqFilter
+--- PASS: TestCancelDownloadSeqFilter (0.00s)
+=== RUN   TestCongestionWindow
+--- PASS: TestCongestionWindow (0.08s)
+=== RUN   TestVideoQueueNonBlockingAndKeySupersede
+--- PASS: TestVideoQueueNonBlockingAndKeySupersede (0.00s)
+=== RUN   TestBytePacerCleanVsCongested
+--- PASS: TestBytePacerCleanVsCongested (0.00s)
+=== RUN   TestAVCCPayloaderH264AndH265
+--- PASS: TestAVCCPayloaderH264AndH265 (0.00s)
+=== RUN   TestCountNackPacketsAndRateCoordination
+--- PASS: TestCountNackPacketsAndRateCoordination (0.00s)
+=== RUN   TestLANOnly
+--- PASS: TestLANOnly (0.00s)
+=== RUN   TestRejectTrailingData
+--- PASS: TestRejectTrailingData (0.00s)
+=== RUN   TestChallengeReplay
+--- PASS: TestChallengeReplay (0.00s)
+=== RUN   TestSubnetMatrix
+--- PASS: TestSubnetMatrix (0.00s)
+=== RUN   TestParallelPairing
+--- PASS: TestParallelPairing (0.05s)
+=== RUN   TestExpiryAndResourceBound
+--- PASS: TestExpiryAndResourceBound (0.00s)
+=== RUN   TestNoControlBeforePairing
+--- PASS: TestNoControlBeforePairing (0.00s)
+=== RUN   TestDirectHostEndpointAndConnect
+failed to unmarshal SDP: sdp: syntax error at pos 1: "n"
+--- PASS: TestDirectHostEndpointAndConnect (0.00s)
+=== RUN   TestSDPProfileDetection
+--- PASS: TestSDPProfileDetection (0.00s)
+=== RUN   TestTunedUDPNetServiceType
+--- PASS: TestTunedUDPNetServiceType (0.00s)
+=== RUN   TestBoundInterfaceUDPSocket
+--- PASS: TestBoundInterfaceUDPSocket (0.00s)
+=== RUN   TestFilterLANOfferSDPAndVirtualInterfaces
+--- PASS: TestFilterLANOfferSDPAndVirtualInterfaces (0.00s)
+PASS
+ok  	home/link	1.630s
+PASS lifecycle matrix 48
+RemoteInput validation passed, 1001 points, invalid coordinates and flags, scroll bounds
+{
+  seed: 11335689,
+  passed: [
+    'desktop and detail styles',
+    'Chrome touchscreen tap',
+    'centre',
+    'letterbox',
+    'long-press',
+    'long-press-with-jitter',
+    'drag-above-touch-slop',
+    'unzoomed-single-finger-drag',
+    'cancel-drag',
+    'blur-drag',
+    'reset-hold',
+    'mouse',
+    'wheel-vertical-1x',
+    'wheel-horizontal-1x',
+    'vertical-finger-scroll',
+    'ignore-three-tap',
+    'pinch-out-zoom-in',
+    'zoom-tap',
+    'zoomed-single-finger-pan',
+    'zoomed-single-finger-pan-reverse',
+    'zoomed-single-finger-pan-before-lift',
+    'zoomed-pan-lift',
+    'zoomed-tap-and-drag',
+    'zoomed-two-finger-scroll-vertical',
+    'zoomed-two-finger-scroll-horizontal',
+    'pinch-in-zoom-out',
+    'asymmetric-pinch-out',
+    'asymmetric-pinch-in',
+    'window-resize-preserves-zoom',
+    'two-finger-momentum-flick',
+    'snap-near-1x-up',
+    'snap-near-1x-down',
+    'scroll-lock-with-spread',
+    'vertical-stagger',
+    'third-finger-cancels-zoom',
+    'three-finger-down-does-not-exit-fullscreen',
+    'zoom-lock-blocks-pinch',
+    'zoom-lock-allows-scroll',
+    'touch-hides-cursor',
+    'touch-hides-cursor-again',
+    'pointer-relative-micro-nudge',
+    'pointer-relative-move',
+    'pointer-zoomed-pan',
+    'view-only-blocks-tap-and-key',
+    'view-only-allows-local-zoom-pan',
+    'touch-tap-records-cursor-pos',
+    'macro-right-click-uses-last-tap-pos',
+    'view-only-clears-drag-lock',
+    'cover-full-height-tap',
+    'fill-full-tap',
+    'zoomed-single-finger-momentum-pan',
+    'pointer-sensitivity-2x',
+    'pointer-sensitivity-1x',
+    'scroll-inverted-and-2x',
+    'scroll-orthogonal-jitter-filter',
+    'external-keyboard-swap-cmd-ctrl',
+    'keys',
+    '1000 interrupted gestures',
+    'dynamic-cursor-shapes',
+    'offline'
+  ],
+  browser: '159.0.8154.108'
+}
+{"duration":10,"fps":30,"immediate":10,"repeat":10,"source":1,"submitted":20,"time":1797672537461}
+{"duration":10,"fps":30,"immediate":150,"repeat":0,"source":15,"submitted":150,"time":1797672537465}
+{"duration":10,"fps":30,"immediate":300,"repeat":0,"source":30,"submitted":300,"time":1797672537465}
+{"duration":10,"fps":30,"immediate":300,"repeat":0,"source":60,"submitted":300,"time":1797672537465}
+{"duration":10,"fps":30,"immediate":300,"repeat":0,"source":120,"submitted":300,"time":1797672537465}
+{"duration":10,"fps":60,"immediate":10,"repeat":10,"source":1,"submitted":20,"time":1797672537465}
+{"duration":10,"fps":60,"immediate":150,"repeat":0,"source":15,"submitted":150,"time":1797672537465}
+{"duration":10,"fps":60,"immediate":300,"repeat":0,"source":30,"submitted":300,"time":1797672537465}
+{"duration":10,"fps":60,"immediate":600,"repeat":0,"source":60,"submitted":600,"time":1797672537465}
+{"duration":10,"fps":60,"immediate":600,"repeat":0,"source":120,"submitted":600,"time":1797672537465}
+{"duration":10,"fps":120,"immediate":10,"repeat":10,"source":1,"submitted":20,"time":1797672537465}
+{"duration":10,"fps":120,"immediate":150,"repeat":0,"source":15,"submitted":150,"time":1797672537465}
+{"duration":10,"fps":120,"immediate":300,"repeat":0,"source":30,"submitted":300,"time":1797672537465}
+{"duration":10,"fps":120,"immediate":600,"repeat":0,"source":60,"submitted":600,"time":1797672537465}
+{"duration":10,"fps":120,"immediate":1200,"repeat":0,"source":120,"submitted":1200,"time":1797672537465}
+{"t":"PASS cadence","time":1797672539029}
+PASS rendered pairing QR
+[PASS             ] ( 24.05s, rc=0) 既有回归: unit.sh + bench.sh + cadence + Icon.swift + preview.sh — log=Tests/Logs/verify_1_2/09_legacy_regression.log
+
+----------------------------------------------------------------------
+[CHECK][10_sys_hal] 系统级 CoreAudio HAL 安装与枚举状态
+----------------------------------------------------------------------
+[SKIPPED-NEEDS-SUDO] /Library/Audio/Plug-Ins/HAL/QingKongAudio.driver 未安装（需要 sudo 权限）。
+请手动执行: sudo bash scripts/install_audio_driver.sh
+[SKIPPED-NEEDS-SUDO] (  0.02s, rc=0) 系统级 CoreAudio HAL 驱动加载枚举 — 需手动执行 sudo bash scripts/install_audio_driver.sh 安装并重载 coreaudiod
+
+----------------------------------------------------------------------
+[RUN][11_cleanliness] 环境洁净核查: 无残留虚拟屏 / 进程 / 音频路由污染
+Command: 
+python3 - "$STATE_BEFORE" "$STATE_AFTER" << "PY"
+import json, os, re, subprocess, sys
+
+before = json.load(open(sys.argv[1]))
+after = json.load(open(sys.argv[2]))
+
+b_out = before.get("default_output")
+a_out = after.get("default_output")
+assert b_out == a_out, f"Default output changed: {b_out} -> {a_out}"
+
+b_sys = before.get("default_system_output")
+a_sys = after.get("default_system_output")
+assert b_sys == a_sys, f"Default system output changed: {b_sys} -> {a_sys}"
+
+displays_only = subprocess.check_output(["system_profiler", "SPDisplaysDataType"], text=True)
+assert "QingKong" not in displays_only and "Virtual Display" not in displays_only, (
+    f"Leftover virtual display found in SPDisplaysDataType:\n{displays_only}"
+)
+
+disp_before = re.findall(r"Online: Yes", before["sp_displays_audio"])
+disp_after = re.findall(r"Online: Yes", after["sp_displays_audio"])
+assert len(disp_before) == len(disp_after), (
+    f"Online display count changed: {len(disp_before)} -> {len(disp_after)}"
+)
+procs = after.get("procs", [])
+assert len(procs) == 0, f"Leftover processes detected: {procs}"
+print(f"PASS: Environment clean (default_output={a_out!r}, displays={len(disp_after)}, leftover_procs=0)")
+PY
+
+----------------------------------------------------------------------
+PASS: Environment clean (default_output='QSN-CBB', displays=1, leftover_procs=0)
+[PASS             ] (  0.40s, rc=0) 环境洁净核查: 无残留虚拟屏 / 进程 / 音频路由污染 — log=Tests/Logs/verify_1_2/11_cleanliness.log
+
+======================================================================
+「轻控 1.2.0」全链路验收汇总 (总耗时: 167.67s)
+======================================================================
+检查项                                          | 状态             | 耗时(s) | RC   | 说明
+------------------------------------------------------------------------------------------------------------------------
+Step 0: 架构文档与 4K120 报告静态核验   | PASS               |    0.05 |    0 | log=Tests/Logs/verify_1_2/01_step0_docs.log
+Step 0: VideoToolbox 4K120 零 CPU 填充微基准实测 | PASS               |   82.52 |    0 | log=Tests/Logs/verify_1_2/02_vt_4k120_bench.log
+Step 1: CoreAudio HAL 驱动编译与进程内环回测试 | PASS               |    0.97 |    0 | log=Tests/Logs/verify_1_2/03_hal_audio.log
+Step 2: Rust qingkong-core 离线编译测试与 qk_opus_* 符号隔离 | PASS               |    0.44 |    0 | log=Tests/Logs/verify_1_2/04_rust_core.log
+Step 1+3: Mac 宿主构建、固定签名身份验证与 verify_step1_mac | PASS               |   43.91 |    0 | log=Tests/Logs/verify_1_2/05_mac_host.log
+Step 3: iPadOS 客户端 Catalyst 构建测试与 Darwin FFI 实测 | PASS               |    6.12 |    0 | log=Tests/Logs/verify_1_2/06_ipados.log
+Step 3: Windows C++20 用户态工程语法与契约检查 | PASS               |    2.26 |    0 | log=Tests/Logs/verify_1_2/07_windows.log
+Step 3: Android NDK 23.2 (AAudio+JNI) 离线编译与结构校验 | PASS               |    5.26 |    0 | log=Tests/Logs/verify_1_2/08_android.log
+既有回归: unit.sh + bench.sh + cadence + Icon.swift + preview.sh | PASS               |   24.05 |    0 | log=Tests/Logs/verify_1_2/09_legacy_regression.log
+系统级 CoreAudio HAL 驱动加载枚举         | SKIPPED-NEEDS-SUDO |    0.02 |    0 | 需手动执行 sudo bash scripts/install_audio_driver.sh 安装并重载 coreaudiod
+环境洁净核查: 无残留虚拟屏 / 进程 / 音频路由污染 | PASS               |    0.40 |    0 | log=Tests/Logs/verify_1_2/11_cleanliness.log
+------------------------------------------------------------------------------------------------------------------------
+统计: PASS=10, FAIL=0, SKIPPED-NEEDS-SUDO=1, SKIPPED=0, TOTAL=11
+FINAL RESULT: PASS (with 1 SKIPPED-NEEDS-SUDO, 0 SKIPPED)

@@ -1,0 +1,36 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running unittests src/lib.rs (target/debug/build/qingkong-core/edf8c7fbdb95e4b5/out/qingkong_core-edf8c7fbdb95e4b5)
+
+running 12 tests
+test crypto::tests::replay_window_2048_bits ... ok
+test protocol::tests::qktp_header_rejects_bad_magic_and_short ... ok
+test protocol::tests::qktp_header_roundtrip ... ok
+test pairing::tests::pairing_hmac_and_uri_roundtrip ... ok
+test pairing::tests::tofu_pinning_and_mitm_conflict_detection ... ok
+test crypto::tests::session_aead_seal_open_aad_and_replay ... ok
+test fec::tests::fec_xor_fast_path_m1 ... ok
+test fec::tests::nack_retransmission_recovers_when_fec_disabled ... ok
+test protocol::tests::reliable_arq_reorders_and_retransmits ... ok
+test audio::tests::opus_48k_arbitrary_frame_fifo_and_roundtrip ... ok
+test fec::tests::fec_4k_multi_block_recovers_losses_across_blocks_including_short_tail ... ok
+test audio::tests::pi_asrc_converges_under_300_ppm_clock_drift ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/challenger_regression_tests.rs (target/debug/build/qingkong-core/e565e59dcd687df9/out/challenger_regression_tests-e565e59dcd687df9)
+
+running 1 test
+test fec_parity_arriving_before_first_slice_recovers_missing_slice ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration_tests.rs (target/debug/build/qingkong-core/b43edb65201ca0da/out/integration_tests-b43edb65201ca0da)
+
+running 2 tests
+test pairing_security_rejects_bad_secret_and_mitm_fingerprint_and_supports_tofu ... ok
+test ffi_udp_loopback_video_audio_reliable_and_reentrant_callbacks ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+    Finished `release` profile [optimized] target(s) in 0.04s
+PASS: libqingkong_core.a exposes _qk_opus_* and zero bare _opus_* symbols.

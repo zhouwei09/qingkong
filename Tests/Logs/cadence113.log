@@ -1,0 +1,16 @@
+{"duration":10,"fps":30,"immediate":10,"repeat":10,"source":1,"submitted":20,"time":1797270652531}
+{"duration":10,"fps":30,"immediate":150,"repeat":0,"source":15,"submitted":150,"time":1797270652538}
+{"duration":10,"fps":30,"immediate":300,"repeat":0,"source":30,"submitted":300,"time":1797270652538}
+{"duration":10,"fps":30,"immediate":300,"repeat":0,"source":60,"submitted":300,"time":1797270652538}
+{"duration":10,"fps":30,"immediate":300,"repeat":0,"source":120,"submitted":300,"time":1797270652538}
+{"duration":10,"fps":60,"immediate":10,"repeat":10,"source":1,"submitted":20,"time":1797270652538}
+{"duration":10,"fps":60,"immediate":150,"repeat":0,"source":15,"submitted":150,"time":1797270652538}
+{"duration":10,"fps":60,"immediate":300,"repeat":0,"source":30,"submitted":300,"time":1797270652538}
+{"duration":10,"fps":60,"immediate":600,"repeat":0,"source":60,"submitted":600,"time":1797270652538}
+{"duration":10,"fps":60,"immediate":600,"repeat":0,"source":120,"submitted":600,"time":1797270652538}
+{"duration":10,"fps":120,"immediate":10,"repeat":10,"source":1,"submitted":20,"time":1797270652538}
+{"duration":10,"fps":120,"immediate":150,"repeat":0,"source":15,"submitted":150,"time":1797270652538}
+{"duration":10,"fps":120,"immediate":300,"repeat":0,"source":30,"submitted":300,"time":1797270652538}
+{"duration":10,"fps":120,"immediate":600,"repeat":0,"source":60,"submitted":600,"time":1797270652538}
+{"duration":10,"fps":120,"immediate":1200,"repeat":0,"source":120,"submitted":1200,"time":1797270652538}
+{"t":"PASS cadence","time":1797270652538}

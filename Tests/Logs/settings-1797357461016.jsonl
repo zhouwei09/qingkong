@@ -1,0 +1,41 @@
+{"time":1797357461025,"value":{"height":1080,"mode":"settings","t":"ready","time":1797357461022,"width":1920}}
+{"time":1797357462105,"value":{"session":1,"t":"connected","time":1797357462105}}
+{"time":1797357462257,"value":{"ok":true,"session":1,"t":"play","time":1797357462257}}
+{"time":1797357462308,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797357462308}}
+{"time":1797357462308,"value":{"ms":1797357462307,"seq":0,"session":1,"t":"video","time":1797357462308}}
+{"time":1797357462308,"value":{"ms":1797357462307,"seq":0,"session":1,"t":"audio","time":1797357462307}}
+{"time":1797357463308,"value":{"ms":1797357463308,"seq":1,"session":1,"t":"audio","time":1797357463308}}
+{"time":1797357463309,"value":{"bytes":749618,"encodeP50ms":6.064792047254741,"encodeP95ms":7.081334013491869,"frames":58,"seq":1,"t":"encoder","time":1797357463308}}
+{"time":1797357463309,"value":{"ms":1797357463308,"seq":1,"session":1,"t":"video","time":1797357463308}}
+{"time":1797357464308,"value":{"ms":1797357464307,"seq":2,"session":1,"t":"audio","time":1797357464307}}
+{"time":1797357464308,"value":{"bytes":791185,"encodeP50ms":6.200875039212406,"encodeP95ms":7.145917043089867,"frames":60,"seq":2,"t":"encoder","time":1797357464307}}
+{"time":1797357464309,"value":{"ms":1797357464307,"seq":2,"session":1,"t":"video","time":1797357464308}}
+{"time":1797357464429,"value":{"name":"pinch out zoom in","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],["End"]]}}
+{"time":1797357464526,"value":{"name":"pinch out zoom in","messages":[],"view":"translate3d(0px, 0px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357464530,"value":{"name":"zoomed single-finger pan before lift","steps":[["Start",[590,325]],["Move",[640,375]]]}}
+{"time":1797357464609,"value":{"name":"zoomed single-finger pan before lift","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357464610,"value":{"pointerToTransformMS":0.7000000476837158}}
+{"time":1797357464611,"value":{"name":"lift after pan","steps":[["End"]]}}
+{"time":1797357464659,"value":{"name":"lift after pan","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357464660,"value":{"name":"zoomed two-finger vertical scroll","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797357464758,"value":{"name":"zoomed two-finger vertical scroll","messages":[{"t":"wheel","x":0.47836538461538464,"y":0.46153846153846156,"dx":0,"dy":-100}],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357464759,"value":{"name":"zoomed two-finger horizontal scroll","steps":[["Start",[490,325],[690,325]],["Move",[440,325],[640,325]],["End"]]}}
+{"time":1797357464858,"value":{"name":"zoomed two-finger horizontal scroll","messages":[{"t":"wheel","x":0.47836538461538464,"y":0.46153846153846156,"dx":-100,"dy":0}],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357464859,"value":{"name":"third contact swipe down","steps":[["Start",[490,325],[690,325],[800,325]],["Move",[490,480],[690,480],[800,480]],["End"]]}}
+{"time":1797357464958,"value":{"name":"third contact swipe down","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357464959,"value":{"name":"third tap","steps":[["Start",[490,325],[690,325],[800,325]],["End"]]}}
+{"time":1797357465025,"value":{"name":"third tap","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357465026,"value":{"name":"pinch in zoom out","steps":[["Start",[390,325],[790,325]],["Move",[490,325],[690,325]],["End"]]}}
+{"time":1797357465125,"value":{"name":"pinch in zoom out","messages":[],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357465128,"value":{"name":"single-finger swipe down no fullscreen exit","steps":[["Start",[590,60]],["Move",[590,320]],["End"]]}}
+{"time":1797357465225,"value":{"name":"single-finger swipe down no fullscreen exit","messages":[{"t":"down","x":0.5,"y":0.09230769230769231},{"t":"move","x":0.5,"y":0.49230769230769234},{"t":"up","x":0.5,"y":0.49230769230769234}],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357465308,"value":{"bytes":782740,"encodeP50ms":6.068208022043109,"encodeP95ms":6.908458075486124,"frames":60,"seq":3,"t":"encoder","time":1797357465308}}
+{"time":1797357465308,"value":{"ms":1797357465307,"seq":3,"session":1,"t":"video","time":1797357465308}}
+{"time":1797357465308,"value":{"ms":1797357465307,"seq":3,"session":1,"t":"audio","time":1797357465307}}
+{"time":1797357465393,"value":{"name":"view-only blocks tap","steps":[["Start",[590,325]],["End"]]}}
+{"time":1797357465458,"value":{"name":"view-only blocks tap","messages":[],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797357466308,"value":{"bytes":788421,"encodeP50ms":5.869916989468038,"encodeP95ms":6.150624947622418,"frames":60,"seq":4,"t":"encoder","time":1797357466308}}
+{"time":1797357466308,"value":{"ms":1797357466307,"seq":4,"session":1,"t":"audio","time":1797357466307}}
+{"time":1797357466308,"value":{"ms":1797357466307,"seq":4,"session":1,"t":"video","time":1797357466308}}
+{"time":1797357466960,"value":"PASS touch gestures and UI controls over WebRTC"}
+{"time":1797357467072,"value":{"session":1,"t":"closed","time":1797357467072}}

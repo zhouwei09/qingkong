@@ -1,0 +1,36 @@
+{"time":1797274329185,"value":{"height":1080,"mode":"settings","t":"ready","time":1797274329182,"width":1920}}
+{"time":1797274329549,"value":"ReferenceError: Cannot access 'call' before initialization\n    at refreshHost (http://127.0.0.1:8966/app.js:45:3)\n    at startHostPoll (http://127.0.0.1:8966/app.js:60:3)\n    at http://127.0.0.1:8966/app.js:63:1"}
+{"time":1797274329841,"value":{"session":1,"t":"connected","time":1797274329840}}
+{"time":1797274330008,"value":{"ok":true,"session":1,"t":"play","time":1797274330008}}
+{"time":1797274330058,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797274330058}}
+{"time":1797274330058,"value":{"ms":1797274330058,"seq":0,"session":1,"t":"video","time":1797274330058}}
+{"time":1797274330058,"value":{"ms":1797274330058,"seq":0,"session":1,"t":"audio","time":1797274330058}}
+{"time":1797274331059,"value":{"bytes":736813,"encodeP50ms":6.293209036812186,"encodeP95ms":7.994665997102857,"frames":57,"seq":1,"t":"encoder","time":1797274331058}}
+{"time":1797274331059,"value":{"ms":1797274331058,"seq":1,"session":1,"t":"audio","time":1797274331058}}
+{"time":1797274331060,"value":{"ms":1797274331058,"seq":1,"session":1,"t":"video","time":1797274331058}}
+{"time":1797274332059,"value":{"ms":1797274332058,"seq":2,"session":1,"t":"audio","time":1797274332058}}
+{"time":1797274332059,"value":{"bytes":791172,"encodeP50ms":7.692374987527728,"encodeP95ms":8.219540992286056,"frames":60,"seq":2,"t":"encoder","time":1797274332058}}
+{"time":1797274332060,"value":{"ms":1797274332058,"seq":2,"session":1,"t":"video","time":1797274332058}}
+{"time":1797274332204,"value":{"name":"pinch and pan","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],80,["Move",[390,365],[790,365]],["End"]]}}
+{"time":1797274332409,"value":{"name":"pinch and pan","messages":[],"view":"translate3d(0px, 40px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274332413,"value":{"name":"direct pan before lift","steps":[["Start",[490,325],[690,325]],["Move",[490,375],[690,375]]]}}
+{"time":1797274332493,"value":{"name":"direct pan before lift","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274332495,"value":{"pointerToTransformMS":1.0999999642372131}}
+{"time":1797274332495,"value":{"name":"lift after pan","steps":[["End"]]}}
+{"time":1797274332542,"value":{"name":"lift after pan","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274332595,"value":{"name":"quick bar scroll while zoomed","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797274332692,"value":{"name":"quick bar scroll while zoomed","messages":[{"t":"wheel","x":0.5,"y":0.4307692307692308,"dx":0,"dy":-100}],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274332894,"value":{"name":"locked scroll Mac","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797274332992,"value":{"name":"locked scroll Mac","messages":[{"t":"wheel","x":0.5,"y":0.4307692307692308,"dx":0,"dy":-100}],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274333058,"value":{"ms":1797274333058,"seq":3,"session":1,"t":"audio","time":1797274333058}}
+{"time":1797274333058,"value":{"bytes":782771,"encodeP50ms":6.834500003606081,"encodeP95ms":8.147584041580558,"frames":60,"seq":3,"t":"encoder","time":1797274333058}}
+{"time":1797274333059,"value":{"ms":1797274333058,"seq":3,"session":1,"t":"video","time":1797274333058}}
+{"time":1797274333144,"value":{"name":"pad single-finger scroll","steps":[["Start",[590,325]],["Move",[590,265]],["End"]]}}
+{"time":1797274333242,"value":{"name":"pad single-finger scroll","messages":[{"t":"wheel","x":0.5,"y":0.4307692307692308,"dx":0,"dy":-120}],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274333244,"value":{"name":"third contact","steps":[["Start",[490,325],[690,325],[800,325]],["Move",[490,395],[690,395],[800,395]],["End"]]}}
+{"time":1797274333342,"value":{"name":"third contact","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274333342,"value":{"name":"third tap","steps":[["Start",[490,325],[690,325],[800,325]],["End"]]}}
+{"time":1797274333409,"value":{"name":"third tap","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274333812,"value":"PASS touch gestures over WebRTC"}
+{"time":1797274333924,"value":{"session":1,"t":"closed","time":1797274333924}}
+{"time":1797274334089,"value":"AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   \"ReferenceError: Cannot access 'call' before initialization\\n\" +\n+     '    at refreshHost (http://127.0.0.1:8966/app.js:45:3)\\n' +\n+     '    at startHostPoll (http://127.0.0.1:8966/app.js:60:3)\\n' +\n+     '    at http://127.0.0.1:8966/app.js:63:1'\n+ ]\n- []\n\n    at /Volumes/2T/远程/Tests/settings.cjs:152:12\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at process.processImmediate (node:internal/timers:541:9)"}

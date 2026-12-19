@@ -1,0 +1,10 @@
+{"height":1080,"mode":"normal","t":"ready","time":1797582007804,"width":1920}
+{"session":1,"t":"connected","time":1797582008806}
+{"ok":true,"session":1,"t":"play","time":1797582008884}
+{"ms":1797582008934,"seq":0,"session":1,"t":"audio","time":1797582008934}
+{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582008935}
+{"ms":1797582008934,"seq":0,"session":1,"t":"video","time":1797582008935}
+{"ms":1797582009934,"seq":1,"session":1,"t":"audio","time":1797582009934}
+{"bytes":317957,"encodeP50ms":3.5588750615715981,"encodeP95ms":4.2538749985396862,"frames":60,"seq":1,"t":"encoder","time":1797582009934}
+{"ms":1797582009934,"seq":1,"session":1,"t":"video","time":1797582009935}
+{"session":1,"t":"closed","time":1797582010911}

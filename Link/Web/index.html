@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="轻控"><meta name="theme-color" content="#eff4ff">
+<link rel="manifest" href="/manifest.json"><link rel="icon" type="image/svg+xml" href="/icon.svg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>轻控 · Mac</title><link href="/style.css" rel="stylesheet">
+<script defer src="/auth.js"></script><script defer src="/touch.js"></script><script defer src="/app.js"></script>
+</head>
+<body>
+<video muted playsinline autoplay></video>
+<div id="topShield" aria-hidden="true"></div>
+<main><section>
+  <svg class="mark" viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="g" x2=".8" y2="1"><stop stop-color="#5699ff"/><stop offset="1" stop-color="#2142eb"/></linearGradient></defs><rect width="96" height="96" rx="23" fill="url(#g)"/><path d="M44 62H20Q14 62 14 56V27Q14 21 20 21H69Q75 21 75 27V34M34 72H44" stroke="white" stroke-width="5.5" fill="none" stroke-linecap="round"/><rect x="52" y="41" width="31" height="39" rx="6" fill="#98ffea"/><path d="M64 74H71" stroke="#2455ef" stroke-width="3" stroke-linecap="round"/></svg>
+  <h1>轻控</h1>
+  <p id="hint" aria-live="polite">只要电脑端打开「轻控」，选择电脑即可直接控制。</p>
+  <form><div id="hosts" role="radiogroup" aria-label="选择要控制的电脑" hidden></div><input id="secret" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="输入 Mac 上的连接码" aria-label="连接码" hidden><button id="join">连接 Mac</button></form>
+  <div id="guide">双指拉开放大 · 双指内拉缩小 · 放大后单指滑方向 · 双指同向翻页</div>
+  <button type="button" id="how">如何添加到 iPad 桌面原生全屏？</button>
+  <p id="howText" hidden>用 Safari 打开此页面，点分享 → 添加到主屏幕，选择「作为网页 App 打开」。之后只要 Mac 打开「轻控」，从桌面图标打开即可直接选择电脑控制，无需再输连接码。</p>
+</section></main>
+<img id="detail" alt="" decoding="async" hidden>
+<svg id="cursor" hidden width="22" height="29" viewBox="0 0 22 29" aria-hidden="true"><path d="M2 2L2 23L7.6 17.6L12 27L16.3 25L12 16H20Z" stroke="white" stroke-width="1.65" stroke-linejoin="round" fill="#111722"/></svg>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<div id="gestureHud" role="status" aria-live="off" hidden></div>
+<div id="netHud" hidden aria-label="实时网络状态，拖动可移动位置"><i class="hud-dot"></i><span id="netHudText"></span></div>
+<button id="handle" aria-label="远程操作与设置，拖动可换位置" aria-expanded="false" aria-controls="tools" hidden><span id="handleIcon"></span><span id="mini">操作</span></button>
+<div id="quickDock" role="toolbar" aria-label="快捷操作栏" hidden></div>
+<div id="zoomBar" role="group" aria-label="缩放预览与还原" hidden><div id="zoomMap" aria-hidden="true"><span id="zoomBox"></span></div><button id="quickFit" type="button" title="还原 1× 缩放">1.0× 还原</button></div>
+<div id="macroBar" role="toolbar" aria-label="快捷悬浮按键，拖动把手移动" hidden><span id="macroGrip" aria-label="拖动快捷条" title="拖动位置">⋮⋮</span></div>
+<div id="vmouse" role="region" aria-label="虚拟鼠标" hidden><div id="vmHead"><span>虚拟鼠标</span><button id="vmClose" type="button" aria-label="关闭虚拟鼠标">×</button></div><div id="vmBtns"><button id="vmLeft" type="button">左键</button><button id="vmDrag" type="button" aria-pressed="false">拖拽</button><button id="vmRight" type="button">右键</button></div><div id="vmBody"><div id="vmPad" aria-label="拖动移动指针">拖动移动指针</div><div id="vmScroll" aria-label="上下滑动滚轮">滚<br>轮</div></div></div>
+<nav id="tools" aria-label="远程控制" hidden>
+  <div class="page" id="page-home">
+    <button type="button" id="secBanner" class="sec-banner" data-nav="security"><span id="secBannerText">UDP 局域网加密直连 · 隐私可配置</span><i>›</i></button>
+    <header class="drawer-head"><div class="head-meta"><strong>操作</strong><span id="size">连接中</span><b id="actual">— FPS</b><em id="enhanced" hidden>原图</em></div><button id="close" type="button" aria-label="关闭设置">×</button></header>
+    <div id="homeTiles" class="tile-grid"></div>
+    <div class="card">
+      <label class="switch-row compact-top"><span class="m-left" id="macroLabel">快捷悬浮按键</span><input type="checkbox" id="macroBarToggle"></label>
+      <div id="inputMode" class="seg mt-sm" role="group" aria-label="操控模式"><button type="button" data-mode="pad">屏幕触控</button><button type="button" data-mode="pointer">鼠标指针</button></div>
+      <div id="modeHint" class="subhint">轻点左键 · 放大后单指滑方向 · 双指同向翻页</div>
+      <label class="switch-row mt-sm"><span>虚拟鼠标</span><input type="checkbox" id="virtualMouse"></label>
+    </div>
+    <div id="homeMenu" class="menu-list"></div>
+    <button type="button" id="sysEntry" class="menu-row standalone" data-nav="system"><span class="m-left">系统快捷操作</span><span class="m-right"><i>›</i></span></button>
+  </div>
+  <div class="page" id="page-quality" hidden data-title="画质" data-back="home">
+    <div class="sec-title">帧率与画面（全解锁 · 零限制）</div>
+    <div id="framerate" class="seg" role="group" aria-label="目标帧率"><button type="button" data-fps="30">30 帧</button><button type="button" data-fps="60">60 帧</button><button type="button" data-fps="90">90 帧</button><button type="button" data-fps="120">120 帧</button></div>
+    <div id="bitrateMode" class="seg mt" role="group" aria-label="码率模式"><button type="button" data-bmode="preset" aria-pressed="true">预设画质</button><button type="button" data-bmode="custom" aria-pressed="false">自定义码率</button></div>
+    <div id="quality" class="seg mt" role="group" aria-label="画质"><button type="button" data-width="0">自动</button><button type="button" data-width="1920">1080p</button><button type="button" data-width="2560">1440p</button><button type="button" data-width="3840">原画 4K</button></div>
+    <div id="customBitrateBox" class="card mt" hidden><div class="slider-head"><span>目标码率</span><strong id="bitrateVal">16 Mbps</strong></div><input type="range" id="bitrateSlider" min="4" max="60" step="2" value="16" aria-label="自定义码率"><div class="slider-scale"><span>4M 省流</span><span>24M 超清</span><span>60M 极清</span></div></div>
+    <div id="trafficEst" class="subhint mt">局域网直连免流量 · 预估速率约 60 MB/分钟</div>
+    <div class="card mt" id="qualitySwitches"></div>
+  </div>
+  <div class="page" id="page-screen" hidden data-title="屏幕" data-back="home">
+    <div class="sec-title">多显示屏管理</div>
+    <div class="card"><div id="displayList" class="radio-list"></div><button type="button" class="menu-row inner" data-nav="resolution"><span class="m-left">分辨率</span><span class="m-right"><em id="curResLabel">跟随被控端</em><i>›</i></span></button></div>
+    <div class="card mt" id="screenSwitches"></div>
+    <div class="sec-title mt">画面适应</div>
+    <div id="displayMode" class="seg" role="group" aria-label="画面显示"><button type="button" data-fit="contain">原生比例</button><button type="button" data-fit="cover">等比铺满</button><button type="button" data-fit="fill">拉伸填满</button></div>
+  </div>
+  <div class="page" id="page-resolution" hidden data-title="分辨率" data-back="screen"><div class="subhint">选择后立即生效，断开或退出轻控后自动还原 Mac 原分辨率。</div><div id="resList" class="res-list mt"></div></div>
+  <div class="page" id="page-peripherals" hidden data-title="外设与触控" data-back="home"><div class="sec-title">指针与滚轮调校</div><div class="card"><div class="slider-block"><div class="slider-head"><span>指针灵敏度</span><strong id="sensVal">1.0×</strong></div><input type="range" id="sensSlider" min="0.5" max="2.5" step="0.1" value="1" aria-label="指针灵敏度"></div><div class="slider-block"><div class="slider-head"><span>滚动速度</span><strong id="scrollVal">1.0×</strong></div><input type="range" id="scrollSlider" min="0.5" max="2.5" step="0.1" value="1" aria-label="滚动速度"></div></div><div class="sec-title mt">键鼠习惯</div><div class="card" id="periphSwitches"></div></div>
+  <div class="page" id="page-security" hidden data-title="安全" data-back="home"><div class="card" id="secSwitches"></div><div class="card mt"><button id="lockNow" type="button" class="menu-row inner danger-row"><span class="m-left-col"><span>立即锁屏 Mac</span><small>锁屏后将断开并停止共享，需回 Mac 解锁重开</small></span><span class="m-right"><em id="lockNowHint">⌃⌘Q</em><i>›</i></span></button></div><div class="subhint">防窥屏在断开远控、退出轻控或 Mac 本机按 Esc 后自动解除并同步状态。</div></div>
+  <div class="page" id="page-tools" hidden data-title="工具" data-back="home"><div class="card" id="toolBtns"></div><div id="fileProgressBox" class="card mt" hidden><div class="slider-head"><span id="fileProgLabel">准备传输…</span><button id="cancelFile" type="button" class="link-btn">取消</button></div><div class="prog-track"><div id="fileProgFill" class="prog-fill"></div></div></div><div class="sec-title mt">剪贴板同步</div><div class="card"><div class="pair-btns"><button id="clipPush" type="button">iPad → Mac</button><button id="clipPull" type="button">Mac → iPad</button></div><div id="clipStatus" class="subhint"></div><button id="clipCopyBtn" type="button" class="clip-copy-btn" hidden>一键复制 Mac 剪贴板</button></div></div>
+  <div class="page" id="page-more" hidden data-title="更多" data-back="home"><div class="menu-list"><button type="button" class="menu-row" data-nav="network"><span class="m-left">网络状态</span><span class="m-right"><em id="moreRtt">测量中</em><i>›</i></span></button></div><div class="card mt" id="moreSwitches"></div><div class="menu-list mt" id="moreBtns"></div></div>
+  <div class="page" id="page-network" hidden data-title="网络状态" data-back="more"><div class="card net-card"><div class="net-hero"><span class="sig" id="netSig"><i></i><i></i><i></i></span><strong>网络延时：<em id="netRtt">— ms</em></strong></div><svg id="rttGraph" viewBox="0 0 240 42" preserveAspectRatio="none" aria-hidden="true"><polyline id="rttLine" fill="none" stroke="#38e5a7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="0,36 240,36"/></svg><div id="netRows"></div></div><div class="card mt" id="netSwitches"></div></div>
+  <div class="page" id="page-system" hidden data-title="系统快捷操作" data-back="home"><div id="sysActions" class="sys-grid"></div></div>
+  <input id="picker" type="file" hidden><div id="fileStatus" role="status"></div><a id="save" hidden download></a><aside id="tips" hidden></aside>
+</nav>
+<footer hidden>
+  <div id="kbHead"><button type="button" data-ktab="ime" aria-selected="true">输入法</button><button type="button" data-ktab="pc" aria-selected="false">电脑键盘</button><label id="liveImeWrap" class="live-chip"><input type="checkbox" id="liveIme" checked><span>实时上屏</span></label><button id="done" type="button" aria-label="收起键盘">×</button></div>
+  <div id="kbIme"><div id="shortcuts"></div><div id="entry"><input id="typing" autocomplete="off" placeholder="直接打字实时同步到 Mac（选词即上屏）" maxlength="1024"><button id="type" type="button">发送</button></div></div>
+  <div id="kbPc" hidden></div>
+</footer>
+</body>
+</html>

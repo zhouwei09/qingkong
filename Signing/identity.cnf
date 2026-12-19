@@ -1,0 +1,12 @@
+[req]
+distinguished_name = name
+x509_extensions = signing
+prompt = no
+[name]
+CN = QingKong Local Build
+O = QingKong
+[signing]
+basicConstraints = critical,CA:FALSE
+keyUsage = critical,digitalSignature
+extendedKeyUsage = critical,codeSigning
+subjectKeyIdentifier = hash

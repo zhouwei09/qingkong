@@ -1,0 +1,99 @@
+{
+  name: 'pinch and pan',
+  messages: [],
+  view: 'translate(0px, 40px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{
+  name: 'scroll Mac',
+  messages: [ { t: 'wheel', x: 0.5, y: 0.46923076923076923, dx: 0, dy: -100 } ],
+  view: 'translate(0px, 40px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{
+  name: 'hold and pan',
+  messages: [],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{
+  name: 'third contact',
+  messages: [],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{ immediate: 'translate3d(612px, 243px, 0px)' }
+{
+  rtt: [
+                      0,                   0,
+    0.09999996423721313, 0.09999996423721313,
+    0.09999996423721313, 0.09999996423721313,
+    0.09999996423721313, 0.10000002384185791,
+    0.10000002384185791, 0.10000002384185791,
+    0.10000002384185791, 0.10000002384185791,
+    0.10000002384185791, 0.10000002384185791,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.20000004768371582, 0.20000004768371582,
+    0.20000004768371582,  0.2999999523162842,
+    0.30000001192092896, 0.30000001192092896,
+    0.30000001192092896, 0.30000001192092896,
+    0.30000001192092896,  0.3999999761581421,
+     0.3999999761581421,                 0.5,
+      0.800000011920929,   9.199999988079071
+  ],
+  median: 0.19999998807907104
+}
+{
+  width: 3840,
+  fps: 60,
+  height: 2160,
+  decodedFPS: 32.46915430283172,
+  actual: '33 FPS',
+  info: '3840 × 2160'
+}
+{
+  width: 3840,
+  fps: 120,
+  height: 2160,
+  decodedFPS: 31.984007996002,
+  actual: '32 FPS',
+  info: '3840 × 2160'
+}
+{
+  width: 1920,
+  fps: 120,
+  height: 1080,
+  decodedFPS: 51.48198130684946,
+  actual: '49 FPS',
+  info: '1920 × 1080'
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(r.decodedFPS>65)
+
+    at sample (/Volumes/2T/远程/Tests/settings.cjs:145:41)
+    at async /Volumes/2T/远程/Tests/settings.cjs:151:3 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

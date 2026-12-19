@@ -1,0 +1,10 @@
+{"mode":"normal","w":2732,"stress":true,"jitter":true,"losses":40,"fps":59.99,"drops":0,"lat":[34,34,34,34,34,34,34,34,17,34,34,34,34,51,51,51,50,50,50,50],"videoMS":34,"av":[56,22,24,24,23,23,24,24,42,23,24,23,24,5,-4,-5,5,-3,5,-3],"audioMinusVideoMS":23,"cpu":8.3,"rssMB":56.09375,"encode95MS":11.548000038601458,"start":706,"resume":375,"loss":0}
+{
+  opened: 13,
+  closed: 13,
+  fds: [
+    3, 3, 3, 3, 3,
+    3, 3, 3, 3, 3
+  ]
+}
+{"mode":"normal","w":3840,"stress":false,"jitter":false,"losses":0,"fps":57.32,"drops":0,"lat":[42,38,39,41,40,53,38,33,29,35,39,39],"videoMS":39,"av":[37,8,10,11,13,-9,14,8,10,9,10,10],"audioMinusVideoMS":10,"cpu":9.7,"rssMB":70.3125,"encode95MS":17.74004101753235,"start":654,"resume":404,"loss":0}

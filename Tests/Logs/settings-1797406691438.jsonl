@@ -1,0 +1,69 @@
+{"time":1797406691466,"value":{"height":1080,"mode":"settings","t":"ready","time":1797406691463,"width":1920}}
+{"time":1797406692402,"value":{"session":1,"t":"connected","time":1797406692402}}
+{"time":1797406692591,"value":{"ok":true,"session":1,"t":"play","time":1797406692590}}
+{"time":1797406692641,"value":{"ms":1797406692641,"seq":0,"session":1,"t":"audio","time":1797406692641}}
+{"time":1797406692641,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797406692641}}
+{"time":1797406692641,"value":{"ms":1797406692641,"seq":0,"session":1,"t":"video","time":1797406692641}}
+{"time":1797406693641,"value":{"ms":1797406693641,"seq":1,"session":1,"t":"audio","time":1797406693641}}
+{"time":1797406693642,"value":{"bytes":180908,"encodeP50ms":6.975374999456108,"encodeP95ms":11.142208939418197,"frames":57,"seq":1,"t":"encoder","time":1797406693641}}
+{"time":1797406693642,"value":{"ms":1797406693641,"seq":1,"session":1,"t":"video","time":1797406693641}}
+{"time":1797406694641,"value":{"ms":1797406694641,"seq":2,"session":1,"t":"audio","time":1797406694641}}
+{"time":1797406694642,"value":{"bytes":209143,"encodeP50ms":6.99433300178498,"encodeP95ms":9.818624937906861,"frames":60,"seq":2,"t":"encoder","time":1797406694641}}
+{"time":1797406694642,"value":{"ms":1797406694641,"seq":2,"session":1,"t":"video","time":1797406694641}}
+{"time":1797406694795,"value":{"name":"pinch out zoom in","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],["End"]]}}
+{"time":1797406694888,"value":{"name":"pinch out zoom in","messages":[],"view":"translate3d(0px, 0px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406694895,"value":{"name":"zoomed single-finger pan before lift","steps":[["Start",[590,325]],["Move",[640,375]]]}}
+{"time":1797406694971,"value":{"name":"zoomed single-finger pan before lift","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406694974,"value":{"pointerToTransformMS":0.5}}
+{"time":1797406694975,"value":{"name":"lift after pan","steps":[["End"]]}}
+{"time":1797406695022,"value":{"name":"lift after pan","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695022,"value":{"name":"zoomed two-finger vertical scroll","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797406695121,"value":{"name":"zoomed two-finger vertical scroll","messages":[{"t":"wheel","x":0.47836538461538464,"y":0.46153846153846156,"dx":0,"dy":-100}],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695124,"value":{"name":"zoomed two-finger horizontal scroll","steps":[["Start",[490,325],[690,325]],["Move",[440,325],[640,325]],["End"]]}}
+{"time":1797406695221,"value":{"name":"zoomed two-finger horizontal scroll","messages":[{"t":"wheel","x":0.47836538461538464,"y":0.46153846153846156,"dx":-100,"dy":0}],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695221,"value":{"name":"third contact swipe down","steps":[["Start",[490,325],[690,325],[800,325]],["Move",[490,480],[690,480],[800,480]],["End"]]}}
+{"time":1797406695321,"value":{"name":"third contact swipe down","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695321,"value":{"name":"third tap","steps":[["Start",[490,325],[690,325],[800,325]],["End"]]}}
+{"time":1797406695388,"value":{"name":"third tap","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695388,"value":{"name":"pinch in zoom out","steps":[["Start",[390,325],[790,325]],["Move",[490,325],[690,325]],["End"]]}}
+{"time":1797406695488,"value":{"name":"pinch in zoom out","messages":[],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695490,"value":{"name":"single-finger swipe down no fullscreen exit","steps":[["Start",[590,60]],["Move",[590,320]],["End"]]}}
+{"time":1797406695588,"value":{"name":"single-finger swipe down no fullscreen exit","messages":[{"t":"down","x":0.5,"y":0.09230769230769231},{"t":"move","x":0.5,"y":0.49230769230769234},{"t":"up","x":0.5,"y":0.49230769230769234}],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406695641,"value":{"ms":1797406695641,"seq":3,"session":1,"t":"audio","time":1797406695641}}
+{"time":1797406695641,"value":{"bytes":192396,"encodeP50ms":6.649125018157065,"encodeP95ms":10.194167029112577,"frames":60,"seq":3,"t":"encoder","time":1797406695641}}
+{"time":1797406695642,"value":{"ms":1797406695641,"seq":3,"session":1,"t":"video","time":1797406695641}}
+{"time":1797406696641,"value":{"ms":1797406696641,"seq":4,"session":1,"t":"audio","time":1797406696641}}
+{"time":1797406696642,"value":{"bytes":205859,"encodeP50ms":6.88220898155123,"encodeP95ms":9.244458051398396,"frames":60,"seq":4,"t":"encoder","time":1797406696641}}
+{"time":1797406696642,"value":{"ms":1797406696641,"seq":4,"session":1,"t":"video","time":1797406696641}}
+{"time":1797406697056,"value":{"name":"view-only blocks tap","steps":[["Start",[590,325]],["End"]]}}
+{"time":1797406697137,"value":{"name":"view-only blocks tap","messages":[],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406697641,"value":{"ms":1797406697641,"seq":5,"session":1,"t":"audio","time":1797406697641}}
+{"time":1797406697641,"value":{"bytes":197544,"encodeP50ms":6.423374987207353,"encodeP95ms":9.849791997112334,"frames":60,"seq":5,"t":"encoder","time":1797406697641}}
+{"time":1797406697641,"value":{"ms":1797406697641,"seq":5,"session":1,"t":"video","time":1797406697641}}
+{"time":1797406698641,"value":{"ms":1797406698641,"seq":6,"session":1,"t":"audio","time":1797406698641}}
+{"time":1797406698642,"value":{"bytes":199139,"encodeP50ms":6.405125022865832,"encodeP95ms":7.582916994579136,"frames":60,"seq":6,"t":"encoder","time":1797406698641}}
+{"time":1797406698642,"value":{"ms":1797406698641,"seq":6,"session":1,"t":"video","time":1797406698641}}
+{"time":1797406698838,"value":{"name":"tap corner before macro right click","steps":[["Start",[250,200]],["End"]]}}
+{"time":1797406698921,"value":{"name":"tap corner before macro right click","messages":[{"t":"key","code":"Backspace","cmd":false,"alt":false,"ctrl":false,"shift":false},{"t":"tap","x":0.20576923076923082,"y":0.3076923076923077}],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797406699641,"value":{"ms":1797406699641,"seq":7,"session":1,"t":"audio","time":1797406699641}}
+{"time":1797406699641,"value":{"bytes":207217,"encodeP50ms":6.318958941847086,"encodeP95ms":8.393416996113956,"frames":60,"seq":7,"t":"encoder","time":1797406699641}}
+{"time":1797406699641,"value":{"ms":1797406699641,"seq":7,"session":1,"t":"video","time":1797406699641}}
+{"time":1797406700641,"value":{"ms":1797406700641,"seq":8,"session":1,"t":"audio","time":1797406700641}}
+{"time":1797406700641,"value":{"bytes":193408,"encodeP50ms":6.554874940775335,"encodeP95ms":8.688458940014243,"frames":60,"seq":8,"t":"encoder","time":1797406700641}}
+{"time":1797406700642,"value":{"ms":1797406700641,"seq":8,"session":1,"t":"video","time":1797406700641}}
+{"time":1797406701641,"value":{"ms":1797406701641,"seq":9,"session":1,"t":"audio","time":1797406701641}}
+{"time":1797406701641,"value":{"bytes":208675,"encodeP50ms":6.748125073499978,"encodeP95ms":9.74070793017745,"frames":60,"seq":9,"t":"encoder","time":1797406701641}}
+{"time":1797406701641,"value":{"ms":1797406701641,"seq":9,"session":1,"t":"video","time":1797406701641}}
+{"time":1797406702641,"value":{"ms":1797406702641,"seq":10,"session":1,"t":"audio","time":1797406702641}}
+{"time":1797406702641,"value":{"bytes":192406,"encodeP50ms":6.904000067152083,"encodeP95ms":9.674458066001534,"frames":60,"seq":10,"t":"encoder","time":1797406702641}}
+{"time":1797406702642,"value":{"ms":1797406702641,"seq":10,"session":1,"t":"video","time":1797406702641}}
+{"time":1797406703641,"value":{"ms":1797406703641,"seq":11,"session":1,"t":"audio","time":1797406703641}}
+{"time":1797406703641,"value":{"bytes":205626,"encodeP50ms":6.919291918165982,"encodeP95ms":10.562459006905556,"frames":60,"seq":11,"t":"encoder","time":1797406703641}}
+{"time":1797406703642,"value":{"ms":1797406703641,"seq":11,"session":1,"t":"video","time":1797406703641}}
+{"time":1797406704641,"value":{"ms":1797406704641,"seq":12,"session":1,"t":"audio","time":1797406704641}}
+{"time":1797406704641,"value":{"bytes":196975,"encodeP50ms":6.97400001809001,"encodeP95ms":9.15591698139906,"frames":60,"seq":12,"t":"encoder","time":1797406704641}}
+{"time":1797406704641,"value":{"ms":1797406704641,"seq":12,"session":1,"t":"video","time":1797406704641}}
+{"time":1797406705641,"value":{"ms":1797406705641,"seq":13,"session":1,"t":"audio","time":1797406705641}}
+{"time":1797406705641,"value":{"bytes":204826,"encodeP50ms":6.841000053100288,"encodeP95ms":10.052833007648587,"frames":60,"seq":13,"t":"encoder","time":1797406705641}}
+{"time":1797406705642,"value":{"ms":1797406705641,"seq":13,"session":1,"t":"video","time":1797406705641}}
+{"time":1797406706380,"value":"page.tap: Timeout 6500ms exceeded.\nCall log:\n  - waiting for locator('#naturalScroll')\n    - locator resolved to <input checked type=\"checkbox\" id=\"naturalScroll\"/>\n  - attempting tap action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying tap action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying tap action\n      - waiting 100ms\n    12 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying tap action\n       - waiting 500ms\n\n    at checkGestures (/Volumes/2T/远程/Tests/settings.cjs:245:14)\n    at async /Volumes/2T/远程/Tests/settings.cjs:365:3"}

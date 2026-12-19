@@ -1,0 +1,13 @@
+{"at":1797266367485,"mode":"speed","w":2732,"duration":8,"url":"http://127.0.0.1:8966/#ABCDEFGHJKLMNPQRSTUV"}
+{"at":1797266367501,"server":"{\"height\":1536,\"mode\":\"speed\",\"t\":\"ready\",\"time\":1797266367496,\"width\":2732}"}
+{"at":1797266367580,"url":"http://127.0.0.1:8966/","status":200}
+{"at":1797266367589,"url":"http://127.0.0.1:8966/style.css","status":200}
+{"at":1797266367601,"url":"http://127.0.0.1:8966/auth.js","status":200}
+{"at":1797266367601,"url":"http://127.0.0.1:8966/touch.js","status":200}
+{"at":1797266367601,"url":"http://127.0.0.1:8966/app.js","status":200}
+{"at":1797266367607,"console":"Failed to load resource: the server responded with a status of 403 (Forbidden)"}
+{"at":1797266367660,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797266367664,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797266367667,"server":"{\"session\":1,\"t\":\"connected\",\"time\":1797266367667}"}
+{"at":1797266367936,"server":"{\"error\":\"speed unsupported\",\"status\":-12900,\"time\":1797266367936}"}
+{"at":1797266374152,"failure":"TimeoutError: page.waitForFunction: Timeout 6500ms exceeded."}

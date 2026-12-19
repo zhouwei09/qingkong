@@ -1,0 +1,2 @@
+[SKIPPED-NEEDS-SUDO] /Library/Audio/Plug-Ins/HAL/QingKongAudio.driver 未安装（需要 sudo 权限）。
+请手动执行: sudo bash scripts/install_audio_driver.sh

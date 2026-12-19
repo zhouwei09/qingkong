@@ -1,0 +1,14 @@
+=== RUN   TestLANOnly
+    security_test.go:25: loopback host, remote 192.168.2.1 received 200
+    security_test.go:25: loopback host, remote 10.0.0.1 received 200
+    security_test.go:25: loopback host, remote 172.22.0.1 received 200
+--- FAIL: TestLANOnly (0.00s)
+=== RUN   TestRejectTrailingData
+    security_test.go:32: size 10, prefix "{} garbage" returned 403, want 400
+    security_test.go:32: size 5, prefix "{} {}" returned 403, want 400
+--- FAIL: TestRejectTrailingData (0.00s)
+=== RUN   TestChallengeReplay
+--- PASS: TestChallengeReplay (0.00s)
+FAIL
+FAIL	home/link	0.553s
+FAIL

@@ -1,0 +1,17 @@
+=== [1/2] Mac Catalyst (arm64-apple-ios18.0-macabi) Full Build + @main Unit Tests ===
+Running Catalyst test binary...
+Running QingKong iPadOS Client Unit & Catalyst Tests...
+[PASS] testPairingUriParsing
+[PASS] testInputEventRoundtrip
+[PASS] testVideoToolboxDecoder
+[PASS] testAudioRingBuffer
+[PASS] testCoordinateNormalization
+[PASS] testCoreSessionFfiSmoke
+ALL IPADOS CATALYST TESTS PASSED
+
+=== [2/2] arm64-apple-darwin Real libqingkong_core.a FFI Loopback Integration Test ===
+Running Darwin real libqingkong_core.a FFI loopback test...
+Running Darwin Real libqingkong_core.a Live UDP Loopback FFI Test...
+DARWIN REAL LIBQINGKONG_CORE.A FFI LOOPBACK TEST PASSED (rxBytes=6430, txBytes=144)
+
+PASS: Milestone 2B (iPadOS Catalyst Build+Tests + Darwin Real libqingkong_core.a FFI) ALL GREEN.

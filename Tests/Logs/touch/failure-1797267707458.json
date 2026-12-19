@@ -1,0 +1,526 @@
+{
+  "seed": 11335689,
+  "error": "AssertionError [ERR_ASSERTION]: scroll-while-zoomed\n+ actual - expected\n\n+ []\n- [\n-   'wheel'\n- ]\n\n    at run (/Volumes/2T/远程/Tests/touch.cjs:54:23)\n    at async /Volumes/2T/远程/Tests/touch.cjs:78:5",
+  "trace": [
+    {
+      "name": "Chrome touchscreen tap",
+      "input": [
+        500,
+        400
+      ],
+      "result": [
+        {
+          "t": "tap",
+          "x": 0.5,
+          "y": 0.5
+        }
+      ]
+    },
+    {
+      "name": "centre",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "letterbox",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          100
+        ],
+        [
+          "up",
+          1,
+          500,
+          100
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": ""
+      }
+    },
+    {
+      "name": "long-press",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        530,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.5,
+            "y": 0.5,
+            "right": true
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "cancel-drag",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "move",
+          1,
+          630,
+          500
+        ],
+        [
+          "cancel",
+          1,
+          500,
+          500
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "t": "move",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          },
+          {
+            "t": "up",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "blur-drag",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "move",
+          1,
+          630,
+          500
+        ],
+        [
+          "blur"
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "t": "move",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          },
+          {
+            "t": "up",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "reset-hold",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "reset"
+        ],
+        540,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": ""
+      }
+    },
+    {
+      "name": "mouse",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400,
+          "mouse",
+          2
+        ],
+        [
+          "up",
+          1,
+          500,
+          400,
+          "mouse",
+          2
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5,
+            "right": true
+          },
+          {
+            "t": "up",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "wheel",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "move",
+          1,
+          500,
+          375
+        ],
+        [
+          "move",
+          2,
+          700,
+          375
+        ],
+        [
+          "up",
+          2,
+          700,
+          375
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.6,
+            "y": 0.5,
+            "dx": 0,
+            "dy": -50
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "vertical-finger-scroll",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          500,
+          600
+        ],
+        [
+          "move",
+          1,
+          500,
+          370
+        ],
+        [
+          "move",
+          2,
+          500,
+          570
+        ],
+        [
+          "up",
+          2,
+          500,
+          570
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.5,
+            "y": 0.6777777777777778,
+            "dx": 0,
+            "dy": -60
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "tools",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "down",
+          3,
+          300,
+          400
+        ],
+        [
+          "up",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          3,
+          300,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tools"
+          }
+        ],
+        "transform": ""
+      }
+    },
+    {
+      "name": "pinch",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          300,
+          400
+        ],
+        [
+          "move",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(0px, 0px) scale(2)"
+      }
+    },
+    {
+      "name": "zoom-tap",
+      "input": [
+        [
+          "down",
+          1,
+          250,
+          400
+        ],
+        [
+          "up",
+          1,
+          250,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.375,
+            "y": 0.5
+          }
+        ],
+        "transform": "translate(0px, 0px) scale(2)"
+      }
+    },
+    {
+      "name": "scroll-while-zoomed",
+      "input": [
+        [
+          "down",
+          1,
+          400,
+          400
+        ],
+        [
+          "down",
+          2,
+          600,
+          400
+        ],
+        [
+          "move",
+          1,
+          400,
+          440
+        ],
+        [
+          "move",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          2,
+          600,
+          440
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "translate(0px, 40px) scale(2)"
+      }
+    }
+  ]
+}

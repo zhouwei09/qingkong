@@ -1,0 +1,41 @@
+=== RUN   TestInbox
+--- PASS: TestInbox (0.00s)
+=== RUN   TestCancelDownloadSeqFilter
+--- PASS: TestCancelDownloadSeqFilter (0.00s)
+=== RUN   TestCongestionWindow
+--- PASS: TestCongestionWindow (0.08s)
+=== RUN   TestVideoQueueNonBlockingAndKeySupersede
+--- PASS: TestVideoQueueNonBlockingAndKeySupersede (0.00s)
+=== RUN   TestBytePacerCleanVsCongested
+--- PASS: TestBytePacerCleanVsCongested (0.00s)
+=== RUN   TestAVCCPayloaderH264AndH265
+--- PASS: TestAVCCPayloaderH264AndH265 (0.00s)
+=== RUN   TestCountNackPacketsAndRateCoordination
+--- PASS: TestCountNackPacketsAndRateCoordination (0.00s)
+=== RUN   TestLANOnly
+--- PASS: TestLANOnly (0.00s)
+=== RUN   TestRejectTrailingData
+--- PASS: TestRejectTrailingData (0.00s)
+=== RUN   TestChallengeReplay
+--- PASS: TestChallengeReplay (0.00s)
+=== RUN   TestSubnetMatrix
+--- PASS: TestSubnetMatrix (0.00s)
+=== RUN   TestParallelPairing
+--- PASS: TestParallelPairing (0.04s)
+=== RUN   TestExpiryAndResourceBound
+--- PASS: TestExpiryAndResourceBound (0.00s)
+=== RUN   TestNoControlBeforePairing
+--- PASS: TestNoControlBeforePairing (0.00s)
+=== RUN   TestDirectHostEndpointAndConnect
+failed to unmarshal SDP: sdp: syntax error at pos 1: "n"
+--- PASS: TestDirectHostEndpointAndConnect (0.00s)
+=== RUN   TestSDPProfileDetection
+--- PASS: TestSDPProfileDetection (0.00s)
+=== RUN   TestTunedUDPNetServiceType
+--- PASS: TestTunedUDPNetServiceType (0.00s)
+=== RUN   TestBoundInterfaceUDPSocket
+--- PASS: TestBoundInterfaceUDPSocket (0.00s)
+=== RUN   TestFilterLANOfferSDPAndVirtualInterfaces
+--- PASS: TestFilterLANOfferSDPAndVirtualInterfaces (0.00s)
+PASS
+ok  	home/link	1.611s

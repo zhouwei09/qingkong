@@ -1,0 +1,55 @@
+{"time":1797267940875,"value":{"height":1080,"mode":"settings","t":"ready","time":1797267940870,"width":1920}}
+{"time":1797267941841,"value":{"session":1,"t":"connected","time":1797267941841}}
+{"time":1797267942031,"value":{"ok":true,"session":1,"t":"play","time":1797267942031}}
+{"time":1797267942081,"value":{"ms":1797267942081,"seq":0,"session":1,"t":"audio","time":1797267942081}}
+{"time":1797267942081,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797267942081}}
+{"time":1797267942081,"value":{"ms":1797267942081,"seq":0,"session":1,"t":"video","time":1797267942081}}
+{"time":1797267943081,"value":{"ms":1797267943081,"seq":1,"session":1,"t":"audio","time":1797267943081}}
+{"time":1797267943081,"value":{"bytes":777786,"encodeP50ms":5.039624986238778,"encodeP95ms":6.052499986253679,"frames":60,"seq":1,"t":"encoder","time":1797267943081}}
+{"time":1797267943081,"value":{"ms":1797267943081,"seq":1,"session":1,"t":"video","time":1797267943081}}
+{"time":1797267944081,"value":{"bytes":801271,"encodeP50ms":5.097708024550229,"encodeP95ms":6.842791975941509,"frames":60,"seq":2,"t":"encoder","time":1797267944081}}
+{"time":1797267944081,"value":{"ms":1797267944081,"seq":2,"session":1,"t":"audio","time":1797267944081}}
+{"time":1797267944081,"value":{"ms":1797267944081,"seq":2,"session":1,"t":"video","time":1797267944081}}
+{"time":1797267944212,"value":{"immediate":"translate3d(612px, 243px, 0px)"}}
+{"time":1797267944867,"value":{"fps":30,"t":"rate","time":1797267944867}}
+{"time":1797267945081,"value":{"ms":1797267945081,"seq":3,"session":1,"t":"audio","time":1797267945081}}
+{"time":1797267945101,"value":{"bytes":706807,"encodeP50ms":4.963541985489428,"encodeP95ms":6.3979579717852175,"frames":54,"seq":3,"t":"encoder","time":1797267945101}}
+{"time":1797267945102,"value":{"ms":1797267945101,"seq":3,"session":1,"t":"video","time":1797267945101}}
+{"time":1797267946081,"value":{"ms":1797267946081,"seq":4,"session":1,"t":"audio","time":1797267946081}}
+{"time":1797267946101,"value":{"bytes":405609,"encodeP50ms":5.6396659929305315,"encodeP95ms":7.43733299896121,"frames":30,"seq":4,"t":"encoder","time":1797267946101}}
+{"time":1797267946102,"value":{"ms":1797267946101,"seq":4,"session":1,"t":"video","time":1797267946101}}
+{"time":1797267947081,"value":{"ms":1797267947081,"seq":5,"session":1,"t":"audio","time":1797267947081}}
+{"time":1797267947101,"value":{"bytes":405118,"encodeP50ms":5.05129195516929,"encodeP95ms":5.369750026147813,"frames":30,"seq":5,"t":"encoder","time":1797267947101}}
+{"time":1797267947102,"value":{"ms":1797267947101,"seq":5,"session":1,"t":"video","time":1797267947101}}
+{"time":1797267947979,"value":{"width":1920,"fps":30,"height":1080,"decodedFPS":29.97002997002997,"actual":"30 FPS","info":"1920 × 1080"}}
+{"time":1797267948040,"value":{"ok":true,"session":1,"t":"play","time":1797267948040}}
+{"time":1797267948084,"value":{"fps":45,"t":"rate","time":1797267948084}}
+{"time":1797267948090,"value":{"ms":1797267948089,"seq":0,"session":1,"t":"audio","time":1797267948089}}
+{"time":1797267948107,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797267948106}}
+{"time":1797267948107,"value":{"ms":1797267948106,"seq":0,"session":1,"t":"video","time":1797267948106}}
+{"time":1797267949090,"value":{"ms":1797267949090,"seq":1,"session":1,"t":"audio","time":1797267949090}}
+{"time":1797267949107,"value":{"bytes":984005,"encodeP50ms":8.661124971695244,"encodeP95ms":14.756958989892155,"frames":45,"seq":1,"t":"encoder","time":1797267949106}}
+{"time":1797267949107,"value":{"ms":1797267949106,"seq":1,"session":1,"t":"video","time":1797267949107}}
+{"time":1797267950090,"value":{"ms":1797267950090,"seq":2,"session":1,"t":"audio","time":1797267950090}}
+{"time":1797267950107,"value":{"bytes":1018951,"encodeP50ms":8.839124988298863,"encodeP95ms":14.595290995202959,"frames":45,"seq":2,"t":"encoder","time":1797267950106}}
+{"time":1797267950107,"value":{"ms":1797267950106,"seq":2,"session":1,"t":"video","time":1797267950106}}
+{"time":1797267951090,"value":{"ms":1797267951090,"seq":3,"session":1,"t":"audio","time":1797267951090}}
+{"time":1797267951106,"value":{"bytes":1007988,"encodeP50ms":8.781707962043583,"encodeP95ms":14.690292009618133,"frames":45,"seq":3,"t":"encoder","time":1797267951106}}
+{"time":1797267951107,"value":{"ms":1797267951106,"seq":3,"session":1,"t":"video","time":1797267951106}}
+{"time":1797267951253,"value":{"width":2560,"fps":45,"height":1440,"decodedFPS":44.97975910759728,"actual":"45 FPS","info":"2560 × 1440"}}
+{"time":1797267951314,"value":{"ok":true,"session":1,"t":"play","time":1797267951314}}
+{"time":1797267951350,"value":{"fps":60,"t":"rate","time":1797267951350}}
+{"time":1797267951364,"value":{"ms":1797267951363,"seq":0,"session":1,"t":"audio","time":1797267951363}}
+{"time":1797267951368,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797267951367}}
+{"time":1797267951368,"value":{"ms":1797267951367,"seq":0,"session":1,"t":"video","time":1797267951367}}
+{"time":1797267952364,"value":{"ms":1797267952363,"seq":1,"session":1,"t":"audio","time":1797267952363}}
+{"time":1797267952367,"value":{"bytes":2019666,"encodeP50ms":58.2147499662824,"encodeP95ms":67.15587503276765,"frames":43,"seq":1,"t":"encoder","time":1797267952367}}
+{"time":1797267952368,"value":{"ms":1797267952367,"seq":1,"session":1,"t":"video","time":1797267952367}}
+{"time":1797267953364,"value":{"ms":1797267953363,"seq":2,"session":1,"t":"audio","time":1797267953363}}
+{"time":1797267953367,"value":{"bytes":2121540,"encodeP50ms":60.727624979335815,"encodeP95ms":66.94925000192598,"frames":44,"seq":2,"t":"encoder","time":1797267953367}}
+{"time":1797267953368,"value":{"ms":1797267953367,"seq":2,"session":1,"t":"video","time":1797267953367}}
+{"time":1797267954364,"value":{"ms":1797267954363,"seq":3,"session":1,"t":"audio","time":1797267954363}}
+{"time":1797267954367,"value":{"bytes":2111699,"encodeP50ms":60.347207996528596,"encodeP95ms":67.52708303974941,"frames":44,"seq":3,"t":"encoder","time":1797267954367}}
+{"time":1797267954367,"value":{"ms":1797267954367,"seq":3,"session":1,"t":"video","time":1797267954367}}
+{"time":1797267954537,"value":{"width":3840,"fps":60,"height":2160,"decodedFPS":43.96922154413288,"actual":"45 FPS","info":"3840 × 2160"}}
+{"time":1797267954725,"value":"AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(Math.abs(r.decodedFPS-fps)<4)\n\n    at sample (/Volumes/2T/远程/Tests/settings.cjs:61:12)\n    at async /Volumes/2T/远程/Tests/settings.cjs:71:3"}

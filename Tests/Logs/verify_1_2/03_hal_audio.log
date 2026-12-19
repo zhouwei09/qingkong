@@ -1,0 +1,29 @@
+[HAL] Building QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver/Contents/Info.plist: OK
+[HAL] Signing QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver: replacing existing signature
+/Volumes/2T/远程/build/QingKongAudio.driver: valid on disk
+/Volumes/2T/远程/build/QingKongAudio.driver: satisfies its Designated Requirement
+[HAL] Building hal_host_test...
+[HAL] Build complete:
+  Driver: /Volumes/2T/远程/build/QingKongAudio.driver
+  Test:   /Volumes/2T/远程/build/hal_host_test
+build/QingKongAudio.driver: valid on disk
+build/QingKongAudio.driver: satisfies its Designated Requirement
+[TEST] Loading HAL driver binary: build/QingKongAudio.driver/Contents/MacOS/QingKongAudio
+[PASS] Initialize & QueryInterface
+  Device 10: name='QingKong Virtual Speaker' uid='local.zhou.qingkong.audio.speaker' hidden=0
+  Device 20: name='QingKong Speaker Tap' uid='local.zhou.qingkong.audio.speaker.tap' hidden=1
+  Device 30: name='QingKong Virtual Mic' uid='local.zhou.qingkong.audio.mic' hidden=0
+  Device 40: name='QingKong Mic Feed' uid='local.zhou.qingkong.audio.mic.feed' hidden=1
+[PASS] Device enumeration & hidden/default flags
+[PASS] Custom properties ('qkSt', 'qkAc') attached to PlugIn & Device objects
+[PASS] Speaker -> Tap loopback PCM fidelity (maxErr=0)
+[PASS] Speaker >20ms stale timeout & StopIO silence gate
+[PASS] Mic Feed -> Virtual Mic 2ch & 1ch downmix (2ch L=0.425 R=0.142, 1ch=0.354)
+  Drift +300 PPM => measured asrcPpm=329, underflows=0, overflows=0
+  Drift -300 PPM => measured asrcPpm=-330, underflows=0, overflows=0
+[PASS] ASRC PI convergence at +300 PPM and -300 PPM with 0 underflow/overflow
+  AEC 80ms window: baselineRms=0.2121, attenuatedRms=0.0267, drop=18.0 dB, statusAtten=18.0 dB, farRms=0.385
+[PASS] Delayed far-end AEC attenuation across 80 ms window
+[PASS] All HAL driver host tests passed!

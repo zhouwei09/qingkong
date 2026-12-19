@@ -1,0 +1,34 @@
+{"time":1797274774836,"value":{"height":1080,"mode":"settings","t":"ready","time":1797274774833,"width":1920}}
+{"time":1797274775727,"value":{"session":1,"t":"connected","time":1797274775719}}
+{"time":1797274775937,"value":{"ok":true,"session":1,"t":"play","time":1797274775936}}
+{"time":1797274775987,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797274775987}}
+{"time":1797274775987,"value":{"ms":1797274775987,"seq":0,"session":1,"t":"video","time":1797274775987}}
+{"time":1797274775987,"value":{"ms":1797274775987,"seq":0,"session":1,"t":"audio","time":1797274775987}}
+{"time":1797274776987,"value":{"ms":1797274776987,"seq":1,"session":1,"t":"audio","time":1797274776987}}
+{"time":1797274776988,"value":{"bytes":608709,"encodeP50ms":30.945792037528008,"encodeP95ms":39.00900000007823,"frames":47,"seq":1,"t":"encoder","time":1797274776987}}
+{"time":1797274776988,"value":{"ms":1797274776987,"seq":1,"session":1,"t":"video","time":1797274776987}}
+{"time":1797274777987,"value":{"bytes":662579,"encodeP50ms":31.435083015821874,"encodeP95ms":38.60425000311807,"frames":50,"seq":2,"t":"encoder","time":1797274777987}}
+{"time":1797274777987,"value":{"ms":1797274777987,"seq":2,"session":1,"t":"audio","time":1797274777987}}
+{"time":1797274777987,"value":{"ms":1797274777987,"seq":2,"session":1,"t":"video","time":1797274777987}}
+{"time":1797274778140,"value":{"name":"pinch and pan","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],80,["Move",[390,365],[790,365]],["End"]]}}
+{"time":1797274778348,"value":{"name":"pinch and pan","messages":[],"view":"translate3d(0px, 40px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274778350,"value":{"name":"direct pan before lift","steps":[["Start",[490,325],[690,325]],["Move",[490,375],[690,375]]]}}
+{"time":1797274778431,"value":{"name":"direct pan before lift","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274778432,"value":{"pointerToTransformMS":0.30000001192092896}}
+{"time":1797274778432,"value":{"name":"lift after pan","steps":[["End"]]}}
+{"time":1797274778481,"value":{"name":"lift after pan","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274778533,"value":{"name":"quick bar scroll while zoomed","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797274778631,"value":{"name":"quick bar scroll while zoomed","messages":[{"t":"wheel","x":0.5,"y":0.4307692307692308,"dx":0,"dy":-100}],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274778833,"value":{"name":"locked scroll Mac","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797274778931,"value":{"name":"locked scroll Mac","messages":[{"t":"wheel","x":0.5,"y":0.4307692307692308,"dx":0,"dy":-100}],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274778987,"value":{"ms":1797274778987,"seq":3,"session":1,"t":"audio","time":1797274778987}}
+{"time":1797274778987,"value":{"bytes":669812,"encodeP50ms":30.31575004570186,"encodeP95ms":38.53183297906071,"frames":51,"seq":3,"t":"encoder","time":1797274778987}}
+{"time":1797274778987,"value":{"ms":1797274778987,"seq":3,"session":1,"t":"video","time":1797274778987}}
+{"time":1797274779083,"value":{"name":"pad single-finger scroll","steps":[["Start",[590,325]],["Move",[590,265]],["End"]]}}
+{"time":1797274779182,"value":{"name":"pad single-finger scroll","messages":[{"t":"wheel","x":0.5,"y":0.4307692307692308,"dx":0,"dy":-120}],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274779184,"value":{"name":"third contact","steps":[["Start",[490,325],[690,325],[800,325]],["Move",[490,395],[690,395],[800,395]],["End"]]}}
+{"time":1797274779281,"value":{"name":"third contact","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274779281,"value":{"name":"third tap","steps":[["Start",[490,325],[690,325],[800,325]],["End"]]}}
+{"time":1797274779348,"value":{"name":"third tap","messages":[],"view":"translate3d(0px, 90px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797274779751,"value":"PASS touch gestures over WebRTC"}
+{"time":1797274779879,"value":{"session":1,"t":"closed","time":1797274779878}}

@@ -1,0 +1,253 @@
+{"at":1797270902546,"mode":"normal","w":2732,"duration":20,"url":"http://127.0.0.1:8966/#ABCDEFGHJKLMNPQRSTUV","jitter":true,"stress":true,"seed":701}
+{"at":1797270902560,"server":"{\"height\":1536,\"mode\":\"normal\",\"t\":\"ready\",\"time\":1797270902557,\"width\":2732}"}
+{"at":1797270902694,"url":"http://127.0.0.1:8966/","status":200}
+{"at":1797270902706,"url":"http://127.0.0.1:8966/style.css","status":200}
+{"at":1797270902707,"url":"http://127.0.0.1:8966/auth.js","status":200}
+{"at":1797270902708,"url":"http://127.0.0.1:8966/touch.js","status":200}
+{"at":1797270902708,"url":"http://127.0.0.1:8966/app.js","status":200}
+{"at":1797270902960,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270902969,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270902972,"server":"{\"session\":1,\"t\":\"connected\",\"time\":1797270902972}"}
+{"at":1797270903288,"server":"{\"ok\":true,\"session\":1,\"t\":\"play\",\"time\":1797270903287}"}
+{"at":1797270903338,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270903338}"}
+{"at":1797270903338,"server":"{\"ms\":1797270903338,\"seq\":0,\"session\":1,\"t\":\"video\",\"time\":1797270903338}"}
+{"at":1797270903338,"server":"{\"ms\":1797270903338,\"seq\":0,\"session\":1,\"t\":\"audio\",\"time\":1797270903338}"}
+{"at":1797270903866,"stderr":"simulated packet loss 701\n"}
+{"at":1797270904071,"before":{"time":1797270904070,"sound":"running","player":false,"audio":{"id":"IT01A2283287034","timestamp":1797270904070.059,"type":"inbound-rtp","codecId":"CIT01_111_minptime=10;sprop-stereo=1;stereo=1;useinbandfec=1","kind":"audio","mediaType":"audio","ssrc":2283287034,"transportId":"T01","jitter":0.001,"packetsLost":0,"packetsReceived":37,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"audioLevel":0,"bytesReceived":15237,"concealedSamples":0,"concealmentEvents":0,"fecPacketsDiscarded":0,"fecPacketsReceived":0,"headerBytesReceived":444,"insertedSamplesForDeceleration":3420,"jitterBufferDelay":1833.6,"jitterBufferEmittedCount":33600,"jitterBufferMinimumDelay":2112,"jitterBufferTargetDelay":2112,"lastPacketReceivedTimestamp":1797270904058.532,"mid":"1","packetsDiscarded":0,"playoutId":"AP","remoteId":"ROA2283287034","removedSamplesForAcceleration":360,"silentConcealedSamples":0,"totalAudioEnergy":0,"totalProcessingDelay":1727.17344,"totalSamplesDuration":0.9700000000000006,"totalSamplesReceived":35040,"trackIdentifier":"135dcea6-b9eb-4de7-92ae-64a0cfd4b094"},"video":{"id":"IT01V1154279140","timestamp":1797270904070.059,"type":"inbound-rtp","codecId":"CIT01_108_level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42e01f","kind":"video","mediaType":"video","ssrc":1154279140,"transportId":"T01","jitter":0.001,"packetsLost":0,"packetsReceived":928,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"bytesReceived":1058675,"firCount":0,"frameHeight":1536,"frameWidth":2732,"framesAssembledFromMultiplePackets":42,"framesDecoded":42,"framesDropped":0,"framesPerSecond":68,"framesReceived":43,"freezeCount":0,"headerBytesReceived":11136,"jitterBufferDelay":0.181306,"jitterBufferEmittedCount":42,"jitterBufferMinimumDelay":0.471225,"jitterBufferTargetDelay":0.471225,"keyFramesDecoded":1,"lastPacketReceivedTimestamp":1797270904066.417,"mid":"0","nackCount":1,"pauseCount":0,"pliCount":0,"remoteId":"ROV1154279140","totalAssemblyTime":0.045100999999999995,"totalDecodeTime":0.249462,"totalFreezesDuration":0,"totalInterFrameDelay":0.602,"totalPausesDuration":0,"totalProcessingDelay":0.43221,"totalSquaredInterFrameDelay":0.010254,"trackIdentifier":"d957a906-81f2-460e-9fe7-b99194dd91c2"}}}
+{"at":1797270904338,"server":"{\"ms\":1797270904338,\"seq\":1,\"session\":1,\"t\":\"audio\",\"time\":1797270904338}"}
+{"at":1797270904338,"server":"{\"bytes\":1459225,\"encodeP50ms\":10.773500020150095,\"encodeP95ms\":46.315458021126688,\"frames\":59,\"seq\":1,\"t\":\"encoder\",\"time\":1797270904338}"}
+{"at":1797270904338,"server":"{\"ms\":1797270904338,\"seq\":1,\"session\":1,\"t\":\"video\",\"time\":1797270904338}"}
+{"at":1797270904382,"stderr":"simulated packet loss 1402\n"}
+{"at":1797270904472,"pc":8.8,"kb":55184}
+{"at":1797270904882,"stderr":"simulated packet loss 2103\n"}
+{"at":1797270905338,"server":"{\"ms\":1797270905338,\"seq\":2,\"session\":1,\"t\":\"audio\",\"time\":1797270905338}"}
+{"at":1797270905338,"server":"{\"bytes\":1507245,\"encodeP50ms\":10.805166966747493,\"encodeP95ms\":11.13970804726705,\"frames\":60,\"seq\":2,\"t\":\"encoder\",\"time\":1797270905338}"}
+{"at":1797270905338,"server":"{\"ms\":1797270905338,\"seq\":2,\"session\":1,\"t\":\"video\",\"time\":1797270905338}"}
+{"at":1797270905399,"stderr":"simulated packet loss 2804\n"}
+{"at":1797270905473,"pc":8,"kb":56176}
+{"at":1797270905916,"stderr":"simulated packet loss 3505\n"}
+{"at":1797270906338,"server":"{\"ms\":1797270906338,\"seq\":3,\"session\":1,\"t\":\"audio\",\"time\":1797270906338}"}
+{"at":1797270906338,"server":"{\"bytes\":1495003,\"encodeP50ms\":10.836667031981051,\"encodeP95ms\":11.044999992009252,\"frames\":60,\"seq\":3,\"t\":\"encoder\",\"time\":1797270906338}"}
+{"at":1797270906338,"server":"{\"ms\":1797270906338,\"seq\":3,\"session\":1,\"t\":\"video\",\"time\":1797270906338}"}
+{"at":1797270906416,"stderr":"simulated packet loss 4206\n"}
+{"at":1797270906475,"pc":8.8,"kb":56608}
+{"at":1797270906935,"stderr":"simulated packet loss 4907\n"}
+{"at":1797270907338,"server":"{\"ms\":1797270907338,\"seq\":4,\"session\":1,\"t\":\"audio\",\"time\":1797270907338}"}
+{"at":1797270907338,"server":"{\"bytes\":1495653,\"encodeP50ms\":10.762541030999273,\"encodeP95ms\":10.974458011332899,\"frames\":60,\"seq\":4,\"t\":\"encoder\",\"time\":1797270907338}"}
+{"at":1797270907338,"server":"{\"ms\":1797270907338,\"seq\":4,\"session\":1,\"t\":\"video\",\"time\":1797270907338}"}
+{"at":1797270907449,"stderr":"simulated packet loss 5608\n"}
+{"at":1797270907476,"pc":8.6,"kb":57056}
+{"at":1797270907965,"stderr":"simulated packet loss 6309\n"}
+{"at":1797270908338,"server":"{\"ms\":1797270908338,\"seq\":5,\"session\":1,\"t\":\"audio\",\"time\":1797270908338}"}
+{"at":1797270908338,"server":"{\"bytes\":1497130,\"encodeP50ms\":10.741750011220574,\"encodeP95ms\":11.024500010535121,\"frames\":60,\"seq\":5,\"t\":\"encoder\",\"time\":1797270908338}"}
+{"at":1797270908338,"server":"{\"ms\":1797270908338,\"seq\":5,\"session\":1,\"t\":\"video\",\"time\":1797270908338}"}
+{"at":1797270908466,"stderr":"simulated packet loss 7010\n"}
+{"at":1797270908477,"pc":8.6,"kb":57056}
+{"at":1797270908983,"stderr":"simulated packet loss 7711\n"}
+{"at":1797270909338,"server":"{\"bytes\":1505849,\"encodeP50ms\":10.758250020444393,\"encodeP95ms\":11.1862089834176,\"frames\":60,\"seq\":6,\"t\":\"encoder\",\"time\":1797270909338}"}
+{"at":1797270909338,"server":"{\"ms\":1797270909338,\"seq\":6,\"session\":1,\"t\":\"audio\",\"time\":1797270909338}"}
+{"at":1797270909338,"server":"{\"ms\":1797270909338,\"seq\":6,\"session\":1,\"t\":\"video\",\"time\":1797270909338}"}
+{"at":1797270909477,"pc":9,"kb":54096}
+{"at":1797270909499,"stderr":"simulated packet loss 8412\n"}
+{"at":1797270910018,"stderr":"simulated packet loss 9113\n"}
+{"at":1797270910338,"server":"{\"ms\":1797270910338,\"seq\":7,\"session\":1,\"t\":\"audio\",\"time\":1797270910338}"}
+{"at":1797270910338,"server":"{\"bytes\":1486036,\"encodeP50ms\":10.710167000070214,\"encodeP95ms\":11.077583010774106,\"frames\":60,\"seq\":7,\"t\":\"encoder\",\"time\":1797270910338}"}
+{"at":1797270910338,"server":"{\"ms\":1797270910338,\"seq\":7,\"session\":1,\"t\":\"video\",\"time\":1797270910338}"}
+{"at":1797270910478,"pc":8.1,"kb":54080}
+{"at":1797270910532,"stderr":"simulated packet loss 9814\n"}
+{"at":1797270911032,"stderr":"simulated packet loss 10515\n"}
+{"at":1797270911338,"server":"{\"ms\":1797270911338,\"seq\":8,\"session\":1,\"t\":\"audio\",\"time\":1797270911338}"}
+{"at":1797270911338,"server":"{\"bytes\":1506663,\"encodeP50ms\":10.76191698666662,\"encodeP95ms\":11.025082960259169,\"frames\":60,\"seq\":8,\"t\":\"encoder\",\"time\":1797270911338}"}
+{"at":1797270911338,"server":"{\"ms\":1797270911338,\"seq\":8,\"session\":1,\"t\":\"video\",\"time\":1797270911338}"}
+{"at":1797270911479,"pc":8.5,"kb":54096}
+{"at":1797270911549,"stderr":"simulated packet loss 11216\n"}
+{"at":1797270912065,"stderr":"simulated packet loss 11917\n"}
+{"at":1797270912338,"server":"{\"ms\":1797270912338,\"seq\":9,\"session\":1,\"t\":\"audio\",\"time\":1797270912338}"}
+{"at":1797270912338,"server":"{\"bytes\":1493248,\"encodeP50ms\":10.710083006415516,\"encodeP95ms\":10.956166952382773,\"frames\":60,\"seq\":9,\"t\":\"encoder\",\"time\":1797270912338}"}
+{"at":1797270912338,"server":"{\"ms\":1797270912338,\"seq\":9,\"session\":1,\"t\":\"video\",\"time\":1797270912338}"}
+{"at":1797270912480,"pc":8.4,"kb":54096}
+{"at":1797270912582,"stderr":"simulated packet loss 12618\n"}
+{"at":1797270913082,"stderr":"simulated packet loss 13319\n"}
+{"at":1797270913338,"server":"{\"ms\":1797270913338,\"seq\":10,\"session\":1,\"t\":\"audio\",\"time\":1797270913338}"}
+{"at":1797270913338,"server":"{\"bytes\":1505865,\"encodeP50ms\":10.73762500891462,\"encodeP95ms\":11.058791948016733,\"frames\":60,\"seq\":10,\"t\":\"encoder\",\"time\":1797270913338}"}
+{"at":1797270913338,"server":"{\"ms\":1797270913338,\"seq\":10,\"session\":1,\"t\":\"video\",\"time\":1797270913338}"}
+{"at":1797270913482,"pc":8.8,"kb":54000}
+{"at":1797270913603,"stderr":"simulated packet loss 14020\n"}
+{"at":1797270914116,"stderr":"simulated packet loss 14721\n"}
+{"at":1797270914338,"server":"{\"ms\":1797270914338,\"seq\":11,\"session\":1,\"t\":\"audio\",\"time\":1797270914338}"}
+{"at":1797270914338,"server":"{\"bytes\":1483999,\"encodeP50ms\":10.705000022426248,\"encodeP95ms\":11.03329099714756,\"frames\":60,\"seq\":11,\"t\":\"encoder\",\"time\":1797270914338}"}
+{"at":1797270914338,"server":"{\"ms\":1797270914338,\"seq\":11,\"session\":1,\"t\":\"video\",\"time\":1797270914338}"}
+{"at":1797270914481,"pc":8.5,"kb":54016}
+{"at":1797270914632,"stderr":"simulated packet loss 15422\n"}
+{"at":1797270915149,"stderr":"simulated packet loss 16123\n"}
+{"at":1797270915338,"server":"{\"ms\":1797270915338,\"seq\":12,\"session\":1,\"t\":\"audio\",\"time\":1797270915338}"}
+{"at":1797270915338,"server":"{\"bytes\":1505328,\"encodeP50ms\":10.724208026658744,\"encodeP95ms\":11.043625010643154,\"frames\":60,\"seq\":12,\"t\":\"encoder\",\"time\":1797270915338}"}
+{"at":1797270915338,"server":"{\"ms\":1797270915338,\"seq\":12,\"session\":1,\"t\":\"video\",\"time\":1797270915338}"}
+{"at":1797270915484,"pc":8.2,"kb":54064}
+{"at":1797270915666,"stderr":"simulated packet loss 16824\n"}
+{"at":1797270916166,"stderr":"simulated packet loss 17525\n"}
+{"at":1797270916338,"server":"{\"bytes\":1496985,\"encodeP50ms\":10.758374992292374,\"encodeP95ms\":11.045874969568104,\"frames\":60,\"seq\":13,\"t\":\"encoder\",\"time\":1797270916338}"}
+{"at":1797270916338,"server":"{\"ms\":1797270916338,\"seq\":13,\"session\":1,\"t\":\"audio\",\"time\":1797270916338}"}
+{"at":1797270916338,"server":"{\"ms\":1797270916338,\"seq\":13,\"session\":1,\"t\":\"video\",\"time\":1797270916338}"}
+{"at":1797270916486,"pc":8.9,"kb":53856}
+{"at":1797270916688,"stderr":"simulated packet loss 18226\n"}
+{"at":1797270917199,"stderr":"simulated packet loss 18927\n"}
+{"at":1797270917338,"server":"{\"ms\":1797270917338,\"seq\":14,\"session\":1,\"t\":\"audio\",\"time\":1797270917338}"}
+{"at":1797270917338,"server":"{\"bytes\":1494620,\"encodeP50ms\":10.720041987951845,\"encodeP95ms\":10.996083030477166,\"frames\":60,\"seq\":14,\"t\":\"encoder\",\"time\":1797270917338}"}
+{"at":1797270917338,"server":"{\"ms\":1797270917338,\"seq\":14,\"session\":1,\"t\":\"video\",\"time\":1797270917338}"}
+{"at":1797270917485,"pc":8.3,"kb":53872}
+{"at":1797270917716,"stderr":"simulated packet loss 19628\n"}
+{"at":1797270918216,"stderr":"simulated packet loss 20329\n"}
+{"at":1797270918338,"server":"{\"bytes\":1494479,\"encodeP50ms\":10.764624981675297,\"encodeP95ms\":11.100000003352761,\"frames\":60,\"seq\":15,\"t\":\"encoder\",\"time\":1797270918338}"}
+{"at":1797270918338,"server":"{\"ms\":1797270918338,\"seq\":15,\"session\":1,\"t\":\"audio\",\"time\":1797270918338}"}
+{"at":1797270918338,"server":"{\"ms\":1797270918338,\"seq\":15,\"session\":1,\"t\":\"video\",\"time\":1797270918338}"}
+{"at":1797270918486,"pc":8.5,"kb":53856}
+{"at":1797270918732,"stderr":"simulated packet loss 21030\n"}
+{"at":1797270919249,"stderr":"simulated packet loss 21731\n"}
+{"at":1797270919338,"server":"{\"ms\":1797270919338,\"seq\":16,\"session\":1,\"t\":\"audio\",\"time\":1797270919338}"}
+{"at":1797270919338,"server":"{\"bytes\":1507668,\"encodeP50ms\":10.714499978348613,\"encodeP95ms\":10.977750003803521,\"frames\":60,\"seq\":16,\"t\":\"encoder\",\"time\":1797270919338}"}
+{"at":1797270919338,"server":"{\"ms\":1797270919338,\"seq\":16,\"session\":1,\"t\":\"video\",\"time\":1797270919338}"}
+{"at":1797270919485,"pc":9,"kb":53888}
+{"at":1797270919766,"stderr":"simulated packet loss 22432\n"}
+{"at":1797270920283,"stderr":"simulated packet loss 23133\n"}
+{"at":1797270920338,"server":"{\"bytes\":1486388,\"encodeP50ms\":10.712541989050806,\"encodeP95ms\":11.055791983380914,\"frames\":60,\"seq\":17,\"t\":\"encoder\",\"time\":1797270920338}"}
+{"at":1797270920338,"server":"{\"ms\":1797270920338,\"seq\":17,\"session\":1,\"t\":\"audio\",\"time\":1797270920338}"}
+{"at":1797270920338,"server":"{\"ms\":1797270920338,\"seq\":17,\"session\":1,\"t\":\"video\",\"time\":1797270920338}"}
+{"at":1797270920487,"pc":8.6,"kb":53888}
+{"at":1797270920782,"stderr":"simulated packet loss 23834\n"}
+{"at":1797270921299,"stderr":"simulated packet loss 24535\n"}
+{"at":1797270921338,"server":"{\"ms\":1797270921338,\"seq\":18,\"session\":1,\"t\":\"audio\",\"time\":1797270921338}"}
+{"at":1797270921338,"server":"{\"bytes\":1504641,\"encodeP50ms\":10.74904203414917,\"encodeP95ms\":10.964250017423183,\"frames\":60,\"seq\":18,\"t\":\"encoder\",\"time\":1797270921338}"}
+{"at":1797270921338,"server":"{\"ms\":1797270921338,\"seq\":18,\"session\":1,\"t\":\"video\",\"time\":1797270921338}"}
+{"at":1797270921489,"pc":9.7,"kb":53824}
+{"at":1797270921815,"stderr":"simulated packet loss 25236\n"}
+{"at":1797270922332,"stderr":"simulated packet loss 25937\n"}
+{"at":1797270922338,"server":"{\"ms\":1797270922338,\"seq\":19,\"session\":1,\"t\":\"audio\",\"time\":1797270922338}"}
+{"at":1797270922338,"server":"{\"bytes\":1495274,\"encodeP50ms\":10.701291961595416,\"encodeP95ms\":11.214334052056074,\"frames\":60,\"seq\":19,\"t\":\"encoder\",\"time\":1797270922338}"}
+{"at":1797270922338,"server":"{\"ms\":1797270922338,\"seq\":19,\"session\":1,\"t\":\"video\",\"time\":1797270922338}"}
+{"at":1797270922488,"pc":8.8,"kb":53840}
+{"at":1797270922833,"stderr":"simulated packet loss 26638\n"}
+{"at":1797270923338,"server":"{\"ms\":1797270923338,\"seq\":20,\"session\":1,\"t\":\"audio\",\"time\":1797270923338}"}
+{"at":1797270923338,"server":"{\"bytes\":1503967,\"encodeP50ms\":10.736250027548522,\"encodeP95ms\":12.207709020003676,\"frames\":60,\"seq\":20,\"t\":\"encoder\",\"time\":1797270923338}"}
+{"at":1797270923338,"server":"{\"ms\":1797270923338,\"seq\":20,\"session\":1,\"t\":\"video\",\"time\":1797270923338}"}
+{"at":1797270923352,"stderr":"simulated packet loss 27339\n"}
+{"at":1797270923488,"pc":7.7,"kb":53888}
+{"at":1797270923866,"stderr":"simulated packet loss 28040\n"}
+{"at":1797270924078,"after":{"time":1797270924073,"sound":"running","player":false,"audio":{"id":"IT01A2283287034","timestamp":1797270924073.45,"type":"inbound-rtp","codecId":"CIT01_111_minptime=10;sprop-stereo=1;stereo=1;useinbandfec=1","kind":"audio","mediaType":"audio","ssrc":2283287034,"transportId":"T01","jitter":0,"packetsLost":1,"packetsReceived":1036,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"audioLevel":0,"bytesReceived":320356,"concealedSamples":600,"concealmentEvents":1,"estimatedPlayoutTimestamp":4006259724031,"fecPacketsDiscarded":0,"fecPacketsReceived":0,"headerBytesReceived":12432,"insertedSamplesForDeceleration":3420,"jitterBufferDelay":24364.8,"jitterBufferEmittedCount":993600,"jitterBufferMinimumDelay":21312,"jitterBufferTargetDelay":21312,"lastPacketReceivedTimestamp":1797270924058.632,"mid":"1","packetsDiscarded":0,"playoutId":"AP","remoteId":"ROA2283287034","removedSamplesForAcceleration":2064,"silentConcealedSamples":0,"totalAudioEnergy":0,"totalProcessingDelay":21104.66304,"totalSamplesDuration":20.97000000000048,"totalSamplesReceived":995040,"trackIdentifier":"135dcea6-b9eb-4de7-92ae-64a0cfd4b094"},"video":{"id":"IT01V1154279140","timestamp":1797270924073.45,"type":"inbound-rtp","codecId":"CIT01_108_level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42e01f","kind":"video","mediaType":"video","ssrc":1154279140,"transportId":"T01","jitter":0.001,"packetsLost":0,"packetsReceived":27100,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"bytesReceived":31059835,"estimatedPlayoutTimestamp":4006259724027,"firCount":0,"frameHeight":1536,"frameWidth":2732,"framesAssembledFromMultiplePackets":1241,"framesDecoded":1241,"framesDropped":0,"framesPerSecond":59,"framesReceived":1243,"freezeCount":0,"headerBytesReceived":325200,"jitterBufferDelay":11.526093,"jitterBufferEmittedCount":1242,"jitterBufferMinimumDelay":13.779722,"jitterBufferTargetDelay":15.745265,"keyFramesDecoded":11,"lastPacketReceivedTimestamp":1797270924066.2852,"mid":"0","nackCount":39,"pauseCount":0,"pliCount":0,"remoteId":"ROV1154279140","totalAssemblyTime":1.475026,"totalDecodeTime":3.441858,"totalFreezesDuration":0,"totalInterFrameDelay":20.602,"totalPausesDuration":0,"totalProcessingDelay":14.980912,"totalSquaredInterFrameDelay":0.36479999999999496,"trackIdentifier":"d957a906-81f2-460e-9fe7-b99194dd91c2"}},"events":[{"audio":1797270903472},{"video":1797270903496},{"t":"marker","ms":1797270904338,"seq":1,"rx":1797270904338},{"video":1797270904363},{"audio":1797270904424},{"t":"marker","ms":1797270905338,"seq":2,"rx":1797270905338},{"video":1797270905346},{"audio":1797270905397},{"t":"marker","ms":1797270906338,"seq":3,"rx":1797270906338},{"video":1797270906380},{"audio":1797270906400},{"t":"marker","ms":1797270907338,"seq":4,"rx":1797270907338},{"audio":1797270907396},{"video":1797270907380},{"t":"marker","ms":1797270908338,"seq":5,"rx":1797270908338},{"video":1797270908379},{"audio":1797270908400},{"t":"marker","ms":1797270909338,"seq":6,"rx":1797270909338},{"audio":1797270909396},{"video":1797270909379},{"t":"marker","ms":1797270910338,"seq":7,"rx":1797270910338},{"audio":1797270910388},{"video":1797270910379},{"t":"marker","ms":1797270911338,"seq":8,"rx":1797270911338},{"audio":1797270911385},{"video":1797270911379},{"t":"marker","ms":1797270912338,"seq":9,"rx":1797270912338},{"audio":1797270912388},{"video":1797270912379},{"t":"marker","ms":1797270913338,"seq":10,"rx":1797270913338},{"audio":1797270913385},{"video":1797270913379},{"t":"marker","ms":1797270914338,"seq":11,"rx":1797270914338},{"audio":1797270914389},{"video":1797270914379},{"t":"marker","ms":1797270915338,"seq":12,"rx":1797270915338},{"audio":1797270915384},{"video":1797270915379},{"t":"marker","ms":1797270916338,"seq":13,"rx":1797270916338},{"video":1797270916362},{"audio":1797270916387},{"t":"marker","ms":1797270917338,"seq":14,"rx":1797270917338},{"video":1797270917362},{"audio":1797270917385},{"t":"marker","ms":1797270918338,"seq":15,"rx":1797270918338},{"video":1797270918362},{"audio":1797270918388},{"t":"marker","ms":1797270919338,"seq":16,"rx":1797270919338},{"audio":1797270919385},{"video":1797270919379},{"t":"marker","ms":1797270920338,"seq":17,"rx":1797270920338},{"audio":1797270920388},{"video":1797270920379},{"t":"marker","ms":1797270921338,"seq":18,"rx":1797270921338},{"audio":1797270921386},{"video":1797270921379},{"t":"marker","ms":1797270922338,"seq":19,"rx":1797270922338},{"audio":1797270922388},{"video":1797270922379},{"t":"marker","ms":1797270923338,"seq":20,"rx":1797270923338},{"audio":1797270923386},{"video":1797270923379}]}
+{"at":1797270924097,"server":"{\"session\":1,\"t\":\"closed\",\"time\":1797270924097}"}
+{"at":1797270924315,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270924319,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270924322,"server":"{\"session\":2,\"t\":\"connected\",\"time\":1797270924322}"}
+{"at":1797270924362,"server":"{\"ok\":true,\"session\":2,\"t\":\"play\",\"time\":1797270924362}"}
+{"at":1797270924413,"server":"{\"ms\":1797270924412,\"seq\":0,\"session\":2,\"t\":\"audio\",\"time\":1797270924412}"}
+{"at":1797270924413,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270924413}"}
+{"at":1797270924413,"server":"{\"ms\":1797270924412,\"seq\":0,\"session\":2,\"t\":\"video\",\"time\":1797270924413}"}
+{"at":1797270924464,"summary":{"mode":"normal","w":2732,"stress":true,"jitter":true,"losses":40,"fps":59.94,"drops":0,"lat":[25,8,42,42,41,41,41,41,41,41,41,41,24,24,24,41,41,41,41,41],"videoMS":41,"av":[61,51,20,16,21,17,9,6,9,6,10,5,25,23,26,6,9,7,9,7],"audioMinusVideoMS":10,"cpu":8.6,"rssMB":52.796875,"encode95MS":11.045874969568104,"start":743,"resume":386,"loss":0}}
+{"at":1797270924755,"rivals":[409,409,409,409]}
+{"at":1797270924785,"rx":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499,500,501,502,503,504,505,506,507,508,509,510,511,512,513,514,515,516,517,518,519,520,521,522,523,524,525,526,527,528,529,530,531,532,533,534,535,536,537,538,539,540,541,542,543,544,545,546,547,548,549,550,551,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566,567,568,569,570,571,572,573,574,575,576,577,578,579,580,581,582,583,584,585,586,587,588,589,590,591,592,593,594,595,596,597,598,599,600,601,602,603,604,605,606,607,608,609,610,611,612,613,614,615,616,617,618,619,620,621,622,623,624,625,626,627,628,629,630,631,632,633,634,635,636,637,638,639,640,641,642,643,644,645,646,647,648,649,650,651,652,653,654,655,656,657,658,659,660,661,662,663,664,665,666,667,668,669,670,671,672,673,674,675,676,677,678,679,680,681,682,683,684,685,686,687,688,689,690,691,692,693,694,695,696,697,698,699,700,701,702,703,704,705,706,707,708,709,710,711,712,713,714,715,716,717,718,719,720,721,722,723,724,725,726,727,728,729,730,731,732,733,734,735,736,737,738,739,740,741,742,743,744,745,746,747,748,749,750,751,752,753,754,755,756,757,758,759,760,761,762,763,764,765,766,767,768,769,770,771,772,773,774,775,776,777,778,779,780,781,782,783,784,785,786,787,788,789,790,791,792,793,794,795,796,797,798,799,800,801,802,803,804,805,806,807,808,809,810,811,812,813,814,815,816,817,818,819,820,821,822,823,824,825,826,827,828,829,830,831,832,833,834,835,836,837,838,839,840,841,842,843,844,845,846,847,848,849,850,851,852,853,854,855,856,857,858,859,860,861,862,863,864,865,866,867,868,869,870,871,872,873,874,875,876,877,878,879,880,881,882,883,884,885,886,887,888,889,890,891,892,893,894,895,896,897,898,899,900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919,920,921,922,923,924,925,926,927,928,929,930,931,932,933,934,935,936,937,938,939,940,941,942,943,944,945,946,947,948,949,950,951,952,953,954,955,956,957,958,959,960,961,962,963,964,965,966,967,968,969,970,971,972,973,974,975,976,977,978,979,980,981,982,983,984,985,986,987,988,989,990,991,992,993,994,995,996,997,998,999]}
+{"at":1797270924856,"stderr":"simulated packet loss 701\n"}
+{"at":1797270925375,"stderr":"simulated packet loss 1402\n"}
+{"at":1797270925388,"disabledAudio":0.601623}
+{"at":1797270925390,"server":"{\"t\":\"interrupt\",\"time\":1797270925390}"}
+{"at":1797270925405,"server":"{\"session\":2,\"t\":\"closed\",\"time\":1797270925405}"}
+{"at":1797270925914,"server":"{\"ok\":true,\"t\":\"restart\",\"time\":1797270925914}"}
+{"at":1797270926298,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270926301,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270926305,"server":"{\"session\":3,\"t\":\"connected\",\"time\":1797270926305}"}
+{"at":1797270926308,"server":"{\"ok\":true,\"session\":3,\"t\":\"play\",\"time\":1797270926308}"}
+{"at":1797270926359,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270926358}"}
+{"at":1797270926359,"server":"{\"ms\":1797270926358,\"seq\":0,\"session\":3,\"t\":\"audio\",\"time\":1797270926358}"}
+{"at":1797270926359,"server":"{\"ms\":1797270926358,\"seq\":0,\"session\":3,\"t\":\"video\",\"time\":1797270926359}"}
+{"at":1797270926414,"restartMS":1025}
+{"at":1797270926444,"server":"{\"session\":3,\"t\":\"closed\",\"time\":1797270926443}"}
+{"at":1797270926613,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270926616,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270926619,"server":"{\"session\":4,\"t\":\"connected\",\"time\":1797270926619}"}
+{"at":1797270926664,"server":"{\"ok\":true,\"session\":4,\"t\":\"play\",\"time\":1797270926663}"}
+{"at":1797270926714,"server":"{\"ms\":1797270926714,\"seq\":0,\"session\":4,\"t\":\"audio\",\"time\":1797270926714}"}
+{"at":1797270926714,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270926714}"}
+{"at":1797270926714,"server":"{\"ms\":1797270926714,\"seq\":0,\"session\":4,\"t\":\"video\",\"time\":1797270926714}"}
+{"at":1797270926782,"reconnect":0,"ms":187,"n":3}
+{"at":1797270926802,"server":"{\"session\":4,\"t\":\"closed\",\"time\":1797270926802}"}
+{"at":1797270926981,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270926985,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270926989,"server":"{\"session\":5,\"t\":\"connected\",\"time\":1797270926989}"}
+{"at":1797270927175,"server":"{\"ok\":true,\"session\":5,\"t\":\"play\",\"time\":1797270927175}"}
+{"at":1797270927226,"server":"{\"ms\":1797270927226,\"seq\":0,\"session\":5,\"t\":\"audio\",\"time\":1797270927226}"}
+{"at":1797270927226,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270927226}"}
+{"at":1797270927226,"server":"{\"ms\":1797270927226,\"seq\":0,\"session\":5,\"t\":\"video\",\"time\":1797270927226}"}
+{"at":1797270927299,"reconnect":1,"ms":336,"n":3}
+{"at":1797270927312,"server":"{\"session\":5,\"t\":\"closed\",\"time\":1797270927312}"}
+{"at":1797270927498,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270927500,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270927503,"server":"{\"session\":6,\"t\":\"connected\",\"time\":1797270927503}"}
+{"at":1797270927688,"server":"{\"ok\":true,\"session\":6,\"t\":\"play\",\"time\":1797270927688}"}
+{"at":1797270927738,"server":"{\"ms\":1797270927738,\"seq\":0,\"session\":6,\"t\":\"audio\",\"time\":1797270927738}"}
+{"at":1797270927739,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270927738}"}
+{"at":1797270927739,"server":"{\"ms\":1797270927738,\"seq\":0,\"session\":6,\"t\":\"video\",\"time\":1797270927738}"}
+{"at":1797270927817,"reconnect":2,"ms":334,"n":3}
+{"at":1797270927829,"server":"{\"session\":6,\"t\":\"closed\",\"time\":1797270927828}"}
+{"at":1797270928014,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270928017,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270928021,"server":"{\"session\":7,\"t\":\"connected\",\"time\":1797270928021}"}
+{"at":1797270928202,"server":"{\"ok\":true,\"session\":7,\"t\":\"play\",\"time\":1797270928202}"}
+{"at":1797270928253,"server":"{\"ms\":1797270928252,\"seq\":0,\"session\":7,\"t\":\"audio\",\"time\":1797270928252}"}
+{"at":1797270928253,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270928252}"}
+{"at":1797270928253,"server":"{\"ms\":1797270928252,\"seq\":0,\"session\":7,\"t\":\"video\",\"time\":1797270928252}"}
+{"at":1797270928331,"reconnect":3,"ms":333,"n":3}
+{"at":1797270928343,"server":"{\"session\":7,\"t\":\"closed\",\"time\":1797270928343}"}
+{"at":1797270928530,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270928534,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270928537,"server":"{\"session\":8,\"t\":\"connected\",\"time\":1797270928537}"}
+{"at":1797270928711,"server":"{\"ok\":true,\"session\":8,\"t\":\"play\",\"time\":1797270928711}"}
+{"at":1797270928762,"server":"{\"ms\":1797270928762,\"seq\":0,\"session\":8,\"t\":\"audio\",\"time\":1797270928762}"}
+{"at":1797270928762,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270928762}"}
+{"at":1797270928762,"server":"{\"ms\":1797270928762,\"seq\":0,\"session\":8,\"t\":\"video\",\"time\":1797270928762}"}
+{"at":1797270928832,"reconnect":4,"ms":319,"n":3}
+{"at":1797270928850,"server":"{\"session\":8,\"t\":\"closed\",\"time\":1797270928850}"}
+{"at":1797270929031,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270929034,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270929037,"server":"{\"session\":9,\"t\":\"connected\",\"time\":1797270929037}"}
+{"at":1797270929224,"server":"{\"ok\":true,\"session\":9,\"t\":\"play\",\"time\":1797270929224}"}
+{"at":1797270929274,"server":"{\"ms\":1797270929274,\"seq\":0,\"session\":9,\"t\":\"audio\",\"time\":1797270929274}"}
+{"at":1797270929274,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270929274}"}
+{"at":1797270929274,"server":"{\"ms\":1797270929274,\"seq\":0,\"session\":9,\"t\":\"video\",\"time\":1797270929274}"}
+{"at":1797270929350,"reconnect":5,"ms":337,"n":3}
+{"at":1797270929364,"server":"{\"session\":9,\"t\":\"closed\",\"time\":1797270929364}"}
+{"at":1797270929548,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270929550,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270929554,"server":"{\"session\":10,\"t\":\"connected\",\"time\":1797270929554}"}
+{"at":1797270929737,"server":"{\"ok\":true,\"session\":10,\"t\":\"play\",\"time\":1797270929737}"}
+{"at":1797270929787,"server":"{\"ms\":1797270929787,\"seq\":0,\"session\":10,\"t\":\"audio\",\"time\":1797270929787}"}
+{"at":1797270929788,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270929787}"}
+{"at":1797270929788,"server":"{\"ms\":1797270929787,\"seq\":0,\"session\":10,\"t\":\"video\",\"time\":1797270929787}"}
+{"at":1797270929865,"reconnect":6,"ms":332,"n":3}
+{"at":1797270929877,"server":"{\"session\":10,\"t\":\"closed\",\"time\":1797270929877}"}
+{"at":1797270930063,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270930066,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270930070,"server":"{\"session\":11,\"t\":\"connected\",\"time\":1797270930069}"}
+{"at":1797270930247,"server":"{\"ok\":true,\"session\":11,\"t\":\"play\",\"time\":1797270930247}"}
+{"at":1797270930297,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270930297}"}
+{"at":1797270930297,"server":"{\"ms\":1797270930297,\"seq\":0,\"session\":11,\"t\":\"audio\",\"time\":1797270930297}"}
+{"at":1797270930297,"server":"{\"ms\":1797270930297,\"seq\":0,\"session\":11,\"t\":\"video\",\"time\":1797270930297}"}
+{"at":1797270930364,"reconnect":7,"ms":317,"n":3}
+{"at":1797270930386,"server":"{\"session\":11,\"t\":\"closed\",\"time\":1797270930386}"}
+{"at":1797270930564,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270930567,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270930570,"server":"{\"session\":12,\"t\":\"connected\",\"time\":1797270930570}"}
+{"at":1797270930760,"server":"{\"ok\":true,\"session\":12,\"t\":\"play\",\"time\":1797270930760}"}
+{"at":1797270930810,"server":"{\"ms\":1797270930810,\"seq\":0,\"session\":12,\"t\":\"audio\",\"time\":1797270930810}"}
+{"at":1797270930810,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270930810}"}
+{"at":1797270930810,"server":"{\"ms\":1797270930810,\"seq\":0,\"session\":12,\"t\":\"video\",\"time\":1797270930810}"}
+{"at":1797270930884,"reconnect":8,"ms":338,"n":3}
+{"at":1797270930898,"server":"{\"session\":12,\"t\":\"closed\",\"time\":1797270930898}"}
+{"at":1797270931081,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270931085,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270931089,"server":"{\"session\":13,\"t\":\"connected\",\"time\":1797270931089}"}
+{"at":1797270931272,"server":"{\"ok\":true,\"session\":13,\"t\":\"play\",\"time\":1797270931271}"}
+{"at":1797270931322,"server":"{\"ms\":1797270931322,\"seq\":0,\"session\":13,\"t\":\"audio\",\"time\":1797270931322}"}
+{"at":1797270931322,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270931322}"}
+{"at":1797270931322,"server":"{\"ms\":1797270931322,\"seq\":0,\"session\":13,\"t\":\"video\",\"time\":1797270931322}"}
+{"at":1797270931398,"reconnect":9,"ms":332,"n":3}
+{"at":1797270931412,"server":"{\"session\":13,\"t\":\"closed\",\"time\":1797270931412}"}
+{"at":1797270931903,"opened":13,"closed":13,"fds":[3,3,3,3,3,3,3,3,3,3]}

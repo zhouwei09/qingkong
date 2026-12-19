@@ -1,0 +1,24 @@
+{"time":1797270165465,"value":{"height":1080,"mode":"settings","t":"ready","time":1797270165460,"width":1920}}
+{"time":1797270166299,"value":{"session":1,"t":"connected","time":1797270166299}}
+{"time":1797270166482,"value":{"ok":true,"session":1,"t":"play","time":1797270166482}}
+{"time":1797270166532,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797270166532}}
+{"time":1797270166532,"value":{"ms":1797270166532,"seq":0,"session":1,"t":"audio","time":1797270166532}}
+{"time":1797270166533,"value":{"ms":1797270166532,"seq":0,"session":1,"t":"video","time":1797270166532}}
+{"time":1797270167532,"value":{"ms":1797270167532,"seq":1,"session":1,"t":"audio","time":1797270167532}}
+{"time":1797270167551,"value":{"bytes":1483405,"encodeP50ms":30.333833012264222,"encodeP95ms":30.933208006899804,"frames":32,"seq":1,"t":"encoder","time":1797270167551}}
+{"time":1797270167553,"value":{"ms":1797270167551,"seq":1,"session":1,"t":"video","time":1797270167551}}
+{"time":1797270168533,"value":{"ms":1797270168533,"seq":2,"session":1,"t":"audio","time":1797270168533}}
+{"time":1797270168548,"value":{"bytes":1520567,"encodeP50ms":30.3039169521071,"encodeP95ms":30.86866601370275,"frames":32,"seq":2,"t":"encoder","time":1797270168548}}
+{"time":1797270168549,"value":{"ms":1797270168548,"seq":2,"session":1,"t":"video","time":1797270168548}}
+{"time":1797270168711,"value":{"name":"pinch and pan","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],80,["Move",[390,365],[790,365]],["End"]]}}
+{"time":1797270168904,"value":{"name":"pinch and pan","messages":[],"view":"translate(0px, 40px) scale(2)","hint":false,"tools":false,"browserZoom":1,"scroll":0}}
+{"time":1797270168904,"value":{"name":"scroll Mac","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797270169004,"value":{"name":"scroll Mac","messages":[{"t":"wheel","x":0.5,"y":0.46923076923076923,"dx":0,"dy":-100}],"view":"translate(0px, 40px) scale(2)","hint":false,"tools":false,"browserZoom":1,"scroll":0}}
+{"time":1797270169005,"value":{"name":"hold and pan","steps":[["Start",[490,325],[690,325]],380,["Move",[490,375],[690,375]],["End"]]}}
+{"time":1797270169471,"value":{"name":"hold and pan","messages":[],"view":"translate(0px, 90px) scale(2)","hint":false,"tools":false,"browserZoom":1,"scroll":0}}
+{"time":1797270169471,"value":{"name":"third contact","steps":[["Start",[490,325],[690,325],[800,325]],["Move",[490,395],[690,395],[800,395]],["End"]]}}
+{"time":1797270169532,"value":{"ms":1797270169532,"seq":3,"session":1,"t":"audio","time":1797270169532}}
+{"time":1797270169545,"value":{"bytes":1521818,"encodeP50ms":30.485041963402182,"encodeP95ms":30.913042020983994,"frames":32,"seq":3,"t":"encoder","time":1797270169545}}
+{"time":1797270169546,"value":{"ms":1797270169545,"seq":3,"session":1,"t":"video","time":1797270169545}}
+{"time":1797270169570,"value":{"name":"third contact","messages":[{"t":"marker","ms":1797270169545,"seq":3}],"view":"translate(0px, 90px) scale(2)","hint":false,"tools":false,"browserZoom":1,"scroll":0}}
+{"time":1797270169764,"value":"AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   {\n+     ms: 1797270169545,\n+     seq: 3,\n+     t: 'marker'\n+   }\n+ ]\n- []\n\n    at checkGestures (/Volumes/2T/远程/Tests/settings.cjs:61:10)\n    at async /Volumes/2T/远程/Tests/settings.cjs:91:3"}

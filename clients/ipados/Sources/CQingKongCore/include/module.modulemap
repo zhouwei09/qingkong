@@ -1,0 +1,4 @@
+module CQingKongCore {
+    header "QingKongCoreBridge.h"
+    export *
+}

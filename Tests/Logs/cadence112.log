@@ -1,0 +1,8 @@
+source=1 fps=60 duration=10 submitted=250 repeat=240
+source=15 fps=60 duration=10 submitted=600 repeat=450
+source=30 fps=60 duration=10 submitted=600 repeat=300
+source=60 fps=60 duration=10 submitted=600 repeat=0
+source=1 fps=120 duration=10 submitted=490 repeat=480
+source=15 fps=120 duration=10 submitted=1200 repeat=1050
+source=30 fps=120 duration=10 submitted=1200 repeat=900
+source=60 fps=120 duration=10 submitted=1200 repeat=600

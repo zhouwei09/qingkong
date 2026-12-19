@@ -1,0 +1,51 @@
+{
+  name: 'pinch and pan',
+  messages: [],
+  view: 'translate(0px, 40px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0,
+  fullscreenExits: 0
+}
+{
+  name: 'scroll Mac',
+  messages: [ { t: 'wheel', x: 0.5, y: 0.46923076923076923, dx: 0, dy: -100 } ],
+  view: 'translate(0px, 40px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0,
+  fullscreenExits: 0
+}
+{
+  name: 'hold and pan',
+  messages: [],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0,
+  fullscreenExits: 0
+}
+{
+  name: 'third contact',
+  messages: [],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0,
+  fullscreenExits: 0
+}
+{
+  name: 'third tap',
+  messages: [],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0,
+  fullscreenExits: 0
+}
+PASS touch gestures over WebRTC

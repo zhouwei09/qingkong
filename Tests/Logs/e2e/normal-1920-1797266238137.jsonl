@@ -1,0 +1,6 @@
+{"at":1797266238138,"mode":"normal","w":1920,"duration":4,"url":"http://127.0.0.1:8966/#ABCDEFGHJKLMNPQRSTUV"}
+{"at":1797266239001,"server":"{\"height\":1080,\"mode\":\"normal\",\"t\":\"ready\",\"time\":1797266238999,\"width\":1920}"}
+{"at":1797266239006,"url":"http://127.0.0.1:8966/","status":404}
+{"at":1797266239007,"console":"Failed to load resource: the server responded with a status of 404 (Not Found)"}
+{"at":1797266239021,"console":"Failed to load resource: the server responded with a status of 403 (Forbidden)"}
+{"at":1797266269022,"failure":"TimeoutError: page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#join')\u001b[22m\n"}

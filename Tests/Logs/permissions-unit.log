@@ -1,0 +1,48 @@
+=== RUN   TestInbox
+--- PASS: TestInbox (0.00s)
+=== RUN   TestLANOnly
+--- PASS: TestLANOnly (0.00s)
+=== RUN   TestRejectTrailingData
+--- PASS: TestRejectTrailingData (0.00s)
+=== RUN   TestChallengeReplay
+--- PASS: TestChallengeReplay (0.00s)
+=== RUN   TestSubnetMatrix
+--- PASS: TestSubnetMatrix (0.00s)
+=== RUN   TestParallelPairing
+--- PASS: TestParallelPairing (0.04s)
+=== RUN   TestExpiryAndResourceBound
+--- PASS: TestExpiryAndResourceBound (0.00s)
+=== RUN   TestNoControlBeforePairing
+--- PASS: TestNoControlBeforePairing (0.00s)
+PASS
+ok  	home/link	1.597s
+PASS lifecycle matrix 48
+RemoteInput validation passed, 1001 points, invalid coordinates and flags, scroll bounds
+{
+  seed: 11335689,
+  passed: [
+    'Chrome touchscreen tap',
+    'centre',
+    'letterbox',
+    'long-press',
+    'cancel-drag',
+    'blur-drag',
+    'reset-hold',
+    'mouse',
+    'wheel',
+    'vertical-finger-scroll',
+    'tools',
+    'pinch',
+    'zoom-tap',
+    'scroll-while-zoomed',
+    'three-finger-pan',
+    'scroll-lock-with-spread',
+    'vertical-stagger',
+    'pinch-lock-after-drift',
+    'zoom-lock',
+    'keys',
+    '1000 interrupted gestures',
+    'offline'
+  ],
+  browser: '158.0.8127.108'
+}

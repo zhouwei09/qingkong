@@ -1,0 +1,91 @@
+{"at":1797270540823,"mode":"normal","w":2732,"duration":12,"url":"http://127.0.0.1:8966/#ABCDEFGHJKLMNPQRSTUV","jitter":true,"stress":false,"seed":701}
+{"at":1797270540837,"server":"{\"height\":1536,\"mode\":\"normal\",\"t\":\"ready\",\"time\":1797270540833,\"width\":2732}"}
+{"at":1797270540962,"url":"http://127.0.0.1:8966/","status":200}
+{"at":1797270540971,"url":"http://127.0.0.1:8966/style.css","status":200}
+{"at":1797270540983,"url":"http://127.0.0.1:8966/auth.js","status":200}
+{"at":1797270540983,"url":"http://127.0.0.1:8966/touch.js","status":200}
+{"at":1797270540984,"url":"http://127.0.0.1:8966/app.js","status":200}
+{"at":1797270541233,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270541244,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270541247,"server":"{\"session\":1,\"t\":\"connected\",\"time\":1797270541246}"}
+{"at":1797270541410,"server":"{\"ok\":true,\"session\":1,\"t\":\"play\",\"time\":1797270541410}"}
+{"at":1797270541460,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270541460}"}
+{"at":1797270541460,"server":"{\"ms\":1797270541460,\"seq\":0,\"session\":1,\"t\":\"audio\",\"time\":1797270541460}"}
+{"at":1797270541460,"server":"{\"ms\":1797270541460,\"seq\":0,\"session\":1,\"t\":\"video\",\"time\":1797270541460}"}
+{"at":1797270542178,"before":{"time":1797270542176,"sound":"running","player":false,"audio":{"id":"IT01A990029608","timestamp":1797270542176.351,"type":"inbound-rtp","codecId":"CIT01_111_minptime=10;sprop-stereo=1;stereo=1;useinbandfec=1","kind":"audio","mediaType":"audio","ssrc":990029608,"transportId":"T01","jitter":0,"packetsLost":0,"packetsReceived":36,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"audioLevel":0,"bytesReceived":14836,"concealedSamples":0,"concealmentEvents":0,"fecPacketsDiscarded":0,"fecPacketsReceived":0,"headerBytesReceived":432,"insertedSamplesForDeceleration":3420,"jitterBufferDelay":1814.4,"jitterBufferEmittedCount":31680,"jitterBufferMinimumDelay":2073.6,"jitterBufferTargetDelay":2073.6,"lastPacketReceivedTimestamp":1797270542161.551,"mid":"1","packetsDiscarded":0,"playoutId":"AP","removedSamplesForAcceleration":240,"silentConcealedSamples":0,"totalAudioEnergy":0,"totalProcessingDelay":1711.73376,"totalSamplesDuration":0.9400000000000006,"totalSamplesReceived":34080,"trackIdentifier":"efb9f4b8-bdae-426b-9df2-6baf1c78c96b"},"video":{"id":"IT01V3824354828","timestamp":1797270542176.351,"type":"inbound-rtp","codecId":"CIT01_108_level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42e01f","kind":"video","mediaType":"video","ssrc":3824354828,"transportId":"T01","jitter":0.006,"packetsLost":0,"packetsReceived":628,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"bytesReceived":713620,"firCount":0,"frameHeight":1536,"frameWidth":2732,"framesAssembledFromMultiplePackets":28,"framesDecoded":28,"framesDropped":0,"framesPerSecond":45,"framesReceived":29,"freezeCount":0,"headerBytesReceived":7536,"jitterBufferDelay":0.295929,"jitterBufferEmittedCount":28,"jitterBufferMinimumDelay":0.382771,"jitterBufferTargetDelay":0.382771,"keyFramesDecoded":1,"lastPacketReceivedTimestamp":1797270542175.441,"mid":"0","nackCount":0,"pauseCount":0,"pliCount":0,"totalAssemblyTime":0.029214999999999998,"totalDecodeTime":0.14307599999999998,"totalFreezesDuration":0,"totalInterFrameDelay":0.608,"totalPausesDuration":0,"totalProcessingDelay":0.44007199999999996,"totalSquaredInterFrameDelay":0.015888,"trackIdentifier":"dfc06a49-6d1b-49fb-847a-df33874ef36e"}}}
+{"at":1797270542197,"stderr":"simulated packet loss 701\n"}
+{"at":1797270542460,"server":"{\"ms\":1797270542460,\"seq\":1,\"session\":1,\"t\":\"audio\",\"time\":1797270542460}"}
+{"at":1797270542461,"server":"{\"bytes\":1016511,\"encodeP50ms\":60.858750017359853,\"encodeP95ms\":68.875125027261674,\"frames\":41,\"seq\":1,\"t\":\"encoder\",\"time\":1797270542460}"}
+{"at":1797270542461,"server":"{\"ms\":1797270542460,\"seq\":1,\"session\":1,\"t\":\"video\",\"time\":1797270542460}"}
+{"at":1797270542579,"pc":7.6,"kb":54528}
+{"at":1797270542906,"stderr":"simulated packet loss 1402\n"}
+{"at":1797270543460,"server":"{\"ms\":1797270543460,\"seq\":2,\"session\":1,\"t\":\"audio\",\"time\":1797270543460}"}
+{"at":1797270543461,"server":"{\"bytes\":1064817,\"encodeP50ms\":61.239000002387911,\"encodeP95ms\":69.275541987735778,\"frames\":42,\"seq\":2,\"t\":\"encoder\",\"time\":1797270543460}"}
+{"at":1797270543461,"server":"{\"ms\":1797270543460,\"seq\":2,\"session\":1,\"t\":\"video\",\"time\":1797270543460}"}
+{"at":1797270543578,"pc":8.4,"kb":55440}
+{"at":1797270543614,"stderr":"simulated packet loss 2103\n"}
+{"at":1797270544299,"stderr":"simulated packet loss 2804\n"}
+{"at":1797270544460,"server":"{\"ms\":1797270544460,\"seq\":3,\"session\":1,\"t\":\"audio\",\"time\":1797270544460}"}
+{"at":1797270544461,"server":"{\"bytes\":1054378,\"encodeP50ms\":61.196708003990352,\"encodeP95ms\":69.206500018481165,\"frames\":42,\"seq\":3,\"t\":\"encoder\",\"time\":1797270544460}"}
+{"at":1797270544461,"server":"{\"ms\":1797270544460,\"seq\":3,\"session\":1,\"t\":\"video\",\"time\":1797270544460}"}
+{"at":1797270544578,"pc":8,"kb":56144}
+{"at":1797270545020,"stderr":"simulated packet loss 3505\n"}
+{"at":1797270545460,"server":"{\"ms\":1797270545460,\"seq\":4,\"session\":1,\"t\":\"audio\",\"time\":1797270545460}"}
+{"at":1797270545461,"server":"{\"bytes\":1080267,\"encodeP50ms\":61.941375024616718,\"encodeP95ms\":70.167959027457982,\"frames\":43,\"seq\":4,\"t\":\"encoder\",\"time\":1797270545460}"}
+{"at":1797270545461,"server":"{\"ms\":1797270545460,\"seq\":4,\"session\":1,\"t\":\"video\",\"time\":1797270545460}"}
+{"at":1797270545579,"pc":7.7,"kb":56224}
+{"at":1797270545716,"stderr":"simulated packet loss 4206\n"}
+{"at":1797270546424,"stderr":"simulated packet loss 4907\n"}
+{"at":1797270546460,"server":"{\"bytes\":1064775,\"encodeP50ms\":62.240708037279546,\"encodeP95ms\":70.432332984637469,\"frames\":42,\"seq\":5,\"t\":\"encoder\",\"time\":1797270546460}"}
+{"at":1797270546460,"server":"{\"ms\":1797270546460,\"seq\":5,\"session\":1,\"t\":\"audio\",\"time\":1797270546460}"}
+{"at":1797270546460,"server":"{\"ms\":1797270546460,\"seq\":5,\"session\":1,\"t\":\"video\",\"time\":1797270546460}"}
+{"at":1797270546580,"pc":7.9,"kb":56240}
+{"at":1797270547133,"stderr":"simulated packet loss 5608\n"}
+{"at":1797270547460,"server":"{\"ms\":1797270547460,\"seq\":6,\"session\":1,\"t\":\"audio\",\"time\":1797270547460}"}
+{"at":1797270547460,"server":"{\"bytes\":1049574,\"encodeP50ms\":61.348834016826004,\"encodeP95ms\":68.332916998770088,\"frames\":42,\"seq\":6,\"t\":\"encoder\",\"time\":1797270547460}"}
+{"at":1797270547460,"server":"{\"ms\":1797270547460,\"seq\":6,\"session\":1,\"t\":\"video\",\"time\":1797270547460}"}
+{"at":1797270547579,"pc":7.9,"kb":56576}
+{"at":1797270547846,"stderr":"simulated packet loss 6309\n"}
+{"at":1797270548460,"server":"{\"ms\":1797270548460,\"seq\":7,\"session\":1,\"t\":\"audio\",\"time\":1797270548460}"}
+{"at":1797270548461,"server":"{\"bytes\":1082866,\"encodeP50ms\":61.453083006199449,\"encodeP95ms\":68.451375002041459,\"frames\":43,\"seq\":7,\"t\":\"encoder\",\"time\":1797270548460}"}
+{"at":1797270548461,"server":"{\"ms\":1797270548460,\"seq\":7,\"session\":1,\"t\":\"video\",\"time\":1797270548460}"}
+{"at":1797270548550,"stderr":"simulated packet loss 7010\n"}
+{"at":1797270548578,"pc":7.8,"kb":56576}
+{"at":1797270549258,"stderr":"simulated packet loss 7711\n"}
+{"at":1797270549460,"server":"{\"ms\":1797270549460,\"seq\":8,\"session\":1,\"t\":\"audio\",\"time\":1797270549460}"}
+{"at":1797270549460,"server":"{\"bytes\":1062890,\"encodeP50ms\":61.881541972979903,\"encodeP95ms\":69.931124977301806,\"frames\":42,\"seq\":8,\"t\":\"encoder\",\"time\":1797270549460}"}
+{"at":1797270549460,"server":"{\"ms\":1797270549460,\"seq\":8,\"session\":1,\"t\":\"video\",\"time\":1797270549460}"}
+{"at":1797270549580,"pc":6.9,"kb":56592}
+{"at":1797270549961,"stderr":"simulated packet loss 8412\n"}
+{"at":1797270550460,"server":"{\"ms\":1797270550460,\"seq\":9,\"session\":1,\"t\":\"audio\",\"time\":1797270550460}"}
+{"at":1797270550461,"server":"{\"bytes\":1051600,\"encodeP50ms\":62.084166973363608,\"encodeP95ms\":69.450915965717286,\"frames\":42,\"seq\":9,\"t\":\"encoder\",\"time\":1797270550460}"}
+{"at":1797270550461,"server":"{\"ms\":1797270550460,\"seq\":9,\"session\":1,\"t\":\"video\",\"time\":1797270550460}"}
+{"at":1797270550581,"pc":8.1,"kb":56896}
+{"at":1797270550680,"stderr":"simulated packet loss 9113\n"}
+{"at":1797270551385,"stderr":"simulated packet loss 9814\n"}
+{"at":1797270551460,"server":"{\"ms\":1797270551460,\"seq\":10,\"session\":1,\"t\":\"audio\",\"time\":1797270551460}"}
+{"at":1797270551461,"server":"{\"bytes\":1089458,\"encodeP50ms\":61.540083028376102,\"encodeP95ms\":68.681249977089465,\"frames\":43,\"seq\":10,\"t\":\"encoder\",\"time\":1797270551460}"}
+{"at":1797270551461,"server":"{\"ms\":1797270551460,\"seq\":10,\"session\":1,\"t\":\"video\",\"time\":1797270551460}"}
+{"at":1797270551583,"pc":8.7,"kb":57120}
+{"at":1797270552094,"stderr":"simulated packet loss 10515\n"}
+{"at":1797270552460,"server":"{\"ms\":1797270552460,\"seq\":11,\"session\":1,\"t\":\"audio\",\"time\":1797270552460}"}
+{"at":1797270552461,"server":"{\"bytes\":1053173,\"encodeP50ms\":61.840125010348856,\"encodeP95ms\":69.187332992441952,\"frames\":42,\"seq\":11,\"t\":\"encoder\",\"time\":1797270552460}"}
+{"at":1797270552461,"server":"{\"ms\":1797270552460,\"seq\":11,\"session\":1,\"t\":\"video\",\"time\":1797270552460}"}
+{"at":1797270552583,"pc":7.4,"kb":57152}
+{"at":1797270552802,"stderr":"simulated packet loss 11216\n"}
+{"at":1797270553460,"server":"{\"bytes\":1051576,\"encodeP50ms\":60.981291986536235,\"encodeP95ms\":68.354959017597139,\"frames\":42,\"seq\":12,\"t\":\"encoder\",\"time\":1797270553460}"}
+{"at":1797270553461,"server":"{\"ms\":1797270553460,\"seq\":12,\"session\":1,\"t\":\"audio\",\"time\":1797270553460}"}
+{"at":1797270553461,"server":"{\"ms\":1797270553460,\"seq\":12,\"session\":1,\"t\":\"video\",\"time\":1797270553460}"}
+{"at":1797270553511,"stderr":"simulated packet loss 11917\n"}
+{"at":1797270553583,"pc":8.4,"kb":53232}
+{"at":1797270554183,"after":{"time":1797270554179,"sound":"running","player":false,"audio":{"id":"IT01A990029608","timestamp":1797270554179.77,"type":"inbound-rtp","codecId":"CIT01_111_minptime=10;sprop-stereo=1;stereo=1;useinbandfec=1","kind":"audio","mediaType":"audio","ssrc":990029608,"transportId":"T01","jitter":0,"packetsLost":2,"packetsReceived":634,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"audioLevel":0,"bytesReceived":197346,"concealedSamples":1134,"concealmentEvents":2,"estimatedPlayoutTimestamp":4006259354145,"fecPacketsDiscarded":0,"fecPacketsReceived":0,"headerBytesReceived":7608,"insertedSamplesForDeceleration":3420,"jitterBufferDelay":14668.8,"jitterBufferEmittedCount":608640,"jitterBufferMinimumDelay":13612.8,"jitterBufferTargetDelay":13612.8,"lastPacketReceivedTimestamp":1797270554161.575,"mid":"1","packetsDiscarded":0,"playoutId":"AP","remoteId":"ROA990029608","removedSamplesForAcceleration":2064,"silentConcealedSamples":0,"totalAudioEnergy":0,"totalProcessingDelay":12755.09952,"totalSamplesDuration":12.939999999999769,"totalSamplesReceived":610080,"trackIdentifier":"efb9f4b8-bdae-426b-9df2-6baf1c78c96b"},"video":{"id":"IT01V3824354828","timestamp":1797270554179.77,"type":"inbound-rtp","codecId":"CIT01_108_level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42e01f","kind":"video","mediaType":"video","ssrc":3824354828,"transportId":"T01","jitter":0.008,"packetsLost":0,"packetsReceived":11847,"packetsReceivedWithCe":0,"packetsReceivedWithEct1":0,"bytesReceived":13530269,"estimatedPlayoutTimestamp":4006259354151,"firCount":0,"frameHeight":1536,"frameWidth":2732,"framesAssembledFromMultiplePackets":536,"framesDecoded":536,"framesDropped":0,"framesPerSecond":42,"framesReceived":537,"freezeCount":0,"headerBytesReceived":142164,"jitterBufferDelay":4.459289,"jitterBufferEmittedCount":536,"jitterBufferMinimumDelay":5.98205,"jitterBufferTargetDelay":5.98205,"keyFramesDecoded":5,"lastPacketReceivedTimestamp":1797270554173.542,"mid":"0","nackCount":15,"pauseCount":0,"pliCount":0,"remoteId":"ROV3824354828","totalAssemblyTime":0.648239,"totalDecodeTime":1.521495,"totalFreezesDuration":0,"totalInterFrameDelay":12.61,"totalPausesDuration":0,"totalProcessingDelay":5.9968509999999995,"totalSquaredInterFrameDelay":0.33244799999999963,"trackIdentifier":"dfc06a49-6d1b-49fb-847a-df33874ef36e"}},"events":[{"audio":1797270541581},{"video":1797270541602},{"t":"marker","ms":1797270542460,"seq":1,"rx":1797270542461},{"video":1797270542535},{"audio":1797270542550},{"t":"marker","ms":1797270543460,"seq":2,"rx":1797270543461},{"audio":1797270543521},{"video":1797270543535},{"t":"marker","ms":1797270544460,"seq":3,"rx":1797270544461},{"audio":1797270544524},{"video":1797270544552},{"t":"marker","ms":1797270545460,"seq":4,"rx":1797270545460},{"audio":1797270545510},{"video":1797270545535},{"t":"marker","ms":1797270546460,"seq":5,"rx":1797270546461},{"audio":1797270546513},{"video":1797270546535},{"t":"marker","ms":1797270547460,"seq":6,"rx":1797270547461},{"audio":1797270547508},{"video":1797270547552},{"t":"marker","ms":1797270548460,"seq":7,"rx":1797270548461},{"audio":1797270548514},{"video":1797270548535},{"t":"marker","ms":1797270549460,"seq":8,"rx":1797270549460},{"audio":1797270549509},{"video":1797270549535},{"t":"marker","ms":1797270550460,"seq":9,"rx":1797270550460},{"audio":1797270550501},{"video":1797270550552},{"t":"marker","ms":1797270551460,"seq":10,"rx":1797270551460},{"audio":1797270551502},{"video":1797270551535},{"t":"marker","ms":1797270552460,"seq":11,"rx":1797270552460},{"audio":1797270552502},{"video":1797270552535},{"t":"marker","ms":1797270553460,"seq":12,"rx":1797270553461},{"audio":1797270553502},{"video":1797270553535}]}
+{"at":1797270554257,"server":"{\"session\":1,\"t\":\"closed\",\"time\":1797270554256}"}
+{"at":1797270554421,"url":"http://127.0.0.1:8966/challenge","status":200}
+{"at":1797270554425,"url":"http://127.0.0.1:8966/connect","status":200}
+{"at":1797270554430,"server":"{\"session\":2,\"t\":\"connected\",\"time\":1797270554430}"}
+{"at":1797270554433,"server":"{\"ok\":true,\"session\":2,\"t\":\"play\",\"time\":1797270554433}"}
+{"at":1797270554484,"server":"{\"ms\":1797270554483,\"seq\":0,\"session\":2,\"t\":\"audio\",\"time\":1797270554483}"}
+{"at":1797270554484,"server":"{\"bytes\":0,\"encodeP50ms\":0,\"encodeP95ms\":0,\"frames\":0,\"seq\":0,\"t\":\"encoder\",\"time\":1797270554483}"}
+{"at":1797270554484,"server":"{\"ms\":1797270554483,\"seq\":0,\"session\":2,\"t\":\"video\",\"time\":1797270554483}"}
+{"at":1797270554554,"summary":{"mode":"normal","w":2732,"stress":false,"jitter":true,"losses":17,"fps":42.32,"drops":0,"lat":[75,75,92,75,75,92,75,75,92,75,75,75],"videoMS":75,"av":[15,-14,-28,-25,-22,-44,-21,-26,-51,-33,-33,-33],"audioMinusVideoMS":-26,"cpu":7.9,"rssMB":55.25,"encode95MS":69.20650001848117,"start":581,"resume":370,"loss":0}}
+{"at":1797270554560,"failure":"AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(fps>=50)\n"}

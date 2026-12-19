@@ -1,0 +1,134 @@
+=== RUN   TestInbox
+--- PASS: TestInbox (0.00s)
+=== RUN   TestLANOnly
+--- PASS: TestLANOnly (0.00s)
+=== RUN   TestRejectTrailingData
+--- PASS: TestRejectTrailingData (0.00s)
+=== RUN   TestChallengeReplay
+--- PASS: TestChallengeReplay (0.00s)
+=== RUN   TestSubnetMatrix
+--- PASS: TestSubnetMatrix (0.00s)
+=== RUN   TestParallelPairing
+--- PASS: TestParallelPairing (0.04s)
+=== RUN   TestExpiryAndResourceBound
+--- PASS: TestExpiryAndResourceBound (0.00s)
+=== RUN   TestNoControlBeforePairing
+--- PASS: TestNoControlBeforePairing (0.00s)
+PASS
+ok  	home/link	2.025s
+PASS lifecycle matrix 48
+RemoteInput validation passed, 1001 points, invalid coordinates and flags, scroll bounds
+{
+  seed: 11335689,
+  passed: [
+    'Chrome touchscreen tap',
+    'centre',
+    'letterbox',
+    'long-press',
+    'cancel-drag',
+    'blur-drag',
+    'reset-hold',
+    'mouse',
+    'wheel',
+    'vertical-finger-scroll',
+    'tools',
+    'pinch',
+    'zoom-tap',
+    'scroll-while-zoomed',
+    'three-finger-pan',
+    'scroll-lock-with-spread',
+    'vertical-stagger',
+    'pinch-lock-after-drift',
+    'zoom-lock',
+    'keys',
+    '1000 interrupted gestures',
+    'offline'
+  ],
+  browser: '158.0.8127.108'
+}
+PASS rendered pairing QR
+function
+正在连接家里的 Mac… / connected / open / 1920 / 0.16966212500119582 / running / 0
+正在连接家里的 Mac… / connected / open / 1920 / 0.6700863333535381 / running / 0.362945556640625
+正在连接家里的 Mac… / connected / open / 1920 / 1.2168261249898933 / running / 0.362945556640625
+PASS
+{"mode":"normal","w":2732,"stress":true,"jitter":true,"losses":40,"fps":59.74,"drops":0,"lat":[38,37,37,37,37,37,37,37,37,37,54,87,54,87,87,87,87,104,103,87],"videoMS":54,"av":[39,10,13,9,13,25,31,9,13,54,33,9,33,-13,-16,-36,-20,-20,-27,-9],"audioMinusVideoMS":10,"cpu":7.7,"rssMB":54.125,"encode95MS":12.995333003345877,"start":797,"resume":354,"loss":0}
+{
+  opened: 13,
+  closed: 13,
+  fds: [
+    3, 3, 3, 3, 3,
+    3, 3, 3, 3, 3
+  ]
+}
+{"mode":"normal","w":3840,"stress":false,"jitter":false,"losses":0,"fps":57.13,"drops":0,"lat":[41,36,34,34,36,38,42,54,34,41,31,38,37,36,39,40,34,42,36,57],"videoMS":38,"av":[32,0,25,16,10,10,3,-17,24,3,20,7,10,3,8,12,24,8,3,-13],"audioMinusVideoMS":10,"cpu":9.4,"rssMB":68.84375,"encode95MS":17.75325002381578,"start":667,"resume":358,"loss":0}
+{ immediate: 'translate3d(612px, 243px, 0px)' }
+{
+  rtt: [
+    0.09999996423721313, 0.09999996423721313,
+    0.09999996423721313, 0.10000002384185791,
+    0.10000002384185791, 0.10000002384185791,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.19999998807907104,
+    0.19999998807907104, 0.20000004768371582,
+    0.30000001192092896, 0.30000001192092896,
+    0.30000001192092896, 0.30000001192092896,
+    0.30000001192092896, 0.30000001192092896,
+    0.30000001192092896,  0.3999999761581421,
+     0.3999999761581421, 0.40000003576278687,
+                    0.5,                 0.5,
+     0.5999999642372131,  0.6000000238418579,
+     0.6000000238418579,  0.6000000238418579,
+      0.699999988079071,   0.699999988079071,
+      0.800000011920929,   0.800000011920929,
+     0.8999999761581421,  0.8999999761581421,
+      1.100000023841858,   1.399999976158142,
+      1.600000023841858,   1.800000011920929
+  ],
+  median: 0.30000001192092896
+}
+{
+  width: 3840,
+  fps: 60,
+  height: 2160,
+  decodedFPS: 57.451166507099224,
+  actual: '54 FPS',
+  info: '3840 × 2160'
+}
+{
+  width: 3840,
+  fps: 120,
+  height: 2160,
+  decodedFPS: 56.452015785236625,
+  actual: '54 FPS',
+  info: '3840 × 2160'
+}
+{
+  width: 1920,
+  fps: 120,
+  height: 1080,
+  decodedFPS: 119.44624918928874,
+  actual: '59 FPS',
+  info: '1920 × 1080'
+}
+{
+  width: 1920,
+  fps: 30,
+  height: 1080,
+  decodedFPS: 29.98800479879545,
+  actual: '30 FPS',
+  info: '1920 × 1080'
+}
+{
+  width: 2560,
+  fps: 60,
+  height: 1440,
+  decodedFPS: 59.9760095975909,
+  actual: '60 FPS',
+  info: '2560 × 1440'
+}
+{ crop: [ 1374, 756 ] }
+{ verifiedBytes: 327680 }
+{ full: false }
+PASS settings, local cursor, draggable entry, fullscreen and fallback

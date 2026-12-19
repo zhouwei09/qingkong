@@ -1,0 +1,10 @@
+[check_syntax] Verifying Windows project structure...
+[check_syntax] Running clang++ -std=c++20 -Wall -Wextra -Werror -fsyntax-only...
+  -> Checking core_client.cpp
+  -> Checking d3d_renderer.cpp
+  -> Checking dxgi_capture.cpp
+  -> Checking input_injector.cpp
+  -> Checking main.cpp
+  -> Checking nvenc_encoder.cpp
+  -> Checking virtual_devices.cpp
+[check_syntax] PASS: All Windows C++20 sources and CMake/WDK contracts verified.

@@ -1,0 +1,24 @@
+# Build & release artifacts
+/build/
+/轻控.app/
+/rust/qingkong-core/target/
+/clients/ipados/.build/
+/clients/ipados/.swiftpm/
+/clients/android/.gradle/
+/clients/android/build/
+/clients/android/app/build/
+/clients/android/app/.cxx/
+/clients/windows/build/
+
+# Local signing & private credentials (NEVER commit)
+/.signing/
+*.p12
+*.pem
+*.key
+*.mobileprovision
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+*~

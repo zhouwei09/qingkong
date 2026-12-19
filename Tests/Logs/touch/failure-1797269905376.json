@@ -1,0 +1,419 @@
+{
+  "seed": 11335689,
+  "error": "AssertionError [ERR_ASSERTION]: ignore-three-tap\n+ actual - expected\n\n+ [\n+   'tools'\n+ ]\n- []\n\n    at run (/Volumes/2T/远程/Tests/touch.cjs:54:23)\n    at async /Volumes/2T/远程/Tests/touch.cjs:73:3",
+  "trace": [
+    {
+      "name": "Chrome touchscreen tap",
+      "input": [
+        500,
+        400
+      ],
+      "result": [
+        {
+          "t": "tap",
+          "x": 0.5,
+          "y": 0.5
+        }
+      ]
+    },
+    {
+      "name": "centre",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "letterbox",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          100
+        ],
+        [
+          "up",
+          1,
+          500,
+          100
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "long-press",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        530,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tap",
+            "x": 0.5,
+            "y": 0.5,
+            "right": true
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "cancel-drag",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "move",
+          1,
+          630,
+          500
+        ],
+        [
+          "cancel",
+          1,
+          500,
+          500
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "t": "move",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          },
+          {
+            "t": "up",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "blur-drag",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "move",
+          1,
+          630,
+          500
+        ],
+        [
+          "blur"
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "t": "move",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          },
+          {
+            "t": "up",
+            "x": 0.63,
+            "y": 0.6777777777777778
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "reset-hold",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "reset"
+        ],
+        540,
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "mouse",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400,
+          "mouse",
+          2
+        ],
+        [
+          "up",
+          1,
+          500,
+          400,
+          "mouse",
+          2
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "down",
+            "x": 0.5,
+            "y": 0.5,
+            "right": true
+          },
+          {
+            "t": "up",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "wheel",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "move",
+          1,
+          500,
+          375
+        ],
+        [
+          "move",
+          2,
+          700,
+          375
+        ],
+        [
+          "up",
+          2,
+          700,
+          375
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.6,
+            "y": 0.5,
+            "dx": 0,
+            "dy": -50
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "vertical-finger-scroll",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          500,
+          600
+        ],
+        [
+          "move",
+          1,
+          500,
+          370
+        ],
+        [
+          "move",
+          2,
+          500,
+          570
+        ],
+        [
+          "up",
+          2,
+          500,
+          570
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "wheel",
+            "x": 0.5,
+            "y": 0.6777777777777778,
+            "dx": 0,
+            "dy": -60
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    },
+    {
+      "name": "ignore-three-tap",
+      "input": [
+        [
+          "down",
+          1,
+          500,
+          400
+        ],
+        [
+          "down",
+          2,
+          700,
+          400
+        ],
+        [
+          "down",
+          3,
+          300,
+          400
+        ],
+        [
+          "up",
+          2,
+          700,
+          400
+        ],
+        [
+          "up",
+          3,
+          300,
+          400
+        ],
+        [
+          "up",
+          1,
+          500,
+          400
+        ]
+      ],
+      "result": {
+        "messages": [
+          {
+            "t": "tools"
+          }
+        ],
+        "transform": "",
+        "hint": false
+      }
+    }
+  ]
+}

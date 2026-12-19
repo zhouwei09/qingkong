@@ -1,0 +1,188 @@
+{"time":1797582161448,"value":{"height":1080,"mode":"settings","t":"ready","time":1797582161445,"width":1920}}
+{"time":1797582162112,"value":{"session":1,"t":"connected","time":1797582162112}}
+{"time":1797582162183,"value":{"ok":true,"session":1,"t":"play","time":1797582162183}}
+{"time":1797582162234,"value":{"ms":1797582162233,"seq":0,"session":1,"t":"audio","time":1797582162233}}
+{"time":1797582162234,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582162233}}
+{"time":1797582162234,"value":{"ms":1797582162233,"seq":0,"session":1,"t":"video","time":1797582162233}}
+{"time":1797582163234,"value":{"ms":1797582163233,"seq":1,"session":1,"t":"audio","time":1797582163233}}
+{"time":1797582163235,"value":{"bytes":317957,"encodeP50ms":3.617499954998493,"encodeP95ms":4.26087505184114,"frames":60,"seq":1,"t":"encoder","time":1797582163233}}
+{"time":1797582163235,"value":{"ms":1797582163233,"seq":1,"session":1,"t":"video","time":1797582163233}}
+{"time":1797582164234,"value":{"ms":1797582164233,"seq":2,"session":1,"t":"audio","time":1797582164233}}
+{"time":1797582164235,"value":{"bytes":333351,"encodeP50ms":4.078082973137498,"encodeP95ms":4.7644589794799685,"frames":60,"seq":2,"t":"encoder","time":1797582164233}}
+{"time":1797582164235,"value":{"ms":1797582164233,"seq":2,"session":1,"t":"video","time":1797582164233}}
+{"time":1797582164317,"value":{"name":"pinch out zoom in","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],["End"]]}}
+{"time":1797582164409,"value":{"name":"pinch out zoom in","messages":[],"view":"translate3d(0px, 0px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164418,"value":{"name":"zoomed single-finger pan before lift","steps":[["Start",[590,325]],["Move",[640,375]]]}}
+{"time":1797582164493,"value":{"name":"zoomed single-finger pan before lift","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164494,"value":{"pointerToTransformMS":0.20000004768371582}}
+{"time":1797582164494,"value":{"name":"lift after pan","steps":[["End"]]}}
+{"time":1797582164542,"value":{"name":"lift after pan","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164543,"value":{"name":"zoomed two-finger vertical scroll","steps":[["Start",[490,325],[690,325]],["Move",[490,275],[690,275]],["End"]]}}
+{"time":1797582164642,"value":{"name":"zoomed two-finger vertical scroll","messages":[{"t":"wheel","x":0.47836538461538464,"y":0.46153846153846156,"dx":0,"dy":-100}],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164645,"value":{"name":"zoomed two-finger horizontal scroll","steps":[["Start",[490,325],[690,325]],["Move",[440,325],[640,325]],["End"]]}}
+{"time":1797582164742,"value":{"name":"zoomed two-finger horizontal scroll","messages":[{"t":"wheel","x":0.47836538461538464,"y":0.46153846153846156,"dx":-100,"dy":0}],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164743,"value":{"name":"third contact swipe down","steps":[["Start",[490,325],[690,325],[800,325]],["Move",[490,480],[690,480],[800,480]],["End"]]}}
+{"time":1797582164842,"value":{"name":"third contact swipe down","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164842,"value":{"name":"third tap","steps":[["Start",[490,325],[690,325],[800,325]],["End"]]}}
+{"time":1797582164910,"value":{"name":"third tap","messages":[],"view":"translate3d(50px, 50px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582164910,"value":{"name":"pinch in zoom out","steps":[["Start",[390,325],[790,325]],["Move",[490,325],[690,325]],["End"]]}}
+{"time":1797582165009,"value":{"name":"pinch in zoom out","messages":[],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582165012,"value":{"name":"single-finger swipe down no fullscreen exit","steps":[["Start",[590,60]],["Move",[590,320]],["End"]]}}
+{"time":1797582165110,"value":{"name":"single-finger swipe down no fullscreen exit","messages":[{"t":"down","x":0.5,"y":0.09230769230769231,"seq":1},{"t":"move","x":0.5,"y":0.49230769230769234,"seq":2},{"t":"up","x":0.5,"y":0.49230769230769234,"seq":3}],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582165234,"value":{"ms":1797582165233,"seq":3,"session":1,"t":"audio","time":1797582165233}}
+{"time":1797582165234,"value":{"bytes":319454,"encodeP50ms":3.501500003039837,"encodeP95ms":4.50379098765552,"frames":60,"seq":3,"t":"encoder","time":1797582165233}}
+{"time":1797582165234,"value":{"ms":1797582165233,"seq":3,"session":1,"t":"video","time":1797582165233}}
+{"time":1797582166234,"value":{"ms":1797582166233,"seq":4,"session":1,"t":"audio","time":1797582166233}}
+{"time":1797582166234,"value":{"bytes":330741,"encodeP50ms":5.454041995108128,"encodeP95ms":6.942666019313037,"frames":60,"seq":4,"t":"encoder","time":1797582166233}}
+{"time":1797582166235,"value":{"ms":1797582166233,"seq":4,"session":1,"t":"video","time":1797582166233}}
+{"time":1797582166577,"value":{"name":"view-only blocks tap","steps":[["Start",[590,325]],["End"]]}}
+{"time":1797582166659,"value":{"name":"view-only blocks tap","messages":[],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582167233,"value":{"bytes":324432,"encodeP50ms":4.045416018925607,"encodeP95ms":7.480124942958355,"frames":60,"seq":5,"t":"encoder","time":1797582167233}}
+{"time":1797582167234,"value":{"ms":1797582167233,"seq":5,"session":1,"t":"audio","time":1797582167233}}
+{"time":1797582167234,"value":{"ms":1797582167233,"seq":5,"session":1,"t":"video","time":1797582167233}}
+{"time":1797582168233,"value":{"ms":1797582168233,"seq":6,"session":1,"t":"audio","time":1797582168233}}
+{"time":1797582168234,"value":{"bytes":325478,"encodeP50ms":4.855625098571181,"encodeP95ms":6.52812491171062,"frames":60,"seq":6,"t":"encoder","time":1797582168233}}
+{"time":1797582168234,"value":{"ms":1797582168233,"seq":6,"session":1,"t":"video","time":1797582168233}}
+{"time":1797582168359,"value":{"name":"tap corner before macro right click","steps":[["Start",[250,200]],["End"]]}}
+{"time":1797582168442,"value":{"name":"tap corner before macro right click","messages":[{"t":"key","code":"Backspace","cmd":false,"alt":false,"ctrl":false,"shift":false},{"t":"tap","x":0.20576923076923082,"y":0.3076923076923077,"seq":5}],"view":"","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582169233,"value":{"ms":1797582169233,"seq":7,"session":1,"t":"audio","time":1797582169233}}
+{"time":1797582169234,"value":{"bytes":328391,"encodeP50ms":4.2420829413458705,"encodeP95ms":6.566458963789046,"frames":60,"seq":7,"t":"encoder","time":1797582169233}}
+{"time":1797582169234,"value":{"ms":1797582169233,"seq":7,"session":1,"t":"video","time":1797582169233}}
+{"time":1797582170233,"value":{"ms":1797582170233,"seq":8,"session":1,"t":"audio","time":1797582170233}}
+{"time":1797582170234,"value":{"bytes":326142,"encodeP50ms":4.441040917299688,"encodeP95ms":6.409542053006589,"frames":60,"seq":8,"t":"encoder","time":1797582170233}}
+{"time":1797582170234,"value":{"ms":1797582170233,"seq":8,"session":1,"t":"video","time":1797582170233}}
+{"time":1797582171009,"value":{"name":"zoom for dock overlap check","steps":[["Start",[490,325],[690,325]],["Move",[390,325],[790,325]],["End"]]}}
+{"time":1797582171108,"value":{"name":"zoom for dock overlap check","messages":[{"t":"sys","action":"lock"}],"view":"translate3d(0px, 0px, 0px) scale(2)","tools":false,"browserZoom":1,"scroll":0,"fullscreenExits":0}}
+{"time":1797582171233,"value":{"ms":1797582171233,"seq":9,"session":1,"t":"audio","time":1797582171233}}
+{"time":1797582171233,"value":{"bytes":327865,"encodeP50ms":3.4347089240327477,"encodeP95ms":5.434749997220933,"frames":60,"seq":9,"t":"encoder","time":1797582171233}}
+{"time":1797582171233,"value":{"ms":1797582171233,"seq":9,"session":1,"t":"video","time":1797582171233}}
+{"time":1797582172045,"value":"PASS touch gestures and UI controls over WebRTC"}
+{"time":1797582172111,"value":{"immediate":"translate3d(612px, 243px, 0px)"}}
+{"time":1797582172182,"value":{"rtt":[0,0,0.09999990463256836,0.09999990463256836,0.09999990463256836,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.10000002384185791,0.19999992847442627,0.19999992847442627,0.19999992847442627,0.19999992847442627,0.19999992847442627,0.19999992847442627,0.19999992847442627,0.19999992847442627,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.20000004768371582,0.30000007152557373,0.5,12.399999976158142],"median":0.19999992847442627}}
+{"time":1797582172233,"value":{"ms":1797582172233,"seq":10,"session":1,"t":"audio","time":1797582172233}}
+{"time":1797582172233,"value":{"bytes":325208,"encodeP50ms":3.8582090055570006,"encodeP95ms":6.894040969200432,"frames":60,"seq":10,"t":"encoder","time":1797582172233}}
+{"time":1797582172233,"value":{"ms":1797582172233,"seq":10,"session":1,"t":"video","time":1797582172233}}
+{"time":1797582172346,"value":{"codecTxt":"H.265 (HEVC) · 硬编 / 硬解"}}
+{"time":1797582172645,"value":{"session":1,"t":"closed","time":1797582172645}}
+{"time":1797582172666,"value":{"session":2,"t":"connected","time":1797582172666}}
+{"time":1797582172787,"value":{"ok":true,"session":2,"t":"play","time":1797582172787}}
+{"time":1797582172838,"value":{"ms":1797582172837,"seq":0,"session":2,"t":"audio","time":1797582172837}}
+{"time":1797582172838,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582172837}}
+{"time":1797582172838,"value":{"ms":1797582172837,"seq":0,"session":2,"t":"video","time":1797582172837}}
+{"time":1797582172910,"value":{"fallbackCodec":"H.264 High · 硬编 / 硬解"}}
+{"time":1797582173066,"value":{"session":2,"t":"closed","time":1797582173066}}
+{"time":1797582173080,"value":{"session":3,"t":"connected","time":1797582173080}}
+{"time":1797582173089,"value":{"ok":true,"session":3,"t":"play","time":1797582173089}}
+{"time":1797582173140,"value":{"ms":1797582173140,"seq":0,"session":3,"t":"audio","time":1797582173140}}
+{"time":1797582173140,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582173140}}
+{"time":1797582173140,"value":{"ms":1797582173140,"seq":0,"session":3,"t":"video","time":1797582173140}}
+{"time":1797582173319,"value":{"ok":true,"session":3,"t":"play","time":1797582173319}}
+{"time":1797582173368,"value":{"ms":1797582173368,"seq":0,"session":3,"t":"audio","time":1797582173368}}
+{"time":1797582173369,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582173368}}
+{"time":1797582173369,"value":{"ms":1797582173368,"seq":0,"session":3,"t":"video","time":1797582173368}}
+{"time":1797582174368,"value":{"bytes":778926,"encodeP50ms":10.467000072821975,"encodeP95ms":11.611666996032,"frames":59,"seq":1,"t":"encoder","time":1797582174368}}
+{"time":1797582174369,"value":{"ms":1797582174368,"seq":1,"session":3,"t":"audio","time":1797582174368}}
+{"time":1797582174369,"value":{"ms":1797582174368,"seq":1,"session":3,"t":"video","time":1797582174368}}
+{"time":1797582175368,"value":{"bytes":822116,"encodeP50ms":10.933749959804118,"encodeP95ms":13.004082953557372,"frames":60,"seq":2,"t":"encoder","time":1797582175368}}
+{"time":1797582175369,"value":{"ms":1797582175368,"seq":2,"session":3,"t":"audio","time":1797582175368}}
+{"time":1797582175369,"value":{"ms":1797582175368,"seq":2,"session":3,"t":"video","time":1797582175368}}
+{"time":1797582176368,"value":{"ms":1797582176368,"seq":3,"session":3,"t":"audio","time":1797582176368}}
+{"time":1797582176369,"value":{"bytes":790337,"encodeP50ms":10.381166939623654,"encodeP95ms":12.380125001072884,"frames":60,"seq":3,"t":"encoder","time":1797582176368}}
+{"time":1797582176369,"value":{"ms":1797582176368,"seq":3,"session":3,"t":"video","time":1797582176368}}
+{"time":1797582176531,"value":{"width":3840,"fps":60,"height":2160,"decodedFPS":60.4516386883287,"actual":"55 FPS","info":"3840 × 2160"}}
+{"time":1797582176577,"value":{"fps":120,"t":"rate","time":1797582176576}}
+{"time":1797582177368,"value":{"ms":1797582177368,"seq":4,"session":3,"t":"audio","time":1797582177368}}
+{"time":1797582177369,"value":{"bytes":1271519,"encodeP50ms":34.84779200516641,"encodeP95ms":40.84712499752641,"frames":91,"seq":4,"t":"encoder","time":1797582177368}}
+{"time":1797582177369,"value":{"ms":1797582177368,"seq":4,"session":3,"t":"video","time":1797582177368}}
+{"time":1797582178368,"value":{"ms":1797582178368,"seq":5,"session":3,"t":"audio","time":1797582178368}}
+{"time":1797582178368,"value":{"bytes":1416832,"encodeP50ms":36.36766690760851,"encodeP95ms":40.63687508460134,"frames":100,"seq":5,"t":"encoder","time":1797582178368}}
+{"time":1797582178368,"value":{"ms":1797582178368,"seq":5,"session":3,"t":"video","time":1797582178368}}
+{"time":1797582179368,"value":{"ms":1797582179368,"seq":6,"session":3,"t":"audio","time":1797582179368}}
+{"time":1797582179368,"value":{"bytes":1407731,"encodeP50ms":36.2749999621883,"encodeP95ms":40.59608292300254,"frames":100,"seq":6,"t":"encoder","time":1797582179368}}
+{"time":1797582179368,"value":{"ms":1797582179368,"seq":6,"session":3,"t":"video","time":1797582179368}}
+{"time":1797582179686,"value":{"width":3840,"fps":120,"height":2160,"decodedFPS":99.9000999000999,"actual":"60 FPS","info":"3840 × 2160"}}
+{"time":1797582179751,"value":{"ok":true,"session":3,"t":"play","time":1797582179751}}
+{"time":1797582179785,"value":{"ms":1797582179785,"seq":0,"session":3,"t":"audio","time":1797582179785}}
+{"time":1797582179786,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582179785}}
+{"time":1797582179786,"value":{"ms":1797582179785,"seq":0,"session":3,"t":"video","time":1797582179785}}
+{"time":1797582180785,"value":{"ms":1797582180785,"seq":1,"session":3,"t":"audio","time":1797582180785}}
+{"time":1797582180785,"value":{"bytes":555428,"encodeP50ms":3.3866659505292773,"encodeP95ms":4.050957970321178,"frames":119,"seq":1,"t":"encoder","time":1797582180785}}
+{"time":1797582180785,"value":{"ms":1797582180785,"seq":1,"session":3,"t":"video","time":1797582180785}}
+{"time":1797582181785,"value":{"bytes":561215,"encodeP50ms":3.2492080936208367,"encodeP95ms":3.910000086762011,"frames":120,"seq":2,"t":"encoder","time":1797582181785}}
+{"time":1797582181785,"value":{"ms":1797582181784,"seq":2,"session":3,"t":"audio","time":1797582181784}}
+{"time":1797582181785,"value":{"ms":1797582181784,"seq":2,"session":3,"t":"video","time":1797582181785}}
+{"time":1797582182785,"value":{"ms":1797582182784,"seq":3,"session":3,"t":"audio","time":1797582182784}}
+{"time":1797582182785,"value":{"bytes":549928,"encodeP50ms":3.3805000130087137,"encodeP95ms":3.9261250058189034,"frames":120,"seq":3,"t":"encoder","time":1797582182784}}
+{"time":1797582182785,"value":{"ms":1797582182784,"seq":3,"session":3,"t":"video","time":1797582182784}}
+{"time":1797582182962,"value":{"width":1920,"fps":120,"height":1080,"decodedFPS":120.90931801149138,"actual":"60 FPS","info":"1920 × 1080"}}
+{"time":1797582183008,"value":{"fps":90,"t":"rate","time":1797582183008}}
+{"time":1797582183785,"value":{"ms":1797582183784,"seq":4,"session":3,"t":"audio","time":1797582183784}}
+{"time":1797582183786,"value":{"bytes":439397,"encodeP50ms":5.451375036500394,"encodeP95ms":8.172916946932673,"frames":95,"seq":4,"t":"encoder","time":1797582183786}}
+{"time":1797582183787,"value":{"ms":1797582183786,"seq":4,"session":3,"t":"video","time":1797582183786}}
+{"time":1797582184784,"value":{"ms":1797582184784,"seq":5,"session":3,"t":"audio","time":1797582184784}}
+{"time":1797582184786,"value":{"bytes":424907,"encodeP50ms":4.991333000361919,"encodeP95ms":8.417291915975511,"frames":90,"seq":5,"t":"encoder","time":1797582184786}}
+{"time":1797582184786,"value":{"ms":1797582184786,"seq":5,"session":3,"t":"video","time":1797582184786}}
+{"time":1797582185784,"value":{"ms":1797582185784,"seq":6,"session":3,"t":"audio","time":1797582185784}}
+{"time":1797582185786,"value":{"bytes":415742,"encodeP50ms":5.153500009328127,"encodeP95ms":7.730749901384115,"frames":90,"seq":6,"t":"encoder","time":1797582185786}}
+{"time":1797582185787,"value":{"ms":1797582185786,"seq":6,"session":3,"t":"video","time":1797582185786}}
+{"time":1797582186114,"value":{"width":1920,"fps":90,"height":1080,"decodedFPS":89.94153799708533,"actual":"60 FPS","info":"1920 × 1080"}}
+{"time":1797582186159,"value":{"fps":30,"t":"rate","time":1797582186159}}
+{"time":1797582186784,"value":{"ms":1797582186784,"seq":7,"session":3,"t":"audio","time":1797582186784}}
+{"time":1797582186793,"value":{"bytes":248812,"encodeP50ms":6.804915959946811,"encodeP95ms":11.94958295673132,"frames":52,"seq":7,"t":"encoder","time":1797582186792}}
+{"time":1797582186793,"value":{"ms":1797582186792,"seq":7,"session":3,"t":"video","time":1797582186792}}
+{"time":1797582187784,"value":{"ms":1797582187784,"seq":8,"session":3,"t":"audio","time":1797582187784}}
+{"time":1797582187793,"value":{"bytes":133651,"encodeP50ms":6.15749997086823,"encodeP95ms":10.298000066541135,"frames":30,"seq":8,"t":"encoder","time":1797582187792}}
+{"time":1797582187793,"value":{"ms":1797582187792,"seq":8,"session":3,"t":"video","time":1797582187792}}
+{"time":1797582188784,"value":{"ms":1797582188784,"seq":9,"session":3,"t":"audio","time":1797582188784}}
+{"time":1797582188793,"value":{"bytes":143421,"encodeP50ms":5.604624981060624,"encodeP95ms":7.560875033959746,"frames":30,"seq":9,"t":"encoder","time":1797582188792}}
+{"time":1797582188793,"value":{"ms":1797582188792,"seq":9,"session":3,"t":"video","time":1797582188792}}
+{"time":1797582189266,"value":{"width":1920,"fps":30,"height":1080,"decodedFPS":29.974521657662958,"actual":"30 FPS","info":"1920 × 1080"}}
+{"time":1797582189321,"value":{"ok":true,"session":3,"t":"play","time":1797582189321}}
+{"time":1797582189358,"value":{"fps":60,"t":"rate","time":1797582189358}}
+{"time":1797582189370,"value":{"ms":1797582189370,"seq":0,"session":3,"t":"audio","time":1797582189370}}
+{"time":1797582189375,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582189375}}
+{"time":1797582189375,"value":{"ms":1797582189375,"seq":0,"session":3,"t":"video","time":1797582189375}}
+{"time":1797582190371,"value":{"ms":1797582190370,"seq":1,"session":3,"t":"audio","time":1797582190370}}
+{"time":1797582190375,"value":{"bytes":481267,"encodeP50ms":5.376665969379246,"encodeP95ms":6.128084030933678,"frames":60,"seq":1,"t":"encoder","time":1797582190375}}
+{"time":1797582190376,"value":{"ms":1797582190375,"seq":1,"session":3,"t":"video","time":1797582190375}}
+{"time":1797582191371,"value":{"ms":1797582191370,"seq":2,"session":3,"t":"audio","time":1797582191370}}
+{"time":1797582191375,"value":{"bytes":506463,"encodeP50ms":5.564999999478459,"encodeP95ms":6.410125060938299,"frames":60,"seq":2,"t":"encoder","time":1797582191375}}
+{"time":1797582191376,"value":{"ms":1797582191375,"seq":2,"session":3,"t":"video","time":1797582191375}}
+{"time":1797582192370,"value":{"ms":1797582192370,"seq":3,"session":3,"t":"audio","time":1797582192370}}
+{"time":1797582192375,"value":{"bytes":508116,"encodeP50ms":5.303916987031698,"encodeP95ms":5.9411670081317425,"frames":60,"seq":3,"t":"encoder","time":1797582192375}}
+{"time":1797582192376,"value":{"ms":1797582192375,"seq":3,"session":3,"t":"video","time":1797582192375}}
+{"time":1797582192510,"value":{"width":2560,"fps":60,"height":1440,"decodedFPS":59.967018139308514,"actual":"60 FPS","info":"2560 × 1440"}}
+{"time":1797582192558,"value":{"fps":60,"t":"rate","time":1797582192557}}
+{"time":1797582192608,"value":{"fps":60,"t":"rate","time":1797582192608}}
+{"time":1797582192668,"value":{"ok":true,"session":3,"t":"play","time":1797582192668}}
+{"time":1797582192718,"value":{"ms":1797582192717,"seq":0,"session":3,"t":"audio","time":1797582192717}}
+{"time":1797582192718,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582192718}}
+{"time":1797582192718,"value":{"ms":1797582192717,"seq":0,"session":3,"t":"video","time":1797582192718}}
+{"time":1797582193660,"value":{"crop":[1374,756]}}
+{"time":1797582193718,"value":{"ms":1797582193717,"seq":1,"session":3,"t":"audio","time":1797582193717}}
+{"time":1797582193718,"value":{"bytes":778926,"encodeP50ms":10.337125044316053,"encodeP95ms":11.99187501333654,"frames":59,"seq":1,"t":"encoder","time":1797582193717}}
+{"time":1797582193718,"value":{"ms":1797582193717,"seq":1,"session":3,"t":"video","time":1797582193718}}
+{"time":1797582193949,"value":{"ok":true,"session":3,"t":"play","time":1797582193949}}
+{"time":1797582193999,"value":{"ms":1797582193998,"seq":0,"session":3,"t":"audio","time":1797582193998}}
+{"time":1797582193999,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582193999}}
+{"time":1797582193999,"value":{"ms":1797582193998,"seq":0,"session":3,"t":"video","time":1797582193999}}
+{"time":1797582194999,"value":{"ms":1797582194999,"seq":1,"session":3,"t":"audio","time":1797582194999}}
+{"time":1797582194999,"value":{"bytes":317957,"encodeP50ms":3.2138749957084656,"encodeP95ms":3.7815829273313284,"frames":60,"seq":1,"t":"encoder","time":1797582194999}}
+{"time":1797582195000,"value":{"ms":1797582194999,"seq":1,"session":3,"t":"video","time":1797582194999}}
+{"time":1797582195186,"value":{"offered":true,"size":12582912,"t":"testSendFile","time":1797582195186}}
+{"time":1797582195187,"value":{"t":"file-cancelled","time":1797582195187}}
+{"time":1797582195209,"value":{"uploadCancelVerified":true,"downlinkCancelVerified":true}}
+{"time":1797582195259,"value":{"httpClipboardFallback":{"status":"局域网 HTTP 需手动确认：可点下方「一键复制」或从输入框复制 (17 字)","footerHidden":false,"typingVal":"轻控 HTTP 剪贴板测试 123","selStart":0,"selEnd":17},"httpExecCopyOk":true,"httpMultilineTapCopyOk":true}}
+{"time":1797582195288,"value":{"name":"18-往返测试.bin","offered":true,"t":"file","time":1797582195287}}
+{"time":1797582195350,"value":{"verifiedBytes":327680,"cancelRaceClean":true}}
+{"time":1797582195401,"value":{"screenshotBytes":89263}}
+{"time":1797582195426,"value":{"full":false}}
+{"time":1797582195899,"value":{"session":3,"t":"closed","time":1797582195898}}
+{"time":1797582196167,"value":{"session":4,"t":"connected","time":1797582196167}}
+{"time":1797582196400,"value":{"ok":true,"session":4,"t":"play","time":1797582196400}}
+{"time":1797582196450,"value":{"ms":1797582196450,"seq":0,"session":4,"t":"audio","time":1797582196450}}
+{"time":1797582196450,"value":{"bytes":0,"encodeP50ms":0,"encodeP95ms":0,"frames":0,"seq":0,"t":"encoder","time":1797582196450}}
+{"time":1797582196451,"value":{"ms":1797582196450,"seq":0,"session":4,"t":"video","time":1797582196450}}
+{"time":1797582196476,"value":{"session":4,"t":"closed","time":1797582196476}}
+{"time":1797582196478,"value":{"stopRealDragOrder":["{\"t\":\"down\",\"x\":0.4221153846153846,\"y\":0.5,\"seq\":53}","{\"t\":\"move\",\"x\":0.4740384615384615,\"y\":0.5230769230769231,\"seq\":54}","{\"t\":\"up\",\"x\":0.4740384615384615,\"y\":0.5230769230769231,\"seq\":55}","bye"],"stopCallOrder":["{\"t\":\"down\",\"x\":0.5,\"y\":0.5,\"seq\":56}","{\"t\":\"up\",\"x\":0.5,\"y\":0.5,\"seq\":57}","bye"]}}
+{"time":1797582196478,"value":"PASS settings, gestures, HUD, HTTP clipboard, downlink cancel, lock confirm, stopCall release, and fallback"}

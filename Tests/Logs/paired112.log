@@ -1,0 +1,16 @@
+{"mode":"normal","w":2732,"stress":false,"jitter":true,"losses":17,"fps":42.32,"drops":0,"lat":[75,75,92,75,75,92,75,75,92,75,75,75],"videoMS":75,"av":[15,-14,-28,-25,-22,-44,-21,-26,-51,-33,-33,-33],"audioMinusVideoMS":-26,"cpu":7.9,"rssMB":55.25,"encode95MS":69.20650001848117,"start":581,"resume":370,"loss":0}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(fps>=50)
+
+    at run (/Volumes/2T/远程/Tests/run.cjs:111:10)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9)
+    at async /Volumes/2T/远程/Tests/run.cjs:172:60 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

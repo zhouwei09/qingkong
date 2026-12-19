@@ -1,0 +1,105 @@
+[1/5] Building Rust shared kernel (rust/qingkong-core)...
+    Finished `release` profile [optimized] target(s) in 0.01s
+[2/5] Building Go/WebRTC compatibility archive (link.a)...
+[3/5] Building CoreAudio HAL driver (hal-audio)...
+[HAL] Building QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver/Contents/Info.plist: OK
+[HAL] Signing QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver: replacing existing signature
+/Volumes/2T/远程/build/QingKongAudio.driver: valid on disk
+/Volumes/2T/远程/build/QingKongAudio.driver: satisfies its Designated Requirement
+[HAL] Building hal_host_test...
+[HAL] Build complete:
+  Driver: /Volumes/2T/远程/build/QingKongAudio.driver
+  Test:   /Volumes/2T/远程/build/hal_host_test
+[4/5] Compiling 轻控.app...
+[5/5] Signing and verifying 轻控.app...
+Verified local signing identity: 81276E4F3EC7F5673FBE83AAA4858F9E25382721
+/Volumes/2T/远程/build/release.g5OvLJ/轻控.app: valid on disk
+/Volumes/2T/远程/build/release.g5OvLJ/轻控.app: satisfies its Designated Requirement
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+PASS old code: 1329e75291599c89a175483074aae8287ad363e6
+PASS new code: 713ec4e763f621fda1ee1b7fdc650423f06c2a15
+MATCH identifier "local.zhou.qingkong" and certificate leaf = H"81276e4f3ec7f5673fbe83aaa4858f9e25382721"
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+Verified local signing identity: 81276E4F3EC7F5673FBE83AAA4858F9E25382721
+PASS old code: 9202d5670cc2ccce5c40c18bdad0b219b473a1b4
+PASS new code: 713ec4e763f621fda1ee1b7fdc650423f06c2a15
+MATCH identifier "local.zhou.qingkong" and certificate leaf = H"81276e4f3ec7f5673fbe83aaa4858f9e25382721"
+============================================================
+「轻控 1.2.0」Mac 宿主端 Step 1+2+3 自动化验证 (verify_step1_mac.sh)
+============================================================
+[1/5] Building Rust shared kernel (rust/qingkong-core)...
+    Finished `release` profile [optimized] target(s) in 0.01s
+[2/5] Building Go/WebRTC compatibility archive (link.a)...
+[3/5] Building CoreAudio HAL driver (hal-audio)...
+[HAL] Building QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver/Contents/Info.plist: OK
+[HAL] Signing QingKongAudio.driver...
+/Volumes/2T/远程/build/QingKongAudio.driver: replacing existing signature
+/Volumes/2T/远程/build/QingKongAudio.driver: valid on disk
+/Volumes/2T/远程/build/QingKongAudio.driver: satisfies its Designated Requirement
+[HAL] Building hal_host_test...
+[HAL] Build complete:
+  Driver: /Volumes/2T/远程/build/QingKongAudio.driver
+  Test:   /Volumes/2T/远程/build/hal_host_test
+[4/5] Compiling 轻控.app...
+[5/5] Signing and verifying 轻控.app...
+Verified local signing identity: 81276E4F3EC7F5673FBE83AAA4858F9E25382721
+/Volumes/2T/远程/build/release.ZIs9gA/轻控.app: valid on disk
+/Volumes/2T/远程/build/release.ZIs9gA/轻控.app: satisfies its Designated Requirement
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+PASS old code: 713ec4e763f621fda1ee1b7fdc650423f06c2a15
+PASS new code: 88f7b92d863dd3a298285d2053402b7fab29a364
+MATCH identifier "local.zhou.qingkong" and certificate leaf = H"81276e4f3ec7f5673fbe83aaa4858f9e25382721"
+[VERIFY] Checking 轻控.app signature and fixed identity...
+轻控.app: valid on disk
+轻控.app: satisfies its Designated Requirement
+[PASS] Fixed signing identity intact: leaf=81276e4f3ec7f5673fbe83aaa4858f9e25382721 bundle_id=local.zhou.qingkong
+[PASS] Signing identity & designated requirement verified
+[TEST] DisplayTopology: 3 modes + <3% skip bypass + origin save/restore + Control cache invalidation...
+  [INFO] Live VirtualDisplay extended active: id=72 bounds=(1920.0, 0.0, 1440.0, 1080.0)
+  [INFO] Live VirtualDisplay headlessPrimary active: id=72 bounds=(0.0, 0.0, 1440.0, 1080.0)
+  [INFO] Live VirtualDisplay mirror active: id=72 bounds=(0.0, 0.0, 1440.0, 1080.0)
+[PASS] DisplayTopology verified (live modes exercised: 3/3, origins restored)
+[TEST] AudioBridge: saved-UID crash recovery + missing-device fallback + SCK fallback...
+[PASS] AudioBridge crash-recovery & SCK fallback verified (system mode=ScreenCaptureKit 音频回退)
+[TEST] Control.handleBinaryInput: Cmd+- (0xBD), Insert (0x2D), and all 11 OEM punctuation VKs...
+[PASS] Control.handleBinaryInput verified (Cmd+- + Insert + 11 OEM punctuation keys)
+[TEST] VideoEncoder: Step 0 M4 4K120 pixel-budget cap + HEVC 120Mbps + -12900 safety...
+[PASS] VideoEncoder Step 0 M4 configuration verified (H.265 (HEVC))
+[TEST] NativeSession: Rust QKTP loopback (pair URI, handshake, video, audio, 0x30 binary input, 0x40 JSON)...
+  [STEP] client connected sid=1, waiting host onConnected...
+  [STEP] host connected sid=1, testing video...
+  [STEP] video loopback ok, testing audio...
+  [STEP] audio loopback ok (960 frames), testing 0x30 binary input...
+  [STEP] 0x30 binary input ok, testing 0x40 ControlJson...
+  [STEP] 0x40 ControlJson ok
+[PASS] NativeSession loopback verified (tx=5581B rx=930B)
+[PASS] All Step 1+2+3 Mac host checks passed!
+[TEST] Running in-process HAL host verification...
+[TEST] Loading HAL driver binary: build/QingKongAudio.driver/Contents/MacOS/QingKongAudio
+[PASS] Initialize & QueryInterface
+  Device 10: name='QingKong Virtual Speaker' uid='local.zhou.qingkong.audio.speaker' hidden=0
+  Device 20: name='QingKong Speaker Tap' uid='local.zhou.qingkong.audio.speaker.tap' hidden=1
+  Device 30: name='QingKong Virtual Mic' uid='local.zhou.qingkong.audio.mic' hidden=0
+  Device 40: name='QingKong Mic Feed' uid='local.zhou.qingkong.audio.mic.feed' hidden=1
+[PASS] Device enumeration & hidden/default flags
+[PASS] Custom properties ('qkSt', 'qkAc') attached to PlugIn & Device objects
+[PASS] Speaker -> Tap loopback PCM fidelity (maxErr=0)
+[PASS] Speaker >20ms stale timeout & StopIO silence gate
+[PASS] Mic Feed -> Virtual Mic 2ch & 1ch downmix (2ch L=0.425 R=0.142, 1ch=0.354)
+  Drift +300 PPM => measured asrcPpm=329, underflows=0, overflows=0
+  Drift -300 PPM => measured asrcPpm=-330, underflows=0, overflows=0
+[PASS] ASRC PI convergence at +300 PPM and -300 PPM with 0 underflow/overflow
+  AEC 80ms window: baselineRms=0.2121, attenuatedRms=0.0267, drop=18.0 dB, statusAtten=18.0 dB, farRms=0.385
+[PASS] Delayed far-end AEC attenuation across 80 ms window
+[PASS] All HAL driver host tests passed!
+[PASS] in-process HAL (QingKongAudio.driver + hal_host_test)
+[SKIPPED-NEEDS-SUDO] system coreaudiod enumeration (/Library/Audio/Plug-Ins/HAL/QingKongAudio.driver not installed; run: sudo bash scripts/install_audio_driver.sh)
+============================================================
+PASS: verify_step1_mac.sh completed successfully
+============================================================

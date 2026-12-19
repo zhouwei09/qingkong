@@ -1,0 +1,57 @@
+{
+  name: 'pinch and pan',
+  messages: [],
+  view: 'translate(0px, 40px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{
+  name: 'scroll Mac',
+  messages: [ { t: 'wheel', x: 0.5, y: 0.46923076923076923, dx: 0, dy: -100 } ],
+  view: 'translate(0px, 40px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{
+  name: 'hold and pan',
+  messages: [],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+{
+  name: 'third contact',
+  messages: [ { t: 'marker', ms: 1797270169545, seq: 3 } ],
+  view: 'translate(0px, 90px) scale(2)',
+  hint: false,
+  tools: false,
+  browserZoom: 1,
+  scroll: 0
+}
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   {
++     ms: 1797270169545,
++     seq: 3,
++     t: 'marker'
++   }
++ ]
+- []
+
+    at checkGestures (/Volumes/2T/远程/Tests/settings.cjs:61:10)
+    at async /Volumes/2T/远程/Tests/settings.cjs:91:3 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
